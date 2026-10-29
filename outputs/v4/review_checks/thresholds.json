@@ -1,0 +1,173 @@
+{
+  "rules": {
+    "prefix": {
+      "thresholds": [
+        {
+          "fold": 0,
+          "scar": 0.699999988079071,
+          "n_inner_pathological": 44,
+          "n_inner_normal": 20
+        },
+        {
+          "fold": 1,
+          "scar": 0.75,
+          "n_inner_pathological": 43,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 2,
+          "scar": 0.6749999523162842,
+          "n_inner_pathological": 43,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 3,
+          "scar": 0.7249999642372131,
+          "n_inner_pathological": 43,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 4,
+          "scar": 0.625,
+          "n_inner_pathological": 43,
+          "n_inner_normal": 21
+        }
+      ]
+    },
+    "has_scar": {
+      "thresholds": [
+        {
+          "fold": 0,
+          "scar": 0.6499999761581421,
+          "n_inner_pathological": 64,
+          "n_inner_normal": 20
+        },
+        {
+          "fold": 1,
+          "scar": 0.7249999642372131,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 2,
+          "scar": 0.6749999523162842,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 3,
+          "scar": 0.7749999761581421,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 4,
+          "scar": 0.625,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        }
+      ],
+      "oof": {
+        "pathological": {
+          "n": 79,
+          "mean": 0.5809,
+          "delta_vs_prefix": [
+            -0.0011,
+            -0.0028,
+            0.0006
+          ]
+        },
+        "EMIDEC": {
+          "n": 54,
+          "mean": 0.5833,
+          "delta_vs_prefix": [
+            -0.0001,
+            -0.0018,
+            0.0018
+          ]
+        },
+        "MyoPS": {
+          "n": 25,
+          "mean": 0.5756,
+          "delta_vs_prefix": [
+            -0.0033,
+            -0.0069,
+            -0.0
+          ]
+        },
+        "normals_false_scar": [
+          0.5769,
+          0.5769
+        ]
+      }
+    },
+    "has_scar_balanced": {
+      "thresholds": [
+        {
+          "fold": 0,
+          "scar": 0.6499999761581421,
+          "n_inner_pathological": 64,
+          "n_inner_normal": 20
+        },
+        {
+          "fold": 1,
+          "scar": 0.7249999642372131,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 2,
+          "scar": 0.6749999523162842,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 3,
+          "scar": 0.7749999761581421,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        },
+        {
+          "fold": 4,
+          "scar": 0.6499999761581421,
+          "n_inner_pathological": 63,
+          "n_inner_normal": 21
+        }
+      ],
+      "oof": {
+        "pathological": {
+          "n": 79,
+          "mean": 0.5807,
+          "delta_vs_prefix": [
+            -0.0012,
+            -0.003,
+            0.0005
+          ]
+        },
+        "EMIDEC": {
+          "n": 54,
+          "mean": 0.5834,
+          "delta_vs_prefix": [
+            -0.0,
+            -0.0018,
+            0.0019
+          ]
+        },
+        "MyoPS": {
+          "n": 25,
+          "mean": 0.5751,
+          "delta_vs_prefix": [
+            -0.0038,
+            -0.0075,
+            -0.0004
+          ]
+        },
+        "normals_false_scar": [
+          0.5769,
+          0.5769
+        ]
+      }
+    }
+  },
+  "prefix_scar_pathological": 0.5819
+}

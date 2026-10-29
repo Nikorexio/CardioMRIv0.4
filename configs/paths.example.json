@@ -1,0 +1,7 @@
+{
+  "data_root": "/path/to/data",
+  "hf_cmr_multi": "~/.cache/huggingface/hub/datasets--TaipingQu--CMR-MULTI",
+  "nnunet_work": "/path/to/nnUNet_work",
+  "v032_root": "/path/to/CardioMRIv0.3.2",
+  "v031_reference": "/path/to/CardioMRI_AI_2026_v0.3.1.post1"
+}

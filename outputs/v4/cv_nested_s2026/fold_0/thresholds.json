@@ -1,0 +1,11 @@
+{
+  "myo": 0.4000000059604645,
+  "inner_patient_dice_myo_all": 0.8471448766365732,
+  "scar": 0.699999988079071,
+  "inner_patient_dice_scar_pathological": 0.5832714593386051,
+  "inner_normal_scar_fp_case_fraction": 0.65,
+  "n_inner_all": 84,
+  "n_inner_pathological": 44,
+  "n_inner_normal": 20,
+  "source": "nested inner CV (4 parts)"
+}

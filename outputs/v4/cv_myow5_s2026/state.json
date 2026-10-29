@@ -1,0 +1,30 @@
+{
+  "folds": {
+    "0": {
+      "train": true,
+      "thresholds": true,
+      "evaluate": true
+    },
+    "1": {
+      "train": false,
+      "thresholds": false,
+      "evaluate": false
+    },
+    "2": {
+      "train": false,
+      "thresholds": false,
+      "evaluate": false
+    },
+    "3": {
+      "train": false,
+      "thresholds": false,
+      "evaluate": false
+    },
+    "4": {
+      "train": false,
+      "thresholds": false,
+      "evaluate": false
+    }
+  },
+  "started": "2026-10-18T02:05:56"
+}

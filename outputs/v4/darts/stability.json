@@ -1,0 +1,105 @@
+{
+  "n_genotypes": 15,
+  "positions": [
+    {
+      "position": 0,
+      "modal_op": "conv3",
+      "modal_share": 0.267,
+      "distinct": 7
+    },
+    {
+      "position": 1,
+      "modal_op": "dil3_4",
+      "modal_share": 0.333,
+      "distinct": 6
+    },
+    {
+      "position": 2,
+      "modal_op": "dil3_4",
+      "modal_share": 0.333,
+      "distinct": 5
+    },
+    {
+      "position": 3,
+      "modal_op": "dil3_4",
+      "modal_share": 0.467,
+      "distinct": 6
+    },
+    {
+      "position": 4,
+      "modal_op": "dil3_4",
+      "modal_share": 0.333,
+      "distinct": 6
+    },
+    {
+      "position": 5,
+      "modal_op": "dil3_4",
+      "modal_share": 0.533,
+      "distinct": 5
+    },
+    {
+      "position": 6,
+      "modal_op": "dil3_4",
+      "modal_share": 0.467,
+      "distinct": 6
+    },
+    {
+      "position": 7,
+      "modal_op": "dil3_4",
+      "modal_share": 0.533,
+      "distinct": 5
+    },
+    {
+      "position": 8,
+      "modal_op": "dil3_4",
+      "modal_share": 0.333,
+      "distinct": 5
+    },
+    {
+      "position": 9,
+      "modal_op": "dil3_4",
+      "modal_share": 0.467,
+      "distinct": 5
+    },
+    {
+      "position": 10,
+      "modal_op": "sep5",
+      "modal_share": 0.267,
+      "distinct": 7
+    },
+    {
+      "position": 11,
+      "modal_op": "skip",
+      "modal_share": 0.6,
+      "distinct": 5
+    },
+    {
+      "position": 12,
+      "modal_op": "sep5",
+      "modal_share": 0.267,
+      "distinct": 6
+    },
+    {
+      "position": 13,
+      "modal_op": "dil3_4",
+      "modal_share": 0.467,
+      "distinct": 5
+    }
+  ],
+  "mean_modal_share": 0.405,
+  "chance_modal_share_reference": 0.143,
+  "attention": {
+    "cbam": 6,
+    "none": 9
+  },
+  "op_frequency": {
+    "conv3": 17,
+    "conv5": 21,
+    "dil3_2": 25,
+    "dil3_4": 72,
+    "sep3": 16,
+    "sep5": 34,
+    "skip": 25
+  },
+  "skip_replaced_total": 9
+}

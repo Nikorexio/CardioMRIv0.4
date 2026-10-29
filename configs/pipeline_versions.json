@@ -1,0 +1,202 @@
+{
+  "_about": "Named pipeline versions. Weights directories are never overwritten: a version is rolled back to by choosing its name. `python scripts/pipeline_version.py list | evaluate --version V | train --version V --out DIR [--reproduce] | set-main V`. `reproduce_recipe` is how the registered weights were produced; `from_scratch_recipe` (the default of `train`) trains all stages with the version's settings, which is what to run after the data manifests grow. Register the result as a new version.",
+  "main": "v4_ens15",
+  "versions": {
+    "v1_ens": {
+      "description": "Main configuration since 2026-09-28: fold5 CropNet ensemble + freq ROI rule, ensemble of the five fold cascades (CropNet -> MyoSegNet -> ScarSegNet, Dirichlet + PDE), component classifier L2. REPORT §10.12-10.13.",
+      "weights": "${v032_root}/outputs/cv_freq",
+      "train_note": "outputs/cv_freq reuses the networks of outputs/cv (trained by cv_joint.py --out outputs/cv) and re-derives thresholds with the freq rule.",
+      "inference": {
+        "detector": "fold5",
+        "roi_rule": "freq",
+        "segmenters": "ensemble",
+        "myo_mode": "myosegnet",
+        "tta": false
+      },
+      "postprocess": "l2_A",
+      "status": "former main (until v4_ens15)",
+      "reproduce_recipe": [
+        [
+          "scripts/cv_joint.py",
+          "--out",
+          "{out}_train",
+          "--roi-rule",
+          "peak"
+        ],
+        [
+          "scripts/cv_joint.py",
+          "--out",
+          "{out}",
+          "--reuse-models",
+          "{out}_train",
+          "--roi-rule",
+          "freq"
+        ]
+      ],
+      "from_scratch_recipe": [
+        "scripts/cv_joint.py",
+        "--out",
+        "{out}",
+        "--roi-rule",
+        "freq"
+      ],
+      "reproduce_note": "Actual chain of the registered weights: (1) scripts/cv_joint.py --out outputs/cv --device cuda (2026-09-23; all 15 networks trained, thresholds with the then-default ROI rule 'peak'); (2) scripts/cv_joint.py --out outputs/cv_freq --reuse-models outputs/cv --roi-rule freq (networks copied byte-identical, thresholds/rule/evaluation re-derived with 'freq'). The ROI rule does not affect training (the training ROI is centred on the reference heart), so from_scratch_recipe is procedurally equivalent; neither is bit-identical (strict_determinism false). Corrected 2026-10-13 (review, REPORT §13.A).",
+      "origin": "CardioMRI v0.3.2 (read-only reference; weights are not copied into v0.4)"
+    },
+    "v1_single": {
+      "description": "As v1_ens but each fold's own cascade on test (no segmenter ensemble). REPORT §10.12.",
+      "weights": "${v032_root}/outputs/cv_freq",
+      "inference": {
+        "detector": "fold5",
+        "roi_rule": "freq",
+        "segmenters": "fold",
+        "myo_mode": "myosegnet",
+        "tta": false
+      },
+      "postprocess": "l2_A",
+      "status": "superseded by v1_ens (2026-09-28)",
+      "reproduce_recipe": [
+        [
+          "scripts/cv_joint.py",
+          "--out",
+          "{out}_train",
+          "--roi-rule",
+          "peak"
+        ],
+        [
+          "scripts/cv_joint.py",
+          "--out",
+          "{out}",
+          "--reuse-models",
+          "{out}_train",
+          "--roi-rule",
+          "freq"
+        ]
+      ],
+      "from_scratch_recipe": [
+        "scripts/cv_joint.py",
+        "--out",
+        "{out}",
+        "--roi-rule",
+        "freq"
+      ],
+      "reproduce_note": "Actual chain of the registered weights: (1) scripts/cv_joint.py --out outputs/cv --device cuda (2026-09-23; all 15 networks trained, thresholds with the then-default ROI rule 'peak'); (2) scripts/cv_joint.py --out outputs/cv_freq --reuse-models outputs/cv --roi-rule freq (networks copied byte-identical, thresholds/rule/evaluation re-derived with 'freq'). The ROI rule does not affect training (the training ROI is centred on the reference heart), so from_scratch_recipe is procedurally equivalent; neither is bit-identical (strict_determinism false). Corrected 2026-10-13 (review, REPORT §13.A).",
+      "origin": "CardioMRI v0.3.2 (read-only reference; weights are not copied into v0.4)"
+    },
+    "v3_myow5": {
+      "description": "MyoSegNet retrained with scar pixels weighted 5x in the CE, then ScarSegNet retrained; CropNet from outputs/cv. NEUTRAL: scar outside predicted myocardium (EMIDEC) 21.9% -> 16.1%, but OOF pathological scar +0.012 [-0.004; +0.028], test +0.002; kept as a candidate to retry with more data. REPORT §10.14.",
+      "weights": "${v032_root}/outputs/cv_myow5",
+      "inference": {
+        "detector": "fold5",
+        "roi_rule": "freq",
+        "segmenters": "ensemble",
+        "myo_mode": "myosegnet",
+        "tta": false
+      },
+      "postprocess": "l2_A",
+      "status": "neutral",
+      "reproduce_recipe": [
+        "scripts/cv_joint.py",
+        "--out",
+        "{out}",
+        "--reuse-models",
+        "outputs/cv",
+        "--retrain",
+        "myo_scar",
+        "--myo-scar-weight",
+        "5",
+        "--roi-rule",
+        "freq"
+      ],
+      "from_scratch_recipe": [
+        "scripts/cv_joint.py",
+        "--out",
+        "{out}",
+        "--roi-rule",
+        "freq",
+        "--myo-scar-weight",
+        "5"
+      ],
+      "origin": "CardioMRI v0.3.2 (read-only reference; weights are not copied into v0.4)"
+    },
+    "nnunet_2d": {
+      "description": "Reference nnU-Net v2.6.2, configuration 2d, region-based labels (myocardium {1,2}, scar {2}), our 5 folds (train 84 = train + inner validation, val = held-out fold), nnUNetTrainer_250epochs (shortened schedule), EMIDEC test = 5-fold ensemble; scored with our metrics; + our L2 classifier (uncertainty = scar-sigmoid entropy). Default nnU-Net post-processing (largest foreground region) changes 310 OOF voxels, 0 test. REPORT §10.17, JOURNAL 2026-10-11/12.",
+      "weights": "${nnunet_work}/nnUNet_results/Dataset501_CardioLGE/nnUNetTrainer_250epochs__nnUNetPlans__2d",
+      "inference": {
+        "detector": "none (full image)",
+        "roi_rule": "n/a",
+        "segmenters": "ensemble",
+        "myo_mode": "n/a",
+        "tta": true,
+        "model": "nnU-Net 2d (mirroring TTA by default)"
+      },
+      "postprocess": "l2_A",
+      "status": "baseline (reference)",
+      "evaluate_recipe": [
+        "scripts/nnunet_evaluate.py",
+        "evaluate"
+      ],
+      "evaluate_note": "run `scripts/nnunet_evaluate.py features --test <predictions>` first",
+      "train_command": "bash scripts/nnunet_run_folds.sh (export: scripts/nnunet_export.py export|splits|verify; nnUNetv2_plan_and_preprocess -d 501 -c 2d)",
+      "reproduce_recipe": [],
+      "from_scratch_recipe": [],
+      "origin": "CardioMRI v0.3.2 (read-only reference; weights are not copied into v0.4)"
+    },
+    "v4_ens": {
+      "description": "v0.4 (2026-10-16): 5-fold detector v2 ensemble (outputs/v4/detector, pre-crop augmentation, all six training pools) + freq + ensemble of the 5 fold cascades of v4_base seed 2026 (EMIDEC+MyoPS+CMR-MULTI, pad masked, centre component) + L2 (A) refitted on v4 OOF components. Test opened once: EMIDEC myo 0.867 / scar all 0.692 (v1_ens 0.866 / 0.752); CMR-MULTI test myo 0.776 / scar 0.558; Karim myo 0.663 (v1_ens 0.577; no comparison with nnU-Net: unequal training data). REPORT v0.4, test opening.",
+      "weights": "outputs/v4/cv_base_s2026",
+      "detector_weights": "outputs/v4/detector",
+      "inference": {
+        "detector": "v2_fold5",
+        "roi_rule": "freq",
+        "segmenters": "ensemble",
+        "myo_mode": "myosegnet",
+        "tta": false,
+        "pad_mode": "masked"
+      },
+      "postprocess": "l2_A refit on outputs/v4/scar_filter/base_s2026",
+      "status": "candidate (stronger out of distribution, weaker on EMIDEC; main = v4_ens15 since 2026-10-18)",
+      "train_command": "python -I scripts/v4_detector.py train; python -I scripts/v4_cv.py --train-seed 2026 --out outputs/v4/cv_base_s2026",
+      "evaluate_command": "python -I scripts/v4_open_test.py run; python -I scripts/v4_open_test.py report"
+    },
+    "v4_ens15": {
+      "description": "v0.4 stage 5f (2026-10-17): 5-fold detector v2 ensemble + freq + mean of 15 cascades cv_nocmr_s{2026,2027,2028}/fold_{0..4} (EMIDEC+MyoPS, pad masked, centre component), mean of 15 validation thresholds (myo 0.405, scar 0.610) + L2 (A) C=3.16 t=0.68 fitted on ens3 OOF components. Chosen on OOF (ens3 vs single: scar path +0.024, scar all+L2 +0.030). Test opened (second opening): EMIDEC myo 0.868 / scar all 0.754 (v1_ens 0.866 / 0.752; v4_ens 0.692); CMR-MULTI test myo 0.708 / scar 0.433 (v4_ens 0.776 / 0.558; CMR-MULTI not trained on); Karim myo 0.639 (v4_ens 0.663).",
+      "weights": "outputs/v4/cv_nocmr_s2026",
+      "extra_weights": [
+        "outputs/v4/cv_nocmr_s2027",
+        "outputs/v4/cv_nocmr_s2028"
+      ],
+      "detector_weights": "outputs/v4/detector",
+      "inference": {
+        "detector": "v2_fold5",
+        "roi_rule": "freq",
+        "segmenters": "ensemble_5folds_x_3seeds",
+        "myo_mode": "myosegnet",
+        "tta": false,
+        "pad_mode": "masked"
+      },
+      "postprocess": "l2_A fitted on outputs/v4/ensemble_oof/ens3 (all 105 EMIDEC+MyoPS OOF patients)",
+      "status": "main (since 2026-10-18, user decision; EMIDEC test parity with v1_ens, detector v2)",
+      "train_command": "for S in 2026 2027 2028: python -I scripts/v4_cv.py --train-seed $S --train-pool EMIDEC,MyoPS --out outputs/v4/cv_nocmr_s$S; python -I scripts/v4_ensemble_oof.py features --ensemble ens3",
+      "evaluate_command": "python -I scripts/v4_open_test_ens.py run; python -I scripts/v4_open_test_ens.py report",
+      "companions": {
+        "uncertainty": {
+          "source": "edl_ens3 = mean of cv_edl_s{2026,2027,2028}/fold_k ScarSegNet (stage 7c, --edl; MyoSegNet shared with cv_nocmr_sS)",
+          "weights": [
+            "outputs/v4/cv_edl_s2026",
+            "outputs/v4/cv_edl_s2027",
+            "outputs/v4/cv_edl_s2028"
+          ],
+          "calibration": "isotonic u -> P(error), fitted on the internal validation of each fold: outputs/v4/calibration/edl/fits.json",
+          "evidence": "OOF AUROC u for errors 0.689 [0.673; 0.705] (ens3); referral of the 20% most uncertain patients: scar all + L2 +0.020 [+0.002; +0.047]",
+          "note": "masks are NOT taken from edl_ens3 (edl_ens3 + L2 -0.034 vs ens3 + L2); not evaluated on test (test not reopened)"
+        },
+        "false_scar_guarantee": {
+          "method": "conformal risk control on nested calibration normals (stage 7d, scripts/v4_crc.py): keep a patient's scar if its largest component >= lambda",
+          "mode": "optional alternative to L2, not the default: ens3 + CRC(alpha 0.20) scar all 0.682, 1/26 false normals, vs ens3 + L2 0.698, 0/26; CRC on top of L2 not needed"
+        }
+      }
+    }
+  },
+  "_about_v04": "v0.4 registry (2026-10-16): v0.3.2 versions kept as read-only references with absolute weight paths; new v0.4 versions are trained into outputs/ of this project under the v4 manifest (data/v4_manifest.csv)."
+}

@@ -1,0 +1,108 @@
+{
+  "seeds": [
+    2026
+  ],
+  "reference": "nocmr",
+  "means": {
+    "nocmr": {
+      "dice_myo": 0.8477,
+      "dice_scar_path_raw": 0.58,
+      "hd95_scar_path_raw": 16.07,
+      "fp_rate_normals_raw": 0.5769,
+      "dice_scar_all_l2": 0.6589,
+      "dice_scar_path_l2": 0.572
+    },
+    "k1": {
+      "dice_myo": 0.8477,
+      "dice_scar_path_raw": 0.5575,
+      "hd95_scar_path_raw": 18.01,
+      "fp_rate_normals_raw": 0.6154,
+      "dice_scar_all_l2": 0.6445,
+      "dice_scar_path_l2": 0.5528
+    },
+    "k2": {
+      "dice_myo": 0.8476,
+      "dice_scar_path_raw": 0.5731,
+      "hd95_scar_path_raw": 15.26,
+      "fp_rate_normals_raw": 0.5769,
+      "dice_scar_all_l2": 0.655,
+      "dice_scar_path_l2": 0.5668
+    },
+    "k3": {
+      "dice_myo": 0.8477,
+      "dice_scar_path_raw": 0.5796,
+      "hd95_scar_path_raw": 16.08,
+      "fp_rate_normals_raw": 0.6923,
+      "dice_scar_all_l2": 0.6802,
+      "dice_scar_path_l2": 0.5876
+    }
+  },
+  "paired": {
+    "k1-nocmr": {
+      "dice_scar_path_raw": [
+        -0.0226,
+        -0.0422,
+        -0.0034
+      ],
+      "fp_rate_normals_raw": [
+        0.0385,
+        -0.1538,
+        0.2308
+      ],
+      "dice_scar_all_l2": [
+        -0.0144,
+        -0.0484,
+        0.0188
+      ],
+      "dice_myo": [
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    },
+    "k2-nocmr": {
+      "dice_scar_path_raw": [
+        -0.0069,
+        -0.0241,
+        0.0105
+      ],
+      "fp_rate_normals_raw": [
+        0.0,
+        -0.1538,
+        0.1538
+      ],
+      "dice_scar_all_l2": [
+        -0.0039,
+        -0.0351,
+        0.0272
+      ],
+      "dice_myo": [
+        -0.0,
+        -0.0001,
+        0.0
+      ]
+    },
+    "k3-nocmr": {
+      "dice_scar_path_raw": [
+        -0.0004,
+        -0.0097,
+        0.0088
+      ],
+      "fp_rate_normals_raw": [
+        0.1154,
+        -0.0385,
+        0.2692
+      ],
+      "dice_scar_all_l2": [
+        0.0213,
+        -0.0145,
+        0.0597
+      ],
+      "dice_myo": [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  }
+}

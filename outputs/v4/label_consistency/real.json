@@ -1,0 +1,40 @@
+{
+  "n_patches": 43917,
+  "share_R_below_-2": 0.0026,
+  "R_quantiles": {
+    "0.01": -1.779,
+    "0.05": -1.305,
+    "0.25": -0.44,
+    "0.5": 0.103,
+    "0.75": 0.564,
+    "0.95": 1.2
+  },
+  "P_by_dataset": {
+    "EMIDEC": [
+      0.006,
+      0.251,
+      54
+    ],
+    "MyoPS": [
+      0.049,
+      0.262,
+      25
+    ]
+  },
+  "n_pathological_scored": 79,
+  "spearman_P_vs_one_minus_dice": [
+    -0.484,
+    -0.655,
+    -0.275
+  ],
+  "spearman_P_vs_excess_share": [
+    -0.128,
+    -0.373,
+    0.126
+  ],
+  "spearman_P_vs_boundary_share": [
+    -0.296,
+    -0.5,
+    -0.065
+  ]
+}

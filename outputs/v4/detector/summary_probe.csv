@@ -1,0 +1,15 @@
+cohort,dataset,detector,n,median_mm,p90_mm,max_mm,gross
+karim,CLASSES,v1,15,11.07,25.78,28.79,4
+karim,CLASSES,v2,15,4.63,8.49,11.18,0
+oof,ACDC,v1,100,5.04,18.12,93.26,9
+oof,ACDC,v2,100,2.07,3.94,10.99,0
+oof,CMR-MULTI-CINE,v1,120,7.82,157.9,249.1,31
+oof,CMR-MULTI-CINE,v2,120,1.9,3.83,8.42,0
+oof,CMR-MULTI-LGE,v1,35,73.86,167.31,182.0,29
+oof,CMR-MULTI-LGE,v2,35,2.24,4.38,6.86,0
+oof,EMIDEC,v1,80,2.09,4.8,11.41,0
+oof,EMIDEC,v2,80,1.58,2.81,4.97,0
+oof,MyoPS,v1,25,2.67,5.93,12.24,0
+oof,MyoPS,v2,25,2.01,6.02,7.95,0
+oof,Sunnybrook,v1,43,5.68,21.12,37.33,5
+oof,Sunnybrook,v2,43,2.9,5.21,9.28,0

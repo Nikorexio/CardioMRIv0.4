@@ -1,0 +1,173 @@
+{
+  "probe": [
+    {
+      "cohort": "karim",
+      "dataset": "CLASSES",
+      "detector": "v1",
+      "n": 15,
+      "median_mm": 11.07,
+      "p90_mm": 25.78,
+      "max_mm": 28.79,
+      "gross": 4
+    },
+    {
+      "cohort": "karim",
+      "dataset": "CLASSES",
+      "detector": "v2",
+      "n": 15,
+      "median_mm": 4.63,
+      "p90_mm": 8.49,
+      "max_mm": 11.18,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "ACDC",
+      "detector": "v1",
+      "n": 100,
+      "median_mm": 5.04,
+      "p90_mm": 18.12,
+      "max_mm": 93.26,
+      "gross": 9
+    },
+    {
+      "cohort": "oof",
+      "dataset": "ACDC",
+      "detector": "v2",
+      "n": 100,
+      "median_mm": 2.07,
+      "p90_mm": 3.94,
+      "max_mm": 10.99,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "CMR-MULTI-CINE",
+      "detector": "v1",
+      "n": 120,
+      "median_mm": 7.82,
+      "p90_mm": 157.9,
+      "max_mm": 249.1,
+      "gross": 31
+    },
+    {
+      "cohort": "oof",
+      "dataset": "CMR-MULTI-CINE",
+      "detector": "v2",
+      "n": 120,
+      "median_mm": 1.9,
+      "p90_mm": 3.83,
+      "max_mm": 8.42,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "CMR-MULTI-LGE",
+      "detector": "v1",
+      "n": 35,
+      "median_mm": 73.86,
+      "p90_mm": 167.31,
+      "max_mm": 182.0,
+      "gross": 29
+    },
+    {
+      "cohort": "oof",
+      "dataset": "CMR-MULTI-LGE",
+      "detector": "v2",
+      "n": 35,
+      "median_mm": 2.24,
+      "p90_mm": 4.38,
+      "max_mm": 6.86,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "EMIDEC",
+      "detector": "v1",
+      "n": 80,
+      "median_mm": 2.09,
+      "p90_mm": 4.8,
+      "max_mm": 11.41,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "EMIDEC",
+      "detector": "v2",
+      "n": 80,
+      "median_mm": 1.58,
+      "p90_mm": 2.81,
+      "max_mm": 4.97,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "MyoPS",
+      "detector": "v1",
+      "n": 25,
+      "median_mm": 2.67,
+      "p90_mm": 5.93,
+      "max_mm": 12.24,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "MyoPS",
+      "detector": "v2",
+      "n": 25,
+      "median_mm": 2.01,
+      "p90_mm": 6.02,
+      "max_mm": 7.95,
+      "gross": 0
+    },
+    {
+      "cohort": "oof",
+      "dataset": "Sunnybrook",
+      "detector": "v1",
+      "n": 43,
+      "median_mm": 5.68,
+      "p90_mm": 21.12,
+      "max_mm": 37.33,
+      "gross": 5
+    },
+    {
+      "cohort": "oof",
+      "dataset": "Sunnybrook",
+      "detector": "v2",
+      "n": 43,
+      "median_mm": 2.9,
+      "p90_mm": 5.21,
+      "max_mm": 9.28,
+      "gross": 0
+    }
+  ],
+  "cascade_v1_emidec_myops_oof": {
+    "dice_myo": {
+      "v1": 0.8482,
+      "v2": 0.8492,
+      "delta_v2_minus_v1": 0.001,
+      "ci95": [
+        -0.0003,
+        0.0024
+      ]
+    },
+    "hd95_myo": {
+      "v1": 2.9865,
+      "v2": 2.9302,
+      "delta_v2_minus_v1": -0.0563,
+      "ci95": [
+        -0.137,
+        0.0236
+      ]
+    },
+    "dice_scar": {
+      "v1": 0.539,
+      "v2": 0.5294,
+      "delta_v2_minus_v1": -0.0097,
+      "ci95": [
+        -0.0313,
+        0.0035
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "config": "configs/joint_physical.yaml",
+  "train_seed": 2028,
+  "split_seed": 2026,
+  "pad_mode": "masked",
+  "centre_rule": "component",
+  "roi_rule": "freq",
+  "detector": "outputs\\v4\\detector",
+  "pool": [
+    "EMIDEC",
+    "MyoPS",
+    "CMR-MULTI-LGE"
+  ],
+  "cmr_inner": {
+    "scar": 3,
+    "no_scar": 1
+  },
+  "epochs": [
+    120,
+    200
+  ],
+  "reuse_from": "outputs/v4/cv_nocmr_s2028",
+  "edl": {
+    "dirichlet_kl": "misleading",
+    "kl_anneal_epochs": 10,
+    "expected_log_weight": 0.3
+  },
+  "label_grey_sd": 0.16,
+  "train_pool": [
+    "EMIDEC",
+    "MyoPS"
+  ]
+}

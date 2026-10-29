@@ -1,0 +1,63 @@
+{
+  "groups": {
+    "healthy": {
+      "segments": 1021,
+      "signature_rate": 0.007,
+      "sig_share_median": 0.0,
+      "d_endo_mm_median": -0.68,
+      "d_endo_mm_q25_q75": [
+        -1.76,
+        -0.35
+      ]
+    },
+    "hit": {
+      "segments": 138,
+      "signature_rate": 0.007,
+      "sig_share_median": 0.0,
+      "d_endo_mm_median": -1.76,
+      "d_endo_mm_q25_q75": [
+        -3.18,
+        -0.36
+      ]
+    },
+    "missed": {
+      "segments": 64,
+      "signature_rate": 0.062,
+      "sig_share_median": 0.0,
+      "d_endo_mm_median": -0.36,
+      "d_endo_mm_q25_q75": [
+        -1.11,
+        1.05
+      ]
+    },
+    "other": {
+      "segments": 447,
+      "signature_rate": 0.009,
+      "sig_share_median": 0.0,
+      "d_endo_mm_median": -1.03,
+      "d_endo_mm_q25_q75": [
+        -1.95,
+        -0.34
+      ]
+    }
+  },
+  "rule": {
+    "missed_rate_ge_0.40": false,
+    "healthy_rate_le_0.10": true,
+    "item3_worth_it": false
+  },
+  "by_dataset": {
+    "EMIDEC": {
+      "healthy": 0.006,
+      "hit": 0.009,
+      "missed": 0.098,
+      "other": 0.012
+    },
+    "MyoPS": {
+      "healthy": 0.009,
+      "hit": 0.0,
+      "missed": 0.0,
+      "other": 0.0
+    }
+  }
+}

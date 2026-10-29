@@ -1,0 +1,20 @@
+{
+  "ops": [
+    "dil3_2",
+    "dil3_2",
+    "skip",
+    "conv3",
+    "skip",
+    "dil3_4",
+    "sep3",
+    "conv3",
+    "conv3",
+    "dil3_4",
+    "dil3_2",
+    "conv3",
+    "conv5",
+    "sep3"
+  ],
+  "attention": "cbam",
+  "random_seed": 20270
+}

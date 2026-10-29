@@ -1,0 +1,210 @@
+{
+  "means": {
+    "EMIDEC+MyoPS": {
+      "aux_ens3": {
+        "n": 105,
+        "dice_myo": 0.8676,
+        "hd95_myo": 2.45,
+        "dice_scar_path_raw": 0.599,
+        "hd95_scar_path_raw": 15.28,
+        "fp_rate_normals_raw": 0.4231,
+        "dice_scar_all_l2": 0.6757,
+        "dice_scar_path_l2": 0.5816,
+        "dice_normals_l2": 0.9615,
+        "lost_pathological_l2": 6.0,
+        "fp_normals_l2": 1.0
+      },
+      "ens3": {
+        "n": 105,
+        "dice_myo": 0.8546,
+        "hd95_myo": 2.81,
+        "dice_scar_path_raw": 0.6031,
+        "hd95_scar_path_raw": 14.08,
+        "fp_rate_normals_raw": 0.4231,
+        "dice_scar_all_l2": 0.6975,
+        "dice_scar_path_l2": 0.5979,
+        "dice_normals_l2": 1.0,
+        "lost_pathological_l2": 3.0,
+        "fp_normals_l2": 0.0
+      }
+    },
+    "EMIDEC": {
+      "aux_ens3": {
+        "n": 80,
+        "dice_myo": 0.8586,
+        "hd95_myo": 2.65,
+        "dice_scar_path_raw": 0.5947,
+        "hd95_scar_path_raw": 14.3,
+        "fp_rate_normals_raw": 0.4231,
+        "dice_scar_all_l2": 0.7152,
+        "dice_scar_path_l2": 0.5966,
+        "dice_normals_l2": 0.9615,
+        "lost_pathological_l2": 3.0,
+        "fp_normals_l2": 1.0
+      },
+      "ens3": {
+        "n": 80,
+        "dice_myo": 0.8587,
+        "hd95_myo": 2.69,
+        "dice_scar_path_raw": 0.6027,
+        "hd95_scar_path_raw": 12.71,
+        "fp_rate_normals_raw": 0.4231,
+        "dice_scar_all_l2": 0.7306,
+        "dice_scar_path_l2": 0.6009,
+        "dice_normals_l2": 1.0,
+        "lost_pathological_l2": 2.0,
+        "fp_normals_l2": 0.0
+      }
+    },
+    "MyoPS": {
+      "aux_ens3": {
+        "n": 25,
+        "dice_myo": 0.8964,
+        "hd95_myo": 1.8,
+        "dice_scar_path_raw": 0.6081,
+        "hd95_scar_path_raw": 17.42,
+        "fp_rate_normals_raw": NaN,
+        "dice_scar_all_l2": 0.5493,
+        "dice_scar_path_l2": 0.5493,
+        "dice_normals_l2": NaN,
+        "lost_pathological_l2": 3.0,
+        "fp_normals_l2": 0.0
+      },
+      "ens3": {
+        "n": 25,
+        "dice_myo": 0.8418,
+        "hd95_myo": 3.17,
+        "dice_scar_path_raw": 0.6041,
+        "hd95_scar_path_raw": 17.03,
+        "fp_rate_normals_raw": NaN,
+        "dice_scar_all_l2": 0.5914,
+        "dice_scar_path_l2": 0.5914,
+        "dice_normals_l2": NaN,
+        "lost_pathological_l2": 1.0,
+        "fp_normals_l2": 0.0
+      }
+    },
+    "CMR-MULTI-LGE": {
+      "aux_ens3": {
+        "n": 35,
+        "dice_myo": 0.7023,
+        "hd95_myo": 10.47,
+        "dice_scar_path_raw": 0.3063,
+        "hd95_scar_path_raw": 36.17,
+        "fp_rate_normals_raw": 0.8889,
+        "dice_scar_all_l2": 0.4114,
+        "dice_scar_path_l2": 0.3231,
+        "dice_normals_l2": 0.6667,
+        "lost_pathological_l2": 4.0,
+        "fp_normals_l2": 3.0
+      },
+      "ens3": {
+        "n": 35,
+        "dice_myo": 0.7028,
+        "hd95_myo": 10.34,
+        "dice_scar_path_raw": 0.3161,
+        "hd95_scar_path_raw": 37.39,
+        "fp_rate_normals_raw": 1.0,
+        "dice_scar_all_l2": 0.4142,
+        "dice_scar_path_l2": 0.3268,
+        "dice_normals_l2": 0.6667,
+        "lost_pathological_l2": 4.0,
+        "fp_normals_l2": 3.0
+      }
+    }
+  },
+  "paired": {
+    "EMIDEC+MyoPS: aux_ens3-ens3": {
+      "n": 105,
+      "dice_scar_path_raw": [
+        -0.0042,
+        -0.0204,
+        0.0112
+      ],
+      "dice_scar_all_l2": [
+        -0.0218,
+        -0.0512,
+        0.0009
+      ],
+      "dice_myo": [
+        0.0129,
+        0.008,
+        0.0183
+      ],
+      "fp_rate_normals_raw": [
+        0.0,
+        -0.1538,
+        0.1538
+      ]
+    },
+    "EMIDEC: aux_ens3-ens3": {
+      "n": 80,
+      "dice_scar_path_raw": [
+        -0.008,
+        -0.0282,
+        0.0101
+      ],
+      "dice_scar_all_l2": [
+        -0.0154,
+        -0.0471,
+        0.0067
+      ],
+      "dice_myo": [
+        -0.0001,
+        -0.0018,
+        0.0017
+      ],
+      "fp_rate_normals_raw": [
+        0.0,
+        -0.1538,
+        0.1538
+      ]
+    },
+    "MyoPS: aux_ens3-ens3": {
+      "n": 25,
+      "dice_scar_path_raw": [
+        0.004,
+        -0.0243,
+        0.0303
+      ],
+      "dice_scar_all_l2": [
+        -0.0421,
+        -0.1132,
+        0.0135
+      ],
+      "dice_myo": [
+        0.0546,
+        0.0454,
+        0.064
+      ],
+      "fp_rate_normals_raw": [
+        NaN,
+        NaN,
+        NaN
+      ]
+    },
+    "CMR-MULTI-LGE: aux_ens3-ens3": {
+      "n": 35,
+      "dice_scar_path_raw": [
+        -0.0098,
+        -0.025,
+        0.0035
+      ],
+      "dice_scar_all_l2": [
+        -0.0028,
+        -0.0883,
+        0.0814
+      ],
+      "dice_myo": [
+        -0.0005,
+        -0.0076,
+        0.0065
+      ],
+      "fp_rate_normals_raw": [
+        -0.1111,
+        -0.3333,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "lambda": {
+    "0.1/fold0": 3.395507799043938,
+    "0.2/fold0": 3.1789719776635854,
+    "0.1/fold1": 3.936298133632978,
+    "0.2/fold1": 3.60187147820819,
+    "0.1/fold2": 3.82602415906694,
+    "0.2/fold2": 3.369106314102735,
+    "0.1/fold3": 3.339842019823014,
+    "0.2/fold3": 3.236089168022192,
+    "0.1/fold4": 3.669127939972307,
+    "0.2/fold4": 3.214549490166082
+  },
+  "n_calibration": {
+    "0": 20,
+    "1": 21,
+    "2": 21,
+    "3": 21,
+    "4": 21
+  },
+  "calibration_normals_with_scar": {
+    "0": 13,
+    "1": 18,
+    "2": 16,
+    "3": 15,
+    "4": 15
+  },
+  "systems": {
+    "s2026+raw+CRC(alpha=0.1)": {
+      "fp_normals": [
+        0.0385,
+        0.001,
+        0.1964
+      ],
+      "alpha": 0.1,
+      "lost_pathological": 5,
+      "lost_pathological_base": 0,
+      "fp_normals_base": 16,
+      "dice_all": 0.6564,
+      "dice_all_base": 0.5317,
+      "dice_path": 0.556,
+      "dice_path_base": 0.5802,
+      "delta_dice_all_vs_base": [
+        0.1247,
+        0.057,
+        0.1979
+      ]
+    },
+    "s2026+raw+CRC(alpha=0.2)": {
+      "fp_normals": [
+        0.1923,
+        0.0655,
+        0.3935
+      ],
+      "alpha": 0.2,
+      "lost_pathological": 3,
+      "lost_pathological_base": 0,
+      "fp_normals_base": 16,
+      "dice_all": 0.6279,
+      "dice_all_base": 0.5317,
+      "dice_path": 0.5687,
+      "dice_path_base": 0.5802,
+      "delta_dice_all_vs_base": [
+        0.0961,
+        0.0397,
+        0.1581
+      ]
+    },
+    "s2026+L2+CRC(alpha=0.1)": {
+      "fp_normals": [
+        0.0,
+        0.0,
+        0.1323
+      ],
+      "alpha": 0.1,
+      "lost_pathological": 6,
+      "lost_pathological_base": 4,
+      "fp_normals_base": 2,
+      "dice_all": 0.6682,
+      "dice_all_base": 0.6589,
+      "dice_path": 0.559,
+      "dice_path_base": 0.572,
+      "delta_dice_all_vs_base": [
+        0.0092,
+        -0.0196,
+        0.0416
+      ]
+    },
+    "s2026+L2+CRC(alpha=0.2)": {
+      "fp_normals": [
+        0.0385,
+        0.001,
+        0.1964
+      ],
+      "alpha": 0.2,
+      "lost_pathological": 4,
+      "lost_pathological_base": 4,
+      "fp_normals_base": 2,
+      "dice_all": 0.6684,
+      "dice_all_base": 0.6589,
+      "dice_path": 0.572,
+      "dice_path_base": 0.572,
+      "delta_dice_all_vs_base": [
+        0.0095,
+        0.0,
+        0.0286
+      ]
+    },
+    "s2026+L2 (reference)": {
+      "dice_all": 0.6589
+    },
+    "ens3+raw+CRC(alpha=0.1)": {
+      "fp_normals": [
+        0.0,
+        0.0,
+        0.1323
+      ],
+      "alpha": 0.1,
+      "lost_pathological": 8,
+      "lost_pathological_base": 0,
+      "fp_normals_base": 11,
+      "dice_all": 0.6692,
+      "dice_all_base": 0.5967,
+      "dice_path": 0.5603,
+      "dice_path_base": 0.6031,
+      "delta_dice_all_vs_base": [
+        0.0725,
+        0.0108,
+        0.1405
+      ]
+    },
+    "ens3+raw+CRC(alpha=0.2)": {
+      "fp_normals": [
+        0.0385,
+        0.001,
+        0.1964
+      ],
+      "alpha": 0.2,
+      "lost_pathological": 4,
+      "lost_pathological_base": 0,
+      "fp_normals_base": 11,
+      "dice_all": 0.6821,
+      "dice_all_base": 0.5967,
+      "dice_path": 0.5902,
+      "dice_path_base": 0.6031,
+      "delta_dice_all_vs_base": [
+        0.0855,
+        0.0303,
+        0.1471
+      ]
+    },
+    "ens3+L2+CRC(alpha=0.1)": {
+      "fp_normals": [
+        0.0,
+        0.0,
+        0.1323
+      ],
+      "alpha": 0.1,
+      "lost_pathological": 8,
+      "lost_pathological_base": 3,
+      "fp_normals_base": 0,
+      "dice_all": 0.6721,
+      "dice_all_base": 0.6975,
+      "dice_path": 0.5642,
+      "dice_path_base": 0.5979,
+      "delta_dice_all_vs_base": [
+        -0.0254,
+        -0.0504,
+        -0.0047
+      ]
+    },
+    "ens3+L2+CRC(alpha=0.2)": {
+      "fp_normals": [
+        0.0,
+        0.0,
+        0.1323
+      ],
+      "alpha": 0.2,
+      "lost_pathological": 4,
+      "lost_pathological_base": 3,
+      "fp_normals_base": 0,
+      "dice_all": 0.6947,
+      "dice_all_base": 0.6975,
+      "dice_path": 0.5943,
+      "dice_path_base": 0.5979,
+      "delta_dice_all_vs_base": [
+        -0.0027,
+        -0.0082,
+        0.0
+      ]
+    },
+    "ens3+L2 (reference)": {
+      "dice_all": 0.6975
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "n_slices": {
+    "scar": 78,
+    "healthy": 102
+  },
+  "scar": {
+    "n_patients": 24,
+    "d_DE": [
+      0.557,
+      0.441,
+      0.693
+    ],
+    "d_C0": [
+      0.78,
+      0.6,
+      0.989
+    ],
+    "d_T2": [
+      0.934,
+      0.74,
+      1.168
+    ]
+  },
+  "healthy": {
+    "n_patients": 25,
+    "d_DE": [
+      1.028,
+      0.853,
+      1.212
+    ],
+    "d_C0": [
+      1.115,
+      0.974,
+      1.258
+    ],
+    "d_T2": [
+      0.508,
+      0.405,
+      0.623
+    ]
+  },
+  "scar_minus_healthy_d_DE": [
+    -0.458,
+    -0.676,
+    -0.244
+  ],
+  "scar_minus_healthy_d_C0": [
+    -0.334,
+    -0.535,
+    -0.093
+  ],
+  "scar_minus_healthy_d_T2": [
+    0.422,
+    0.201,
+    0.683
+  ],
+  "scar_zone_C0_minus_DE": [
+    0.222,
+    0.078,
+    0.37
+  ],
+  "scar_zone_T2_minus_DE": [
+    0.377,
+    0.177,
+    0.602
+  ],
+  "sign_blood_brighter_share": {
+    "scar/DE": 0.449,
+    "scar/C0": 0.923,
+    "scar/T2": 0.115,
+    "healthy/DE": 0.99,
+    "healthy/C0": 1.0,
+    "healthy/T2": 0.373
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "ops": [
+    "sep5",
+    "sep5",
+    "conv5",
+    "dil3_2",
+    "conv3",
+    "sep3",
+    "conv5",
+    "dil3_4",
+    "conv5",
+    "dil3_2",
+    "sep3",
+    "conv3",
+    "dil3_4",
+    "conv5"
+  ],
+  "attention": "none",
+  "random_seed": 20273
+}

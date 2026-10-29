@@ -1,0 +1,71 @@
+# Совместное обучение EMIDEC + MyoPS на общей физической сетке.
+#
+# Геометрия задаётся не в пикселях, а в миллиметрах (см. cardiomri_gpu/geometry.py):
+#   ROI  140 мм -> 192 px = 0.729 мм/px  (родное разрешение MyoPS; EMIDEC апсемплится)
+#   кадр 360 мм -> 256 px = 1.406 мм/px  (примерно родное разрешение EMIDEC)
+# Ни одна когорта не прореживается там, где работают сегментаторы.
+#
+#   python scripts/train_joint.py --config configs/joint_physical.yaml --device cuda
+
+name: joint_physical
+device: cuda
+precision: bf16
+seed: 2026
+strict_determinism: false
+out_dir: outputs/runs
+
+data:
+  emidec_root: ${data_root}\emidec-dataset-1.0.1
+  myops_root: ${data_root}\MyoPS 2020 Dataset
+  split_manifest: data/emidec_manifest_seed2026.csv
+  roi_mode: physical
+  roi_size: 192
+  full_size: 256
+  crop_margin: 10
+  percentile_low: 1.0
+  percentile_high: 99.0
+
+model:
+  channels: [32, 64, 128, 256]
+  crop_channels: [32, 64, 128]
+  cbam_reduction: 16
+  num_classes: 3
+  pde_steps: 4
+  pde_eta: 5.0
+
+loss:
+  legacy_dice_ce: false
+  fibroseg_weights: [0.5, 0.3, 0.2, 0.1, 0.01]
+  evidence_penalty: 0.01
+  beta_kl: 0.001
+  lambda_mean: 0.01
+  lambda_scale: 0.001
+  eta: 5.0
+
+train:
+  epochs_crop: 60
+  epochs_myo: 120
+  epochs_scar: 200
+  epochs_baseline: 150
+  batch_size_myo: 32
+  batch_size_scar: 24
+  batch_size_baseline: 32
+  lr_myo: 0.001
+  lr_scar: 0.001
+  lr_baseline: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  fused_optimizer: true
+  scheduler: cosine
+  warmup_epochs: 5
+  grad_clip: 5.0
+  augment: true
+  channels_last: true
+  train_controls: true
+
+eval:
+  threshold_grid_start: 0.05
+  threshold_grid_stop: 0.95
+  threshold_grid_step: 0.025
+  bootstrap: 10000
+  evaluate_myops: true

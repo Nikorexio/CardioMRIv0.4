@@ -1,0 +1,76 @@
+# «Идеальная» GPU-конфигурация: то, ради чего пайплайн переносился на GPU.
+#
+# Снимаются ровно те ограничения, которые CPU-прогон был вынужден принять:
+#   фиксированный медианный ROI -> обучаемый CropNet + ROI по сердцу;
+#   сетка 64x64                 -> 192x192;
+#   каналы 8-16-32-64           -> 32-64-128-256;
+#   10/22/16 эпох               -> 120/200/150 с косинусным расписанием;
+#   objective 0.55*CE+0.45*Dice -> полный энергетический функционал
+#                                  0.5*Dice + 0.3*WCE + 0.2*Boundary
+#                                  + 0.1*KL(Dir) + 0.01*R_h;
+#   без PDE                     -> 4 явных шага анизотропной диффузии внутри сети.
+#
+#   python scripts/run_pipeline.py --config configs/gpu_full.yaml --device cuda
+
+name: gpu_full
+device: cuda
+precision: bf16          # Ampere+; на Turing поставить fp16, на Pascal — fp32
+seed: 2026
+strict_determinism: false   # режим производительности: autotuning cuDNN + TF32
+out_dir: outputs/runs
+
+data:
+  emidec_root: ${data_root}\emidec-dataset-1.0.1
+  myops_root: ${data_root}\MyoPS 2020 Dataset
+  split_manifest: data/emidec_manifest_seed2026.csv
+  roi_mode: heart        # ROI по разметке сердца при обучении, CropNet — на инференсе
+  roi_size: 192
+  full_size: 256
+  crop_margin: 10
+  percentile_low: 1.0
+  percentile_high: 99.0
+
+model:
+  channels: [32, 64, 128, 256]
+  crop_channels: [32, 64, 128]
+  cbam_reduction: 16
+  num_classes: 3
+  pde_steps: 4           # обучаемый слой анизотропной диффузии поверх Дирихле-среднего
+  pde_eta: 5.0
+
+loss:
+  legacy_dice_ce: false  # полный функционал модели
+  fibroseg_weights: [0.5, 0.3, 0.2, 0.1, 0.01]
+  evidence_penalty: 0.01
+  beta_kl: 0.001
+  lambda_mean: 0.01
+  lambda_scale: 0.001
+  eta: 5.0
+
+train:
+  epochs_crop: 60
+  epochs_myo: 120
+  epochs_scar: 200
+  epochs_baseline: 150
+  batch_size_myo: 32
+  batch_size_scar: 24
+  batch_size_baseline: 32
+  lr_myo: 0.001
+  lr_scar: 0.001
+  lr_baseline: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  fused_optimizer: true
+  scheduler: cosine
+  warmup_epochs: 5
+  grad_clip: 5.0
+  augment: true
+  channels_last: true
+  train_controls: true
+
+eval:
+  threshold_grid_start: 0.05
+  threshold_grid_stop: 0.95
+  threshold_grid_step: 0.025
+  bootstrap: 10000
+  evaluate_myops: true

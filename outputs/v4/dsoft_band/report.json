@@ -1,0 +1,35 @@
+{
+  "n": 79,
+  "ens3": {
+    "coverage": 0.3644,
+    "width": 9.5025
+  },
+  "edl_ens3": {
+    "coverage": 0.3151,
+    "width": 5.8282
+  },
+  "dsoft_ens3": {
+    "coverage": 0.3233,
+    "width": 6.1636
+  },
+  "dsoft_minus_ens3_coverage": [
+    -0.0411,
+    -0.0609,
+    -0.0209
+  ],
+  "dsoft_minus_ens3_width": [
+    -3.3389,
+    -3.907,
+    -2.8242
+  ],
+  "dsoft_minus_edl_ens3_coverage": [
+    0.0082,
+    -0.008,
+    0.0242
+  ],
+  "dsoft_minus_edl_ens3_width": [
+    0.3353,
+    0.1039,
+    0.6069
+  ]
+}

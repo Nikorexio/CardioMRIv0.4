@@ -1,0 +1,62 @@
+# Паритетная конфигурация: 1:1 протокол архивного CPU-прогона 2026-09-03.
+#
+# Назначение — честное сравнение CPU vs GPU. Всё, что влияет на числа
+# (split, seed, ROI, архитектура, эпохи, батчи, lr, objective), совпадает
+# с `A_D_CPU_reproduction_20260903`. Отличается только устройство.
+#
+#   python scripts/run_pipeline.py --config configs/parity_fixedroi.yaml --device cpu
+#   python scripts/run_pipeline.py --config configs/parity_fixedroi.yaml --device cuda
+
+name: parity_fixedroi
+device: auto
+precision: fp32
+seed: 2026
+strict_determinism: true
+out_dir: outputs/runs
+
+data:
+  emidec_root: ${data_root}\emidec-dataset-1.0.1
+  myops_root: ${data_root}\MyoPS 2020 Dataset
+  split_manifest: data/emidec_manifest_seed2026.csv
+  roi_mode: fixed
+  roi_size: 64
+  full_size: 256
+  percentile_low: 1.0
+  percentile_high: 99.0
+
+model:
+  channels: [8, 16, 32, 64]
+  crop_channels: [8, 16, 32]
+  cbam_reduction: 8
+  num_classes: 3
+  pde_steps: 0          # PDE-слой выключен: в CPU-прогоне его не было
+
+loss:
+  legacy_dice_ce: true  # 0.55*CE + 0.45*Dice + 0.01*mean(alpha-1)
+  evidence_penalty: 0.01
+
+train:
+  epochs_crop: 0        # CPU-прогон использовал фиксированный ROI вместо CropNet
+  epochs_myo: 10
+  epochs_scar: 22
+  epochs_baseline: 16
+  batch_size_myo: 64
+  batch_size_scar: 48
+  batch_size_baseline: 64
+  lr_myo: 0.0015
+  lr_scar: 0.001
+  lr_baseline: 0.001
+  weight_decay: 0.0001
+  optimizer: adamw
+  fused_optimizer: false   # fused AdamW недоступен на CPU -> одинаковый путь для обоих
+  scheduler: none
+  augment: false
+  channels_last: false     # одинаковый memory format на обоих устройствах
+  train_controls: true
+
+eval:
+  threshold_grid_start: 0.05
+  threshold_grid_stop: 0.95
+  threshold_grid_step: 0.025
+  bootstrap: 10000
+  evaluate_myops: true

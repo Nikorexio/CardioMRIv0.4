@@ -1,0 +1,196 @@
+{
+  "teacher": "outputs\\v4\\cv_nocmr_s2026",
+  "target_accuracy": 0.95,
+  "folds": {
+    "0": {
+      "tau": {
+        "outside": 0.6017670154571535,
+        "myocardium": -1.0,
+        "scar": -1.0
+      },
+      "kept_share_unlabelled": {
+        "outside": 0.9681511116862273,
+        "myocardium": 0.0,
+        "scar": 0.0
+      },
+      "check_on_heldout": {
+        "outside": {
+          "n_pixels": 4350851,
+          "accuracy": 0.9941275856148601,
+          "share_below_tau": 0.9780999165450621,
+          "accuracy_below_tau": 0.9970093291916212,
+          "ece_raw_confidence": 0.3826167034096944,
+          "ece_calibrated_u": 0.0009793307756605545
+        },
+        "myocardium": {
+          "n_pixels": 416136,
+          "accuracy": 0.7267960474460272,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.09945654980243163,
+          "ece_calibrated_u": 0.011591396560936022
+        },
+        "scar": {
+          "n_pixels": 99061,
+          "accuracy": 0.45524474818546146,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.34190984538165115,
+          "ece_calibrated_u": 0.04849182360404247
+        }
+      }
+    },
+    "1": {
+      "tau": {
+        "outside": 0.5997986793518066,
+        "myocardium": -1.0,
+        "scar": -1.0
+      },
+      "kept_share_unlabelled": {
+        "outside": 0.9742909163062886,
+        "myocardium": 0.0,
+        "scar": 0.0
+      },
+      "check_on_heldout": {
+        "outside": {
+          "n_pixels": 4230485,
+          "accuracy": 0.9952393165322652,
+          "share_below_tau": 0.9805497478421504,
+          "accuracy_below_tau": 0.9977431180408085,
+          "ece_raw_confidence": 0.3826452445135329,
+          "ece_calibrated_u": 0.0008122122131672071
+        },
+        "myocardium": {
+          "n_pixels": 392559,
+          "accuracy": 0.7320632057856271,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.09473529914685568,
+          "ece_calibrated_u": 0.008549302907825507
+        },
+        "scar": {
+          "n_pixels": 95548,
+          "accuracy": 0.4655461129484657,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.3469476353017005,
+          "ece_calibrated_u": 0.09307914937729976
+        }
+      }
+    },
+    "2": {
+      "tau": {
+        "outside": 0.5991428053379059,
+        "myocardium": -1.0,
+        "scar": -1.0
+      },
+      "kept_share_unlabelled": {
+        "outside": 0.9639212754395472,
+        "myocardium": 0.0,
+        "scar": 0.0
+      },
+      "check_on_heldout": {
+        "outside": {
+          "n_pixels": 4619452,
+          "accuracy": 0.995628485803078,
+          "share_below_tau": 0.9664839032854979,
+          "accuracy_below_tau": 0.9980797943657542,
+          "ece_raw_confidence": 0.38542305126760823,
+          "ece_calibrated_u": 0.003957932824035389
+        },
+        "myocardium": {
+          "n_pixels": 413878,
+          "accuracy": 0.7073702878626068,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.11265955439386745,
+          "ece_calibrated_u": 0.010452808129107762
+        },
+        "scar": {
+          "n_pixels": 127630,
+          "accuracy": 0.4316618349917731,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.36529679646651164,
+          "ece_calibrated_u": 0.05138984062337604
+        }
+      }
+    },
+    "3": {
+      "tau": {
+        "outside": 0.6131356334686279,
+        "myocardium": 0.1171953445672989,
+        "scar": -1.0
+      },
+      "kept_share_unlabelled": {
+        "outside": 0.9704726414969957,
+        "myocardium": 0.08454223234639846,
+        "scar": 0.0
+      },
+      "check_on_heldout": {
+        "outside": {
+          "n_pixels": 4442363,
+          "accuracy": 0.9934793712265296,
+          "share_below_tau": 0.9804291094626891,
+          "accuracy_below_tau": 0.996285549368121,
+          "ece_raw_confidence": 0.38337746697813185,
+          "ece_calibrated_u": 0.0010023022000682413
+        },
+        "myocardium": {
+          "n_pixels": 410545,
+          "accuracy": 0.7317760537821676,
+          "share_below_tau": 0.11364405850759357,
+          "accuracy_below_tau": 0.9245113168724279,
+          "ece_raw_confidence": 0.0935264034011738,
+          "ece_calibrated_u": 0.016808130743852446
+        },
+        "scar": {
+          "n_pixels": 123732,
+          "accuracy": 0.4525991659392881,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.3533886595271868,
+          "ece_calibrated_u": 0.09175031491238636
+        }
+      }
+    },
+    "4": {
+      "tau": {
+        "outside": 0.5948387134075165,
+        "myocardium": 0.11587632447481155,
+        "scar": -1.0
+      },
+      "kept_share_unlabelled": {
+        "outside": 0.9445665459670101,
+        "myocardium": 0.13982572666289395,
+        "scar": 0.0
+      },
+      "check_on_heldout": {
+        "outside": {
+          "n_pixels": 4435999,
+          "accuracy": 0.9917671306959267,
+          "share_below_tau": 0.9756260089328244,
+          "accuracy_below_tau": 0.9953864204981844,
+          "ece_raw_confidence": 0.3798925779064385,
+          "ece_calibrated_u": 0.002169466388778956
+        },
+        "myocardium": {
+          "n_pixels": 422983,
+          "accuracy": 0.7346938293028324,
+          "share_below_tau": 0.1709997801330077,
+          "accuracy_below_tau": 0.930540577906816,
+          "ece_raw_confidence": 0.09223216157506926,
+          "ece_calibrated_u": 0.016659355385309785
+        },
+        "scar": {
+          "n_pixels": 117658,
+          "accuracy": 0.5000084992095735,
+          "share_below_tau": 0.0,
+          "accuracy_below_tau": null,
+          "ece_raw_confidence": 0.30311555593193173,
+          "ece_calibrated_u": 0.026343149591889527
+        }
+      }
+    }
+  }
+}

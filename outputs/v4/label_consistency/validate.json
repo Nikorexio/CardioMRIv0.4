@@ -1,0 +1,197 @@
+{
+  "n_patients": 105,
+  "n_pathological": 79,
+  "runs": [
+    {
+      "px": 2,
+      "rep": 0,
+      "auroc": 0.6448,
+      "auroc_dilated": 0.4325,
+      "auroc_eroded": 0.8571,
+      "n_patches": 44142,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 1,
+      "auroc": 0.6766,
+      "auroc_dilated": 0.4226,
+      "auroc_eroded": 0.9306,
+      "n_patches": 44415,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 2,
+      "auroc": 0.5804,
+      "auroc_dilated": 0.2262,
+      "auroc_eroded": 0.9345,
+      "n_patches": 43490,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 3,
+      "auroc": 0.5903,
+      "auroc_dilated": 0.2837,
+      "auroc_eroded": 0.8968,
+      "n_patches": 44939,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 4,
+      "auroc": 0.7054,
+      "auroc_dilated": 0.4722,
+      "auroc_eroded": 0.9385,
+      "n_patches": 43972,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 5,
+      "auroc": 0.6885,
+      "auroc_dilated": 0.4206,
+      "auroc_eroded": 0.9563,
+      "n_patches": 44812,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 6,
+      "auroc": 0.6657,
+      "auroc_dilated": 0.3869,
+      "auroc_eroded": 0.9444,
+      "n_patches": 43943,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 7,
+      "auroc": 0.6171,
+      "auroc_dilated": 0.3611,
+      "auroc_eroded": 0.873,
+      "n_patches": 44776,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 8,
+      "auroc": 0.6597,
+      "auroc_dilated": 0.3452,
+      "auroc_eroded": 0.9742,
+      "n_patches": 42906,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 2,
+      "rep": 9,
+      "auroc": 0.622,
+      "auroc_dilated": 0.2619,
+      "auroc_eroded": 0.9821,
+      "n_patches": 42225,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 0,
+      "auroc": 0.6518,
+      "auroc_dilated": 0.3452,
+      "auroc_eroded": 0.9583,
+      "n_patches": 47820,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 1,
+      "auroc": 0.5724,
+      "auroc_dilated": 0.3472,
+      "auroc_eroded": 0.7976,
+      "n_patches": 47250,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 2,
+      "auroc": 0.5813,
+      "auroc_dilated": 0.2738,
+      "auroc_eroded": 0.8889,
+      "n_patches": 47989,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 3,
+      "auroc": 0.6111,
+      "auroc_dilated": 0.3552,
+      "auroc_eroded": 0.8671,
+      "n_patches": 48130,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 4,
+      "auroc": 0.4921,
+      "auroc_dilated": 0.1766,
+      "auroc_eroded": 0.8075,
+      "n_patches": 47279,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 5,
+      "auroc": 0.6081,
+      "auroc_dilated": 0.3274,
+      "auroc_eroded": 0.8889,
+      "n_patches": 46913,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 6,
+      "auroc": 0.6825,
+      "auroc_dilated": 0.4821,
+      "auroc_eroded": 0.8829,
+      "n_patches": 45290,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 7,
+      "auroc": 0.6181,
+      "auroc_dilated": 0.3175,
+      "auroc_eroded": 0.9187,
+      "n_patches": 47520,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 8,
+      "auroc": 0.5893,
+      "auroc_dilated": 0.4325,
+      "auroc_eroded": 0.746,
+      "n_patches": 48314,
+      "perturbed_without_patches": 0
+    },
+    {
+      "px": 1,
+      "rep": 9,
+      "auroc": 0.6726,
+      "auroc_dilated": 0.4266,
+      "auroc_eroded": 0.9187,
+      "n_patches": 45323,
+      "perturbed_without_patches": 0
+    }
+  ],
+  "auroc_2px": {
+    "mean": 0.645,
+    "min": 0.5804,
+    "max": 0.7054
+  },
+  "auroc_1px": {
+    "mean": 0.6079,
+    "min": 0.4921,
+    "max": 0.6825
+  },
+  "gate_2px_ge_0.75": false
+}

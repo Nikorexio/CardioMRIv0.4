@@ -1,0 +1,80 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "reference": "nocmr",
+  "means": {
+    "nocmr": {
+      "dice_myo": 0.8474,
+      "dice_scar_path_raw": 0.5792,
+      "hd95_scar_path_raw": 16.19,
+      "fp_rate_normals_raw": 0.6026,
+      "dice_scar_all_l2": 0.6677,
+      "dice_scar_path_l2": 0.571
+    },
+    "darts": {
+      "dice_myo": 0.8473,
+      "dice_scar_path_raw": 0.5752,
+      "hd95_scar_path_raw": 15.46,
+      "fp_rate_normals_raw": 0.6538,
+      "dice_scar_all_l2": 0.6493,
+      "dice_scar_path_l2": 0.5676
+    },
+    "random": {
+      "dice_myo": 0.8474,
+      "dice_scar_path_raw": 0.5811,
+      "hd95_scar_path_raw": 15.11,
+      "fp_rate_normals_raw": 0.6154,
+      "dice_scar_all_l2": 0.6659,
+      "dice_scar_path_l2": 0.5687
+    }
+  },
+  "paired": {
+    "darts-nocmr": {
+      "dice_scar_path_raw": [
+        -0.004,
+        -0.0219,
+        0.0095
+      ],
+      "fp_rate_normals_raw": [
+        0.0513,
+        -0.0641,
+        0.1667
+      ],
+      "dice_scar_all_l2": [
+        -0.0185,
+        -0.0443,
+        0.0041
+      ],
+      "dice_myo": [
+        -0.0,
+        -0.0001,
+        0.0
+      ]
+    },
+    "random-nocmr": {
+      "dice_scar_path_raw": [
+        0.0019,
+        -0.008,
+        0.0104
+      ],
+      "fp_rate_normals_raw": [
+        0.0128,
+        -0.141,
+        0.1538
+      ],
+      "dice_scar_all_l2": [
+        -0.0018,
+        -0.0193,
+        0.0144
+      ],
+      "dice_myo": [
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  }
+}

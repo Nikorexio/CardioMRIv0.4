@@ -1,0 +1,94 @@
+{
+  "mean_over_seeds": {
+    "base+keep_all": {
+      "dice_all": 0.4656,
+      "dice_pathological": 0.5288,
+      "fp_normals": 25.3333,
+      "lost_pathological": 2.3333,
+      "dice_all_EMIDEC": 0.4988,
+      "dice_all_MyoPS": 0.5485,
+      "dice_all_CMR-MULTI-LGE": 0.3308
+    },
+    "base+l2_A": {
+      "dice_all": 0.6166,
+      "dice_pathological": 0.5269,
+      "fp_normals": 4.0,
+      "lost_pathological": 5.6667,
+      "dice_all_EMIDEC": 0.6916,
+      "dice_all_MyoPS": 0.5447,
+      "dice_all_CMR-MULTI-LGE": 0.4967
+    },
+    "base+l2_A_ds": {
+      "dice_all": 0.6069,
+      "dice_pathological": 0.5172,
+      "fp_normals": 4.3333,
+      "lost_pathological": 7.6667,
+      "dice_all_EMIDEC": 0.6983,
+      "dice_all_MyoPS": 0.5294,
+      "dice_all_CMR-MULTI-LGE": 0.4535
+    },
+    "hnm+keep_all": {
+      "dice_all": 0.4901,
+      "dice_pathological": 0.5138,
+      "fp_normals": 20.3333,
+      "lost_pathological": 2.6667,
+      "dice_all_EMIDEC": 0.5314,
+      "dice_all_MyoPS": 0.5349,
+      "dice_all_CMR-MULTI-LGE": 0.3638
+    },
+    "hnm+l2_A": {
+      "dice_all": 0.6092,
+      "dice_pathological": 0.498,
+      "fp_normals": 2.0,
+      "lost_pathological": 11.3333,
+      "dice_all_EMIDEC": 0.68,
+      "dice_all_MyoPS": 0.5222,
+      "dice_all_CMR-MULTI-LGE": 0.5094
+    }
+  },
+  "paired_vs_base_l2_A": {
+    "base+keep_all": [
+      -0.151,
+      -0.2076,
+      -0.0994
+    ],
+    "base+l2_A_ds": [
+      -0.0097,
+      -0.0235,
+      0.0037
+    ],
+    "hnm+keep_all": [
+      -0.1265,
+      -0.1748,
+      -0.0828
+    ],
+    "hnm+l2_A": [
+      -0.0074,
+      -0.0254,
+      0.0122
+    ]
+  },
+  "lodo": {
+    "CMR-MULTI-LGE": {
+      "dice_all": 0.4967,
+      "dice_pathological": 0.3866,
+      "fp_normals": 1.6667,
+      "n_normals": 9.0,
+      "lost_pathological": 3.0
+    },
+    "EMIDEC": {
+      "dice_all": 0.6888,
+      "dice_pathological": 0.5884,
+      "fp_normals": 2.6667,
+      "n_normals": 26.0,
+      "lost_pathological": 1.3333
+    },
+    "MyoPS": {
+      "dice_all": 0.4428,
+      "dice_pathological": 0.4428,
+      "fp_normals": 0.0,
+      "n_normals": 0.0,
+      "lost_pathological": 6.3333
+    }
+  }
+}

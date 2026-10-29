@@ -1,0 +1,24 @@
+{
+  "n": 79,
+  "dice": 0.6031,
+  "loss_share": {
+    "fp_in_gt_myo": 0.0998,
+    "fp_out_gt_myo": 0.1367,
+    "fp_out_pred_myo": 0.0473,
+    "fn_out_pred_myo": 0.0635,
+    "fn_in_pred_myo": 0.0968
+  },
+  "delta": {
+    "dice_oracle": 0.1212,
+    "O6_confine_gt_myo": 0.0955,
+    "O2_add_out": 0.0832,
+    "O7_both": 0.1844,
+    "N1_confine_pred_myo": -0.0019
+  },
+  "myocardium": {
+    "myo_dice": 0.8435,
+    "gt_scar_in_pred_myo": 0.8262,
+    "gt_healthy_myo_in_pred_myo": 0.8887
+  },
+  "oracle_fp_share": 0.1656
+}

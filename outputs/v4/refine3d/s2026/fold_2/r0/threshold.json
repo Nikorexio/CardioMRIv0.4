@@ -1,0 +1,22 @@
+{
+  "scar": 0.7250000834465027,
+  "val_dice_scar_pathological": 0.5795542221076312,
+  "val_normal_fp": 1.0,
+  "n_val": 11,
+  "n_val_pathological": 5,
+  "val_dice_scar_pathological_2d_input": {
+    "scar": 0.7000000476837158,
+    "val_dice_scar_pathological": 0.5898957013180464,
+    "val_normal_fp": 0.6666666666666666,
+    "n_val": 11,
+    "n_val_pathological": 5
+  },
+  "seconds": 284.9552813000046,
+  "history_last": [
+    0.21837983385836968,
+    0.21785830869700712,
+    0.217399422703263,
+    0.21988410029043484,
+    0.21864511133798548
+  ]
+}

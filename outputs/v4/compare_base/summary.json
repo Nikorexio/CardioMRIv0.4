@@ -1,0 +1,142 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "per_dataset": {
+    "v4/CMR-MULTI-LGE": {
+      "n": 35,
+      "dice_myo": 0.78,
+      "hd95_myo": 5.948,
+      "dice_scar_all": 0.3308,
+      "dice_scar_path": 0.394,
+      "hd95_scar_path": 27.36,
+      "fp_normals_per_seed": "7/7/9 of 9"
+    },
+    "v4/EMIDEC": {
+      "n": 80,
+      "dice_myo": 0.852,
+      "hd95_myo": 2.871,
+      "dice_scar_all": 0.4988,
+      "dice_scar_path": 0.5847,
+      "hd95_scar_path": 14.99,
+      "fp_normals_per_seed": "19/16/18 of 26"
+    },
+    "v4/MyoPS": {
+      "n": 25,
+      "dice_myo": 0.834,
+      "hd95_myo": 3.471,
+      "dice_scar_all": 0.5485,
+      "dice_scar_path": 0.5485,
+      "hd95_scar_path": 18.77
+    },
+    "v4/EMIDEC+MyoPS": {
+      "n": 105,
+      "dice_myo": 0.8477,
+      "hd95_myo": 3.014,
+      "dice_scar_all": 0.5106,
+      "dice_scar_path": 0.5732,
+      "hd95_scar_path": 16.19,
+      "fp_normals_per_seed": "19/16/18 of 26"
+    },
+    "v1/EMIDEC": {
+      "n": 80,
+      "dice_myo": 0.8526,
+      "hd95_myo": 2.816,
+      "dice_scar_all": 0.5455,
+      "dice_scar_path": 0.5859,
+      "hd95_scar_path": 14.89,
+      "fp_normals_per_seed": "15/13/14 of 26"
+    },
+    "v1/MyoPS": {
+      "n": 25,
+      "dice_myo": 0.8339,
+      "hd95_myo": 3.409,
+      "dice_scar_all": 0.5724,
+      "dice_scar_path": 0.5724,
+      "hd95_scar_path": 18.96
+    },
+    "v1/EMIDEC+MyoPS": {
+      "n": 105,
+      "dice_myo": 0.8482,
+      "hd95_myo": 2.957,
+      "dice_scar_all": 0.5519,
+      "dice_scar_path": 0.5816,
+      "hd95_scar_path": 16.18,
+      "fp_normals_per_seed": "15/13/14 of 26"
+    }
+  },
+  "per_seed": {
+    "v4": {
+      "2026": {
+        "dice_myo": 0.8494,
+        "dice_scar_path": 0.5808
+      },
+      "2027": {
+        "dice_myo": 0.8458,
+        "dice_scar_path": 0.5678
+      },
+      "2028": {
+        "dice_myo": 0.8479,
+        "dice_scar_path": 0.571
+      }
+    },
+    "v1": {
+      "2026": {
+        "dice_myo": 0.8482,
+        "dice_scar_path": 0.5771
+      },
+      "2027": {
+        "dice_myo": 0.8476,
+        "dice_scar_path": 0.5836
+      },
+      "2028": {
+        "dice_myo": 0.8488,
+        "dice_scar_path": 0.5841
+      }
+    }
+  },
+  "paired_v4_minus_v1": {
+    "dice_myo/all": [
+      -0.0005,
+      -0.0034,
+      0.0026
+    ],
+    "hd95_myo/all": [
+      0.0569,
+      -0.0662,
+      0.1782
+    ],
+    "dice_scar/all": [
+      -0.0412,
+      -0.0806,
+      -0.0052
+    ],
+    "dice_scar/pathological": [
+      -0.0084,
+      -0.0209,
+      0.0036
+    ],
+    "hd95_scar/pathological (finite)": [
+      0.0089,
+      -1.1417,
+      1.1524
+    ],
+    "dice_scar/pathological/EMIDEC": [
+      -0.0012,
+      -0.0147,
+      0.0126
+    ],
+    "dice_scar/pathological/MyoPS": [
+      -0.0239,
+      -0.0475,
+      -0.0002
+    ],
+    "fp_rate_normals": [
+      0.141,
+      -0.0,
+      0.2821
+    ]
+  }
+}

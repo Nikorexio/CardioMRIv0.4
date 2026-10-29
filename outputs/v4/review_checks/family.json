@@ -1,0 +1,17 @@
+{
+  "m": 55,
+  "significant_unadjusted": 20,
+  "significant_holm": 11,
+  "lost_after_holm": [
+    "EMIDEC test v4_s2026 - v1_ens: scar all [~372]",
+    "K1 none - K0: scar path. [~505]",
+    "pu - nocmr: scar path. [~716]",
+    "pall - nocmr: scar path.",
+    "EMIDEC test v4_ens15 - v4_s2026: scar all + L2 [~830]",
+    "A - (2D + L2): scar path. [~1062]",
+    "ens3 + L2: handoff 20 % gain > 0 [~1139]",
+    "edl - nocmr: scar all + L2, non-inf. -0.02",
+    "bias scar volume != 0 (ml)"
+  ],
+  "note": "p from CIs by normal approximation; descriptive"
+}

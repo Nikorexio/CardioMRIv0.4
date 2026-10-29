@@ -1,0 +1,398 @@
+{
+  "cv_nocmr_s2026": {
+    "0": {
+      "prefix": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.8424336853613472,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.6235991111299453,
+        "val_normal_scar_fp_case_fraction": 0.5,
+        "n_val_all": 11,
+        "n_val_pathological": 6,
+        "n_val_normal": 2
+      },
+      "has_scar": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.8424336853613472,
+        "scar": 0.699999988079071,
+        "val_patient_dice_scar_pathological": 0.6215831308533685,
+        "val_normal_scar_fp_case_fraction": 0.5,
+        "n_val_all": 11,
+        "n_val_pathological": 9,
+        "n_val_normal": 2
+      },
+      "saved": {
+        "myo": 0.45000001788139343,
+        "scar": 0.7250000238418579
+      }
+    },
+    "1": {
+      "prefix": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8571956794091032,
+        "scar": 0.4749999940395355,
+        "val_patient_dice_scar_pathological": 0.6586702722774733,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8571956794091032,
+        "scar": 0.4749999940395355,
+        "val_patient_dice_scar_pathological": 0.6374442579235271,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.42500001192092896,
+        "scar": 0.4749999940395355
+      }
+    },
+    "2": {
+      "prefix": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8235383673647487,
+        "scar": 0.6000000238418579,
+        "val_patient_dice_scar_pathological": 0.5453597780251598,
+        "val_normal_scar_fp_case_fraction": 1.0,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8235383673647487,
+        "scar": 0.6500000357627869,
+        "val_patient_dice_scar_pathological": 0.5432392190305464,
+        "val_normal_scar_fp_case_fraction": 1.0,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.3499999940395355,
+        "scar": 0.6000000238418579
+      }
+    },
+    "3": {
+      "prefix": {
+        "myo": 0.32500001788139343,
+        "val_patient_dice_myo_all": 0.8543182985179799,
+        "scar": 0.6000000238418579,
+        "val_patient_dice_scar_pathological": 0.6516111469326238,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.32500001788139343,
+        "val_patient_dice_myo_all": 0.8543182985179799,
+        "scar": 0.6000000238418579,
+        "val_patient_dice_scar_pathological": 0.6778819738600149,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.32500001788139343,
+        "scar": 0.625
+      }
+    },
+    "4": {
+      "prefix": {
+        "myo": 0.4000000059604645,
+        "val_patient_dice_myo_all": 0.8675057164279368,
+        "scar": 0.675000011920929,
+        "val_patient_dice_scar_pathological": 0.6653231977208023,
+        "val_normal_scar_fp_case_fraction": 1.0,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.4000000059604645,
+        "val_patient_dice_myo_all": 0.8675057164279368,
+        "scar": 0.42500001192092896,
+        "val_patient_dice_scar_pathological": 0.6082852346818406,
+        "val_normal_scar_fp_case_fraction": 1.0,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.4000000059604645,
+        "scar": 0.675000011920929
+      }
+    }
+  },
+  "cv_nocmr_s2027": {
+    "0": {
+      "prefix": {
+        "myo": 0.4749999940395355,
+        "val_patient_dice_myo_all": 0.8474067803520205,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.6282669772954004,
+        "val_normal_scar_fp_case_fraction": 0.5,
+        "n_val_all": 11,
+        "n_val_pathological": 6,
+        "n_val_normal": 2
+      },
+      "has_scar": {
+        "myo": 0.4749999940395355,
+        "val_patient_dice_myo_all": 0.8474067803520205,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.6186070537402908,
+        "val_normal_scar_fp_case_fraction": 0.5,
+        "n_val_all": 11,
+        "n_val_pathological": 9,
+        "n_val_normal": 2
+      },
+      "saved": {
+        "myo": 0.4749999940395355,
+        "scar": 0.699999988079071
+      }
+    },
+    "1": {
+      "prefix": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8549864319495668,
+        "scar": 0.5,
+        "val_patient_dice_scar_pathological": 0.5969927731611525,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8549864319495668,
+        "scar": 0.5,
+        "val_patient_dice_scar_pathological": 0.5843985898971242,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.42500001192092896,
+        "scar": 0.5
+      }
+    },
+    "2": {
+      "prefix": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8332185866154751,
+        "scar": 0.574999988079071,
+        "val_patient_dice_scar_pathological": 0.5550230222153042,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.42500001192092896,
+        "val_patient_dice_myo_all": 0.8332185866154751,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.5559920148745351,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.42500001192092896,
+        "scar": 0.574999988079071
+      }
+    },
+    "3": {
+      "prefix": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8587718947660764,
+        "scar": 0.6000000238418579,
+        "val_patient_dice_scar_pathological": 0.6522706098733408,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8587718947660764,
+        "scar": 0.6000000238418579,
+        "val_patient_dice_scar_pathological": 0.6649154373898865,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.3499999940395355,
+        "scar": 0.6000000238418579
+      }
+    },
+    "4": {
+      "prefix": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.8685873046901494,
+        "scar": 0.4749999940395355,
+        "val_patient_dice_scar_pathological": 0.6090157407398554,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.8685873046901494,
+        "scar": 0.5250000357627869,
+        "val_patient_dice_scar_pathological": 0.5912883379827447,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.45000001788139343,
+        "scar": 0.45000001788139343
+      }
+    }
+  },
+  "cv_nocmr_s2028": {
+    "0": {
+      "prefix": {
+        "myo": 0.5,
+        "val_patient_dice_myo_all": 0.8493804311122624,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.5838222349674966,
+        "val_normal_scar_fp_case_fraction": 1.0,
+        "n_val_all": 11,
+        "n_val_pathological": 6,
+        "n_val_normal": 2
+      },
+      "has_scar": {
+        "myo": 0.5,
+        "val_patient_dice_myo_all": 0.8493804311122624,
+        "scar": 0.7750000357627869,
+        "val_patient_dice_scar_pathological": 0.6046786505699254,
+        "val_normal_scar_fp_case_fraction": 0.5,
+        "n_val_all": 11,
+        "n_val_pathological": 9,
+        "n_val_normal": 2
+      },
+      "saved": {
+        "myo": 0.5,
+        "scar": 0.7250000238418579
+      }
+    },
+    "1": {
+      "prefix": {
+        "myo": 0.4000000059604645,
+        "val_patient_dice_myo_all": 0.8555912368522748,
+        "scar": 0.7250000238418579,
+        "val_patient_dice_scar_pathological": 0.602050738512682,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.4000000059604645,
+        "val_patient_dice_myo_all": 0.8555912368522748,
+        "scar": 0.574999988079071,
+        "val_patient_dice_scar_pathological": 0.6065652747224624,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.4000000059604645,
+        "scar": 0.699999988079071
+      }
+    },
+    "2": {
+      "prefix": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8387282112084413,
+        "scar": 0.6500000357627869,
+        "val_patient_dice_scar_pathological": 0.5691085255522962,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8387282112084413,
+        "scar": 0.6500000357627869,
+        "val_patient_dice_scar_pathological": 0.5555825401070401,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.3499999940395355,
+        "scar": 0.6500000357627869
+      }
+    },
+    "3": {
+      "prefix": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8500557720726797,
+        "scar": 0.6500000357627869,
+        "val_patient_dice_scar_pathological": 0.550482907972134,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.3499999940395355,
+        "val_patient_dice_myo_all": 0.8500557720726797,
+        "scar": 0.574999988079071,
+        "val_patient_dice_scar_pathological": 0.615111661047522,
+        "val_normal_scar_fp_case_fraction": 0.3333333333333333,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.3499999940395355,
+        "scar": 0.6500000357627869
+      }
+    },
+    "4": {
+      "prefix": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.869082008295279,
+        "scar": 0.5,
+        "val_patient_dice_scar_pathological": 0.6226921200243167,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 5,
+        "n_val_normal": 3
+      },
+      "has_scar": {
+        "myo": 0.45000001788139343,
+        "val_patient_dice_myo_all": 0.869082008295279,
+        "scar": 0.5250000357627869,
+        "val_patient_dice_scar_pathological": 0.5892018149773358,
+        "val_normal_scar_fp_case_fraction": 0.6666666666666666,
+        "n_val_all": 11,
+        "n_val_pathological": 8,
+        "n_val_normal": 3
+      },
+      "saved": {
+        "myo": 0.4000000059604645,
+        "scar": 0.5
+      }
+    }
+  }
+}

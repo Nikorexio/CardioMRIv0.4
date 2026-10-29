@@ -1,0 +1,7 @@
+dataset,n,window_coverage,frame_coverage,neg_fraction_raw,pad_scaled_median,myo_med,myo_sd,scar_med,scar_vs_myo,blood_med,blood_vs_myo
+ACDC,100,1.0,0.867,0.0,,0.232,0.068,,,0.767,6.991
+CMR-MULTI-CINE,120,1.0,0.278,0.0,0.0,0.243,0.09,,,0.737,5.304
+CMR-MULTI-LGE,35,0.784,0.128,0.139,0.156,0.287,0.106,0.642,2.615,0.736,3.831
+EMIDEC,80,1.0,0.774,0.0,,0.36,0.104,0.599,2.054,0.568,2.006
+MyoPS,25,1.0,0.946,0.0,,0.239,0.169,0.661,2.636,0.749,2.721
+Sunnybrook,43,1.0,0.938,0.0,,0.172,0.077,,,0.534,4.712

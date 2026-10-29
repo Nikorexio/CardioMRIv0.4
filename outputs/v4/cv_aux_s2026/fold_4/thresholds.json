@@ -1,0 +1,10 @@
+{
+  "myo": 0.45000001788139343,
+  "val_patient_dice_myo_all": 0.886605749441832,
+  "scar": 0.574999988079071,
+  "val_patient_dice_scar_pathological": 0.58348649448485,
+  "val_normal_scar_fp_case_fraction": 1.0,
+  "n_val_all": 11,
+  "n_val_pathological": 5,
+  "n_val_normal": 3
+}

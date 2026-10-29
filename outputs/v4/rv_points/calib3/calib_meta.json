@@ -1,0 +1,198 @@
+[
+  {
+    "id": "calib3_00",
+    "case_id": "CMRM_LGE_SAX_006",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 7,
+    "fold": 0
+  },
+  {
+    "id": "calib3_01",
+    "case_id": "CMRM_LGE_SAX_043",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 5,
+    "fold": 1
+  },
+  {
+    "id": "calib3_02",
+    "case_id": "CMRM_LGE_SAX_029",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 3,
+    "fold": 1
+  },
+  {
+    "id": "calib3_03",
+    "case_id": "MyoPS_104",
+    "dataset": "MyoPS",
+    "slice": 3,
+    "fold": 2
+  },
+  {
+    "id": "calib3_04",
+    "case_id": "MyoPS_108",
+    "dataset": "MyoPS",
+    "slice": 0,
+    "fold": 3
+  },
+  {
+    "id": "calib3_05",
+    "case_id": "MyoPS_117",
+    "dataset": "MyoPS",
+    "slice": 3,
+    "fold": 3
+  },
+  {
+    "id": "calib3_06",
+    "case_id": "MyoPS_122",
+    "dataset": "MyoPS",
+    "slice": 4,
+    "fold": 1
+  },
+  {
+    "id": "calib3_07",
+    "case_id": "MyoPS_124",
+    "dataset": "MyoPS",
+    "slice": 0,
+    "fold": 0
+  },
+  {
+    "id": "calib3_08",
+    "case_id": "MyoPS_123",
+    "dataset": "MyoPS",
+    "slice": 0,
+    "fold": 2
+  },
+  {
+    "id": "calib3_09",
+    "case_id": "CMRM_LGE_SAX_003",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 7,
+    "fold": 3
+  },
+  {
+    "id": "calib3_11",
+    "case_id": "MyoPS_106",
+    "dataset": "MyoPS",
+    "slice": 1,
+    "fold": 0
+  },
+  {
+    "id": "calib3_12",
+    "case_id": "CMRM_LGE_SAX_018",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 6,
+    "fold": 0
+  },
+  {
+    "id": "calib3_13",
+    "case_id": "CMRM_LGE_SAX_045",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 3,
+    "fold": 0
+  },
+  {
+    "id": "calib3_15",
+    "case_id": "CMRM_LGE_SAX_044",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 7,
+    "fold": 3
+  },
+  {
+    "id": "calib3_16",
+    "case_id": "CMRM_LGE_SAX_038",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 3,
+    "fold": 0
+  },
+  {
+    "id": "calib3_17",
+    "case_id": "CMRM_LGE_SAX_033",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 5,
+    "fold": 2
+  },
+  {
+    "id": "calib3_18",
+    "case_id": "MyoPS_110",
+    "dataset": "MyoPS",
+    "slice": 3,
+    "fold": 0
+  },
+  {
+    "id": "calib3_19",
+    "case_id": "MyoPS_109",
+    "dataset": "MyoPS",
+    "slice": 4,
+    "fold": 2
+  },
+  {
+    "id": "calib3_20",
+    "case_id": "CMRM_LGE_SAX_046",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 3,
+    "fold": 1
+  },
+  {
+    "id": "calib3_21",
+    "case_id": "MyoPS_115",
+    "dataset": "MyoPS",
+    "slice": 4,
+    "fold": 0
+  },
+  {
+    "id": "calib3_22",
+    "case_id": "MyoPS_112",
+    "dataset": "MyoPS",
+    "slice": 3,
+    "fold": 0
+  },
+  {
+    "id": "calib3_23",
+    "case_id": "CMRM_LGE_SAX_036",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 5,
+    "fold": 1
+  },
+  {
+    "id": "calib3_24",
+    "case_id": "CMRM_LGE_SAX_041",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 7,
+    "fold": 0
+  },
+  {
+    "id": "calib3_25",
+    "case_id": "CMRM_LGE_SAX_015",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 6,
+    "fold": 2
+  },
+  {
+    "id": "calib3_26",
+    "case_id": "CMRM_LGE_SAX_014",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 2,
+    "fold": 1
+  },
+  {
+    "id": "calib3_27",
+    "case_id": "MyoPS_120",
+    "dataset": "MyoPS",
+    "slice": 1,
+    "fold": 3
+  },
+  {
+    "id": "calib3_28",
+    "case_id": "MyoPS_105",
+    "dataset": "MyoPS",
+    "slice": 0,
+    "fold": 3
+  },
+  {
+    "id": "calib3_29",
+    "case_id": "CMRM_LGE_SAX_040",
+    "dataset": "CMR-MULTI-LGE",
+    "slice": 4,
+    "fold": 2
+  }
+]

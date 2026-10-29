@@ -1,0 +1,140 @@
+{
+  "all": {
+    "slices": 338,
+    "ref_contact_slices": 248,
+    "patients": 48,
+    "rv_dice_mean": 0.6824,
+    "r": {
+      "patient_mean_deg": 23.24,
+      "median_deg": 8.36,
+      "mean_deg": 24.62,
+      "le15": 0.615,
+      "le30": 0.734,
+      "missed": 0.117,
+      "found_median_deg": 6.58,
+      "presence_acc": 0.852
+    },
+    "h": {
+      "patient_mean_deg": 24.94,
+      "median_deg": 7.88,
+      "mean_deg": 25.71,
+      "le15": 0.625,
+      "le30": 0.738,
+      "missed": 0.077,
+      "found_median_deg": 6.86,
+      "presence_acc": 0.84
+    },
+    "f": {
+      "patient_mean_deg": 24.94,
+      "median_deg": 7.88,
+      "mean_deg": 25.71,
+      "le15": 0.625,
+      "le30": 0.738,
+      "missed": 0.077,
+      "found_median_deg": 6.86,
+      "presence_acc": 0.837
+    },
+    "g": {
+      "patient_mean_deg": 21.81,
+      "median_deg": 8.23,
+      "mean_deg": 23.32,
+      "le15": 0.621,
+      "le30": 0.748,
+      "missed": 0.093,
+      "found_median_deg": 6.66,
+      "presence_acc": 0.864
+    }
+  },
+  "CMR-MULTI-LGE": {
+    "slices": 257,
+    "ref_contact_slices": 177,
+    "patients": 28,
+    "rv_dice_mean": 0.6606,
+    "r": {
+      "patient_mean_deg": 29.92,
+      "median_deg": 10.93,
+      "mean_deg": 28.7,
+      "le15": 0.559,
+      "le30": 0.678,
+      "missed": 0.147,
+      "found_median_deg": 7.6,
+      "presence_acc": 0.837
+    },
+    "h": {
+      "patient_mean_deg": 30.02,
+      "median_deg": 10.74,
+      "mean_deg": 29.21,
+      "le15": 0.576,
+      "le30": 0.695,
+      "missed": 0.102,
+      "found_median_deg": 7.87,
+      "presence_acc": 0.817
+    },
+    "f": {
+      "patient_mean_deg": 30.02,
+      "median_deg": 10.74,
+      "mean_deg": 29.21,
+      "le15": 0.576,
+      "le30": 0.695,
+      "missed": 0.102,
+      "found_median_deg": 7.87,
+      "presence_acc": 0.813
+    },
+    "g": {
+      "patient_mean_deg": 28.26,
+      "median_deg": 10.08,
+      "mean_deg": 27.27,
+      "le15": 0.568,
+      "le30": 0.692,
+      "missed": 0.119,
+      "found_median_deg": 7.65,
+      "presence_acc": 0.852
+    }
+  },
+  "MyoPS": {
+    "slices": 81,
+    "ref_contact_slices": 71,
+    "patients": 20,
+    "rv_dice_mean": 0.7514,
+    "r": {
+      "patient_mean_deg": 13.9,
+      "median_deg": 5.13,
+      "mean_deg": 14.44,
+      "le15": 0.754,
+      "le30": 0.873,
+      "missed": 0.042,
+      "found_median_deg": 4.93,
+      "presence_acc": 0.901
+    },
+    "h": {
+      "patient_mean_deg": 17.83,
+      "median_deg": 5.15,
+      "mean_deg": 16.97,
+      "le15": 0.746,
+      "le30": 0.845,
+      "missed": 0.014,
+      "found_median_deg": 5.12,
+      "presence_acc": 0.914
+    },
+    "f": {
+      "patient_mean_deg": 17.83,
+      "median_deg": 5.15,
+      "mean_deg": 16.97,
+      "le15": 0.746,
+      "le30": 0.845,
+      "missed": 0.014,
+      "found_median_deg": 5.12,
+      "presence_acc": 0.914
+    },
+    "g": {
+      "patient_mean_deg": 12.77,
+      "median_deg": 5.13,
+      "mean_deg": 13.49,
+      "le15": 0.754,
+      "le30": 0.887,
+      "missed": 0.028,
+      "found_median_deg": 4.94,
+      "presence_acc": 0.901
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+ "ls2": {
+  "n": 79,
+  "mean_abs_volume_change": 0.296,
+  "volume_change_sd": 0.403,
+  "mean_changed_share": 0.296
+ },
+ "ls4": {
+  "n": 79,
+  "mean_abs_volume_change": 0.498,
+  "volume_change_sd": 0.628,
+  "mean_changed_share": 0.498
+ },
+ "lg": {
+  "n": 79,
+  "mean_abs_volume_change": 0.118,
+  "volume_change_sd": 0.155,
+  "mean_changed_share": 0.118
+ }
+}

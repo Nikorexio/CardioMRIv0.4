@@ -1,0 +1,16 @@
+{
+  "slices": 19,
+  "skipped": 9,
+  "skip_rate": 0.321,
+  "both_le30_fraction": 0.842,
+  "median_deg": 5.3,
+  "mean_deg": 9.8,
+  "le15": 0.816,
+  "le30": 0.921,
+  "per_dataset": {
+    "CMR-MULTI-LGE": 6.0,
+    "MyoPS": 3.6
+  },
+  "gate_B_median_le_20": true,
+  "gate_v2": true
+}

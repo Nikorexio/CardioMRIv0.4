@@ -1,0 +1,8 @@
+# Pin the CUDA build of torch in .venv (pip install ... -c configs/constraints_torch.txt).
+# nnunetv2 -> dynamic-network-architectures -> timm -> torchvision; the newest torchvision
+# requires torch>=2.14 and would replace torch 2.9.0+cu129 with a CPU wheel from PyPI.
+# torchvision 0.24.0 is the release paired with torch 2.9.0. The PyTorch cu129 index has no
+# Windows wheel of it (only 0.23.0+cu129), so the PyPI wheel (CPU ops, 4.3 MB) is used: nnU-Net
+# does not call torchvision ops, timm only imports it.
+torch==2.9.0+cu129
+torchvision==0.24.0

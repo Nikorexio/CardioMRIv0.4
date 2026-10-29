@@ -1,0 +1,76 @@
+# Whitelist: everything in the root is ignored unless listed below.
+# Code, configs, split manifests and result summaries go to git; journals, reports, letters, prompts, drafts
+# and the manuscript (paper2/, until the preprint is public) stay local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CITATION.cff
+!/INSTALL.md
+!/HARDWARE.md
+!/requirements-gpu.txt
+!/requirements-cpu.txt
+
+!/cardiomri_gpu/
+!/configs/
+!/data/
+!/docs/
+!/scripts/
+!/tests/
+!/outputs/
+
+# Local data locations (the template configs/paths.example.json is committed)
+/configs/paths.json
+
+# Python, tools, environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv*/
+.idea/
+.vscode/
+
+# Backups made before edits (*.bak_<date>) and Office lock files
+*.bak*
+~$*
+
+# Results: only the json / csv summaries (splits, thresholds, per-patient scores, reports) behind the paper's numbers.
+# Weights, probability maps, caches, logs, run logs and images stay local.
+/outputs/**
+!/outputs/**/
+!/outputs/**/*.json
+!/outputs/**/*.csv
+/outputs/v4/oppoint/cache/
+/outputs/v4/oppoint/candidates_fold_*.csv
+# Per-patient clinical variables of EMIDEC (troponin, LVEF): keep local until redistribution is confirmed by the licence
+/outputs/v4/scar_volume/patients.csv
+
+# Model weights and training snapshots: not in git
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+**/checkpoints/
+
+# Images, predictions and archives
+*.nii
+*.nii.gz
+*.nrrd
+*.dcm
+*.zip
+*.7z
+*.tar*
+
+# Secrets, OS files
+.env*
+*.pem
+*.key
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,129 @@
+{
+  "n": 79,
+  "excess_composition_pooled": {
+    "lt2": 0.2666,
+    "2to3": 0.2101,
+    "3to5": 0.3331,
+    "ge5": 0.1901
+  },
+  "excess_composition_patient_mean": {
+    "lt2": [
+      0.2113,
+      0.1787,
+      0.2443
+    ],
+    "2to3": [
+      0.215,
+      0.1923,
+      0.2382
+    ],
+    "3to5": [
+      0.3758,
+      0.3438,
+      0.4096
+    ],
+    "ge5": [
+      0.198,
+      0.164,
+      0.2346
+    ]
+  },
+  "excess_fwhm_patient_mean": [
+    0.8553,
+    0.7992,
+    0.908
+  ],
+  "inclusion_grey": {
+    "expert": [
+      0.5867,
+      0.55,
+      0.6221
+    ],
+    "model": [
+      0.5298,
+      0.4887,
+      0.5703
+    ],
+    "by_dataset": {
+      "EMIDEC": {
+        "expert": 0.605,
+        "model": 0.534,
+        "n": 54
+      },
+      "MyoPS": {
+        "expert": 0.547,
+        "model": 0.52,
+        "n": 25
+      }
+    }
+  },
+  "inclusion_core": {
+    "expert": [
+      0.8594,
+      0.8246,
+      0.8882
+    ],
+    "model": [
+      0.7707,
+      0.7243,
+      0.8139
+    ],
+    "by_dataset": {
+      "EMIDEC": {
+        "expert": 0.914,
+        "model": 0.791,
+        "n": 54
+      },
+      "MyoPS": {
+        "expert": 0.748,
+        "model": 0.729,
+        "n": 25
+      }
+    }
+  },
+  "inclusion_plain": {
+    "expert": [
+      0.1762,
+      0.1458,
+      0.2084
+    ],
+    "model": [
+      0.1258,
+      0.101,
+      0.1524
+    ],
+    "by_dataset": {
+      "EMIDEC": {
+        "expert": 0.166,
+        "model": 0.123,
+        "n": 54
+      },
+      "MyoPS": {
+        "expert": 0.198,
+        "model": 0.132,
+        "n": 25
+      }
+    }
+  },
+  "spearman_expert_grey_vs_P": [
+    -0.178,
+    -0.391,
+    0.048
+  ],
+  "spearman_model_minus_expert_grey_vs_excess": [
+    0.604,
+    0.415,
+    0.751
+  ],
+  "oracle_drop_lt2": [
+    -0.0195,
+    -0.0308,
+    -0.0084
+  ],
+  "oracle_O7": [
+    0.0301,
+    0.0151,
+    0.0478
+  ],
+  "dice_base": 0.6031
+}

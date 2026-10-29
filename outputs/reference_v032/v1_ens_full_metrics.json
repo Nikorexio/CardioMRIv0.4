@@ -1,0 +1,53 @@
+{
+  "version": "v1_ens",
+  "cohort": "EMIDEC test (20: 13 pathological, 7 normal)",
+  "dice_myo": [
+    0.8662,
+    0.8534,
+    0.8782
+  ],
+  "hd95_myo_mm": [
+    2.6762,
+    2.3512,
+    3.0311
+  ],
+  "avd_myo_mm3": [
+    10225.0216,
+    7276.0815,
+    13061.0049
+  ],
+  "dice_scar_all": [
+    0.7518,
+    0.6489,
+    0.8453
+  ],
+  "dice_scar_all_raw": [
+    0.5543,
+    0.4036,
+    0.6931
+  ],
+  "dice_scar_pathological": [
+    0.6182,
+    0.5183,
+    0.6935
+  ],
+  "dice_scar_pathological_raw": [
+    0.6219,
+    0.5342,
+    0.6929
+  ],
+  "hd95_scar_pathological_mm": [
+    12.1428,
+    6.8803,
+    18.9665
+  ],
+  "avd_scar_pathological_mm3": [
+    8124.1843,
+    4419.5184,
+    12418.5545
+  ],
+  "scar_presence_sensitivity": "13/13",
+  "scar_presence_specificity": "7/7",
+  "scar_presence_specificity_raw": "3/7",
+  "pathological_without_any_scar": 0
+}

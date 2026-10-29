@@ -1,0 +1,335 @@
+{
+  "labelled": {
+    "cmr_test/v1_ens": {
+      "n": 10,
+      "dice_myo": 0.3475,
+      "hd95_myo": 42.491,
+      "dice_scar_path": 0.159,
+      "hd95_scar_path": 27.49,
+      "dice_scar_all": 0.4113,
+      "fp_normals": "0/3",
+      "lost_pathological": 3
+    },
+    "cmr_test/v1_ens+det2": {
+      "n": 10,
+      "dice_myo": 0.6923,
+      "hd95_myo": 11.684,
+      "dice_scar_path": 0.3191,
+      "hd95_scar_path": 25.87,
+      "dice_scar_all": 0.4234,
+      "fp_normals": "1/3",
+      "lost_pathological": 0
+    },
+    "cmr_test/v4_s2026": {
+      "n": 10,
+      "dice_myo": 0.7761,
+      "hd95_myo": 4.684,
+      "dice_scar_path": 0.3679,
+      "hd95_scar_path": 24.37,
+      "dice_scar_all": 0.5575,
+      "fp_normals": "0/3",
+      "lost_pathological": 0
+    },
+    "cmr_test/v4_s2027": {
+      "n": 10,
+      "dice_myo": 0.7747,
+      "hd95_myo": 4.859,
+      "dice_scar_path": 0.3849,
+      "hd95_scar_path": 23.4,
+      "dice_scar_all": 0.5694,
+      "fp_normals": "0/3",
+      "lost_pathological": 0
+    },
+    "cmr_test/v4_s2028": {
+      "n": 10,
+      "dice_myo": 0.7725,
+      "hd95_myo": 4.748,
+      "dice_scar_path": 0.3745,
+      "hd95_scar_path": 24.37,
+      "dice_scar_all": 0.5621,
+      "fp_normals": "0/3",
+      "lost_pathological": 0
+    },
+    "emidec_test/v1_ens": {
+      "n": 20,
+      "dice_myo": 0.8662,
+      "hd95_myo": 2.676,
+      "dice_scar_path": 0.6182,
+      "hd95_scar_path": 12.08,
+      "dice_scar_all": 0.7518,
+      "fp_normals": "0/7",
+      "lost_pathological": 0
+    },
+    "emidec_test/v4_s2026": {
+      "n": 20,
+      "dice_myo": 0.8671,
+      "hd95_myo": 2.63,
+      "dice_scar_path": 0.5267,
+      "hd95_scar_path": 14.98,
+      "dice_scar_all": 0.6924,
+      "fp_normals": "0/7",
+      "lost_pathological": 2
+    },
+    "emidec_test/v4_s2027": {
+      "n": 20,
+      "dice_myo": 0.8674,
+      "hd95_myo": 2.616,
+      "dice_scar_path": 0.6009,
+      "hd95_scar_path": 13.06,
+      "dice_scar_all": 0.6906,
+      "fp_normals": "1/7",
+      "lost_pathological": 0
+    },
+    "emidec_test/v4_s2028": {
+      "n": 20,
+      "dice_myo": 0.8695,
+      "hd95_myo": 2.591,
+      "dice_scar_path": 0.5083,
+      "hd95_scar_path": 8.89,
+      "dice_scar_all": 0.6304,
+      "fp_normals": "1/7",
+      "lost_pathological": 3
+    },
+    "karim/v1_ens": {
+      "n": 15,
+      "dice_myo": 0.5766,
+      "hd95_myo": 19.845,
+      "dice_scar_path": 0.2932,
+      "hd95_scar_path": 34.05
+    },
+    "karim/v1_ens+det2": {
+      "n": 15,
+      "dice_myo": 0.6404,
+      "hd95_myo": 14.502,
+      "dice_scar_path": 0.3296,
+      "hd95_scar_path": 35.75
+    },
+    "karim/v4_s2026": {
+      "n": 15,
+      "dice_myo": 0.6634,
+      "hd95_myo": 10.553,
+      "dice_scar_path": 0.3986,
+      "hd95_scar_path": 29.14
+    },
+    "karim/v4_s2027": {
+      "n": 15,
+      "dice_myo": 0.6634,
+      "hd95_myo": 10.226,
+      "dice_scar_path": 0.3716,
+      "hd95_scar_path": 32.62
+    },
+    "karim/v4_s2028": {
+      "n": 15,
+      "dice_myo": 0.6555,
+      "hd95_myo": 10.06,
+      "dice_scar_path": 0.3849,
+      "hd95_scar_path": 32.06
+    },
+    "emidec_test/v4 seeds mean±sd": {
+      "dice_myo": [
+        0.868,
+        0.0013
+      ],
+      "dice_scar_all": [
+        0.6711,
+        0.0353
+      ]
+    },
+    "cmr_test/v4 seeds mean±sd": {
+      "dice_myo": [
+        0.7744,
+        0.0018
+      ],
+      "dice_scar_all": [
+        0.563,
+        0.006
+      ]
+    }
+  },
+  "paired": {
+    "emidec_test/dice_myo/v4_s2026-v1_ens": [
+      0.0008,
+      -0.0021,
+      0.0035
+    ],
+    "emidec_test/hd95_myo/v4_s2026-v1_ens": [
+      -0.0462,
+      -0.1772,
+      0.0772
+    ],
+    "emidec_test/dice_scar/v4_s2026-v1_ens": [
+      -0.0594,
+      -0.1244,
+      -0.0115
+    ],
+    "cmr_test/dice_myo/v4_s2026-v1_ens": [
+      0.4286,
+      0.2228,
+      0.6245
+    ],
+    "cmr_test/hd95_myo/v4_s2026-v1_ens": [
+      -37.8073,
+      -60.8971,
+      -17.148
+    ],
+    "cmr_test/dice_scar/v4_s2026-v1_ens": [
+      0.1462,
+      0.0466,
+      0.2478
+    ],
+    "cmr_test/dice_myo/v4_s2026-v1_ens+det2": [
+      0.0838,
+      0.0506,
+      0.1197
+    ],
+    "cmr_test/hd95_myo/v4_s2026-v1_ens+det2": [
+      -7.0007,
+      -10.5364,
+      -4.0579
+    ],
+    "cmr_test/dice_scar/v4_s2026-v1_ens+det2": [
+      0.1341,
+      -0.0201,
+      0.3532
+    ],
+    "karim/dice_myo/v4_s2026-v1_ens": [
+      0.0868,
+      0.0551,
+      0.1218
+    ],
+    "karim/hd95_myo/v4_s2026-v1_ens": [
+      -9.2915,
+      -12.272,
+      -6.4572
+    ],
+    "karim/dice_scar/v4_s2026-v1_ens": [
+      0.1054,
+      -0.0158,
+      0.2265
+    ],
+    "karim/dice_myo/v4_s2026-v1_ens+det2": [
+      0.0229,
+      0.005,
+      0.039
+    ],
+    "karim/hd95_myo/v4_s2026-v1_ens+det2": [
+      -3.9491,
+      -6.195,
+      -1.8461
+    ],
+    "karim/dice_scar/v4_s2026-v1_ens+det2": [
+      0.0691,
+      -0.0146,
+      0.1708
+    ]
+  },
+  "label_free": {
+    "roi_contains_myo/v1_ens": "50/50",
+    "roi_contains_myo/v4_s2026": "50/50",
+    "roi_contains_myo/v4_s2027": "50/50",
+    "roi_contains_myo/v4_s2028": "50/50",
+    "agreement_v4_s2026_vs_v1_ens": {
+      "cmr_test": {
+        "myo_dice_v4_v1": 0.3237,
+        "scar_dice_v4_v1": 0.586
+      },
+      "emidec_test": {
+        "myo_dice_v4_v1": 0.9644,
+        "scar_dice_v4_v1": 0.8916
+      },
+      "emidec_unl": {
+        "myo_dice_v4_v1": 0.9662,
+        "scar_dice_v4_v1": 0.8683
+      },
+      "karim": {
+        "myo_dice_v4_v1": 0.7485,
+        "scar_dice_v4_v1": 0.3842
+      }
+    },
+    "clinical/emidec_unl/v4_s2026/pred_scar_ml": {
+      "clin_troponin": {
+        "rho": 0.555,
+        "p": 0.0,
+        "n": 50
+      },
+      "clin_fevg": {
+        "rho": -0.146,
+        "p": 0.3101,
+        "n": 50
+      },
+      "clin_ecg_st": {
+        "rho": 0.554,
+        "p": 0.0,
+        "n": 50
+      }
+    },
+    "clinical/emidec_test/v4_s2026/pred_scar_ml": {
+      "clin_troponin": {
+        "rho": 0.711,
+        "p": 0.0004,
+        "n": 20
+      },
+      "clin_fevg": {
+        "rho": -0.816,
+        "p": 0.0,
+        "n": 20
+      },
+      "clin_ecg_st": {
+        "rho": 0.555,
+        "p": 0.011,
+        "n": 20
+      }
+    },
+    "clinical/emidec_unl/v1_ens/pred_scar_ml": {
+      "clin_troponin": {
+        "rho": 0.57,
+        "p": 0.0,
+        "n": 50
+      },
+      "clin_fevg": {
+        "rho": -0.162,
+        "p": 0.2612,
+        "n": 50
+      },
+      "clin_ecg_st": {
+        "rho": 0.549,
+        "p": 0.0,
+        "n": 50
+      }
+    },
+    "clinical/emidec_test/v1_ens/pred_scar_ml": {
+      "clin_troponin": {
+        "rho": 0.827,
+        "p": 0.0,
+        "n": 20
+      },
+      "clin_fevg": {
+        "rho": -0.668,
+        "p": 0.0013,
+        "n": 20
+      },
+      "clin_ecg_st": {
+        "rho": 0.619,
+        "p": 0.0036,
+        "n": 20
+      }
+    },
+    "clinical/emidec_test/GT_scar_ml": {
+      "clin_troponin": {
+        "rho": 0.77,
+        "p": 0.0001,
+        "n": 20
+      },
+      "clin_fevg": {
+        "rho": -0.627,
+        "p": 0.0031,
+        "n": 20
+      },
+      "clin_ecg_st": {
+        "rho": 0.677,
+        "p": 0.0011,
+        "n": 20
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "EMIDEC": {
+    "n": 100,
+    "labelled": 100,
+    "with_scar": 67,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "EMIDEC-UNL": {
+    "n": 50,
+    "labelled": 0,
+    "with_scar": 0,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "MyoPS": {
+    "n": 25,
+    "labelled": 25,
+    "with_scar": 25,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "CMR-MULTI-LGE": {
+    "n": 60,
+    "labelled": 47,
+    "with_scar": 35,
+    "qc_no_healthy_myo": [
+      "CMRM_LGE_SAX_010",
+      "CMRM_LGE_SAX_012"
+    ],
+    "signed": 60
+  },
+  "Karim": {
+    "n": 15,
+    "labelled": 15,
+    "with_scar": 5,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "ACDC": {
+    "n": 150,
+    "labelled": 150,
+    "with_scar": 0,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "Sunnybrook": {
+    "n": 45,
+    "labelled": 45,
+    "with_scar": 0,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  },
+  "CMR-MULTI-CINE": {
+    "n": 150,
+    "labelled": 120,
+    "with_scar": 0,
+    "qc_no_healthy_myo": [],
+    "signed": 0
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "grid": {
+    "t": [
+      "val",
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7,
+      0.75,
+      0.8
+    ],
+    "min_ml": [
+      0.0,
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5
+    ],
+    "p_cut": [
+      0.0,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "u_cut": [
+      "inf",
+      "0.35",
+      "0.3",
+      "0.25",
+      "0.2",
+      "0.15"
+    ],
+    "tau": [
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6
+    ]
+  },
+  "folds": {
+    "0": {
+      "inner_patients": 84,
+      "candidates": 30240,
+      "exact_front": 1856,
+      "chosen": {
+        "t": 0.8,
+        "min_ml": 1.5,
+        "p_cut": 0.0,
+        "u_cut": "inf",
+        "tau": 0.4
+      },
+      "chosen_inner": {
+        "dice": 0.6467,
+        "fns": 2.0,
+        "sens": 0.7152,
+        "spec": 0.9401,
+        "kappa50": 0.6183
+      },
+      "base_inner": {
+        "dice": 0.5146,
+        "fns": 23.0,
+        "sens": 0.6788,
+        "spec": 0.9487,
+        "kappa50": 0.6162
+      },
+      "spec_constraint_met": true,
+      "nsga2": {
+        "evaluations": 1439,
+        "front": 40,
+        "exact_front_covered": 0.298,
+        "same_choice": false
+      }
+    },
+    "1": {
+      "inner_patients": 84,
+      "candidates": 30240,
+      "exact_front": 1993,
+      "chosen": {
+        "t": 0.4,
+        "min_ml": 0.0,
+        "p_cut": 0.8,
+        "u_cut": "inf",
+        "tau": 0.55
+      },
+      "chosen_inner": {
+        "dice": 0.486,
+        "fns": 4.0,
+        "sens": 0.5556,
+        "spec": 0.9604,
+        "kappa50": 0.5577
+      },
+      "base_inner": {
+        "dice": 0.4866,
+        "fns": 46.0,
+        "sens": 0.6842,
+        "spec": 0.9544,
+        "kappa50": 0.6402
+      },
+      "spec_constraint_met": true,
+      "nsga2": {
+        "evaluations": 1466,
+        "front": 40,
+        "exact_front_covered": 0.218,
+        "same_choice": false
+      }
+    },
+    "2": {
+      "inner_patients": 84,
+      "candidates": 30240,
+      "exact_front": 1285,
+      "chosen": {
+        "t": 0.45,
+        "min_ml": 0.0,
+        "p_cut": 0.8,
+        "u_cut": "inf",
+        "tau": 0.55
+      },
+      "chosen_inner": {
+        "dice": 0.5539,
+        "fns": 0.0,
+        "sens": 0.6358,
+        "spec": 0.9484,
+        "kappa50": 0.5811
+      },
+      "base_inner": {
+        "dice": 0.4992,
+        "fns": 37.0,
+        "sens": 0.6914,
+        "spec": 0.9475,
+        "kappa50": 0.6191
+      },
+      "spec_constraint_met": true,
+      "nsga2": {
+        "evaluations": 1377,
+        "front": 40,
+        "exact_front_covered": 0.129,
+        "same_choice": false
+      }
+    },
+    "3": {
+      "inner_patients": 84,
+      "candidates": 30240,
+      "exact_front": 3548,
+      "chosen": {
+        "t": 0.8,
+        "min_ml": 1.5,
+        "p_cut": 0.0,
+        "u_cut": "inf",
+        "tau": 0.45
+      },
+      "chosen_inner": {
+        "dice": 0.6722,
+        "fns": 0.0,
+        "sens": 0.6688,
+        "spec": 0.95,
+        "kappa50": 0.6052
+      },
+      "base_inner": {
+        "dice": 0.5511,
+        "fns": 30.0,
+        "sens": 0.6558,
+        "spec": 0.9492,
+        "kappa50": 0.5933
+      },
+      "spec_constraint_met": true,
+      "nsga2": {
+        "evaluations": 1503,
+        "front": 40,
+        "exact_front_covered": 0.725,
+        "same_choice": false
+      }
+    },
+    "4": {
+      "inner_patients": 84,
+      "candidates": 30240,
+      "exact_front": 1064,
+      "chosen": {
+        "t": 0.5,
+        "min_ml": 0.75,
+        "p_cut": 0.8,
+        "u_cut": "inf",
+        "tau": 0.5
+      },
+      "chosen_inner": {
+        "dice": 0.5941,
+        "fns": 1.0,
+        "sens": 0.7244,
+        "spec": 0.9363,
+        "kappa50": 0.6067
+      },
+      "base_inner": {
+        "dice": 0.4741,
+        "fns": 44.0,
+        "sens": 0.6859,
+        "spec": 0.944,
+        "kappa50": 0.6014
+      },
+      "spec_constraint_met": true,
+      "nsga2": {
+        "evaluations": 1326,
+        "front": 40,
+        "exact_front_covered": 0.103,
+        "same_choice": false
+      }
+    }
+  },
+  "ens3": {
+    "chosen": {
+      "kappa_50": 0.4175,
+      "sens_50": 0.3663,
+      "spec_50": 0.9728,
+      "kappa_w5": 0.4417,
+      "normals_false_segments": 0.0,
+      "dice_all": 0.4946
+    },
+    "no_l2_base": {
+      "kappa_50": 0.6057,
+      "sens_50": 0.6881,
+      "spec_50": 0.9435,
+      "kappa_w5": 0.727,
+      "normals_false_segments": 18.0,
+      "dice_all": 0.5967
+    },
+    "chosen_minus_no_l2_base": {
+      "kappa_50": [
+        -0.1882,
+        -0.29,
+        -0.0883
+      ],
+      "sens_50": [
+        -0.3218,
+        -0.4167,
+        -0.2255
+      ],
+      "spec_50": [
+        0.0293,
+        0.0147,
+        0.0455
+      ],
+      "dice_all": [
+        -0.1021,
+        -0.1869,
+        -0.0126
+      ]
+    },
+    "main_10c": {
+      "kappa_50": 0.606,
+      "sens_50": 0.6832,
+      "spec_50": 0.9448,
+      "kappa_w5": 0.7447,
+      "normals_false_segments": 0.0,
+      "dice_all": 0.6975
+    },
+    "chosen_minus_main": {
+      "kappa_50": [
+        -0.1885,
+        -0.2916,
+        -0.0876
+      ],
+      "sens_50": [
+        -0.3168,
+        -0.4142,
+        -0.217
+      ],
+      "spec_50": [
+        0.0279,
+        0.013,
+        0.0441
+      ],
+      "dice_all": [
+        -0.2029,
+        -0.2572,
+        -0.1488
+      ]
+    },
+    "claim_improves_viability": false,
+    "sens_curve": {
+      "0.7": "target not reachable on some inner set",
+      "0.75": "target not reachable on some inner set",
+      "0.8": "target not reachable on some inner set",
+      "0.85": "target not reachable on some inner set",
+      "0.9": "target not reachable on some inner set"
+    }
+  },
+  "s2026": {
+    "chosen": {
+      "kappa_50": 0.5861,
+      "sens_50": 0.6634,
+      "spec_50": 0.9428,
+      "kappa_w5": 0.6669,
+      "normals_false_segments": 4.0,
+      "dice_all": 0.6016
+    },
+    "no_l2_base": {
+      "kappa_50": 0.5834,
+      "sens_50": 0.6931,
+      "spec_50": 0.9339,
+      "kappa_w5": 0.6772,
+      "normals_false_segments": 52.0,
+      "dice_all": 0.5318
+    },
+    "chosen_minus_no_l2_base": {
+      "kappa_50": [
+        0.0027,
+        -0.0505,
+        0.0531
+      ],
+      "sens_50": [
+        -0.0297,
+        -0.1006,
+        0.0326
+      ],
+      "spec_50": [
+        0.0089,
+        -0.0021,
+        0.0219
+      ],
+      "dice_all": [
+        0.0698,
+        -0.0065,
+        0.1482
+      ]
+    }
+  }
+}

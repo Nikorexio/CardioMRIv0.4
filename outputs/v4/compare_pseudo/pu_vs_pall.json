@@ -1,0 +1,50 @@
+{
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "reference": "pall",
+  "means": {
+    "pall": {
+      "dice_myo": 0.8473,
+      "dice_scar_path_raw": 0.5656,
+      "hd95_scar_path_raw": 16.66,
+      "fp_rate_normals_raw": 0.7821,
+      "dice_scar_all_l2": 0.6554,
+      "dice_scar_path_l2": 0.5673
+    },
+    "pu": {
+      "dice_myo": 0.8473,
+      "dice_scar_path_raw": 0.562,
+      "hd95_scar_path_raw": 16.64,
+      "fp_rate_normals_raw": 0.6026,
+      "dice_scar_all_l2": 0.6529,
+      "dice_scar_path_l2": 0.5514
+    }
+  },
+  "paired": {
+    "pu-pall": {
+      "dice_scar_path_raw": [
+        -0.0036,
+        -0.0203,
+        0.0106
+      ],
+      "fp_rate_normals_raw": [
+        -0.1795,
+        -0.2949,
+        -0.0641
+      ],
+      "dice_scar_all_l2": [
+        -0.0025,
+        -0.0213,
+        0.0159
+      ],
+      "dice_myo": [
+        -0.0,
+        -0.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "scar_ml/alpha0.1/S1_constant": {
+    "coverage": [
+      0.9143,
+      0.8435,
+      0.9601
+    ],
+    "coverage_group_pos": [
+      0.9079,
+      0.8194,
+      0.9622
+    ],
+    "coverage_group_zero": [
+      0.931,
+      0.7723,
+      0.9915
+    ],
+    "coverage_path": [
+      0.8861,
+      0.7947,
+      0.9466
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 33.963,
+    "width_mean_group_pos": 45.257,
+    "upper_group_zero": [
+      3.92,
+      4.73
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.8608,
+        0.7645,
+        0.9284
+      ],
+      "width_mean_group_pos": 39.017
+    },
+    "width_delta_group_pos_vs_10a": [
+      6.2402,
+      5.3215,
+      7.1486
+    ]
+  },
+  "scar_ml/alpha0.1/S2_relative": {
+    "coverage": [
+      0.8952,
+      0.8203,
+      0.9465
+    ],
+    "coverage_group_pos": [
+      0.8816,
+      0.7871,
+      0.9444
+    ],
+    "coverage_group_zero": [
+      0.931,
+      0.7723,
+      0.9915
+    ],
+    "coverage_path": [
+      0.8608,
+      0.7645,
+      0.9284
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 33.279,
+    "width_mean_group_pos": 44.312,
+    "upper_group_zero": [
+      3.92,
+      4.73
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.8481,
+        0.7497,
+        0.919
+      ],
+      "width_mean_group_pos": 45.159
+    },
+    "width_delta_group_pos_vs_10a": [
+      -0.8471,
+      -1.127,
+      -0.5927
+    ]
+  },
+  "scar_ml/alpha0.2/S1_constant": {
+    "coverage": [
+      0.8571,
+      0.7753,
+      0.9178
+    ],
+    "coverage_group_pos": [
+      0.8421,
+      0.7404,
+      0.9157
+    ],
+    "coverage_group_zero": [
+      0.8966,
+      0.7265,
+      0.9781
+    ],
+    "coverage_path": [
+      0.8101,
+      0.7062,
+      0.8897
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 23.309,
+    "width_mean_group_pos": 32.203,
+    "upper_group_zero": [
+      0.0
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.7215,
+        0.6093,
+        0.8165
+      ],
+      "width_mean_group_pos": 24.082
+    },
+    "width_delta_group_pos_vs_10a": [
+      8.1207,
+      7.2599,
+      9.0356
+    ]
+  },
+  "scar_ml/alpha0.2/S2_relative": {
+    "coverage": [
+      0.819,
+      0.7319,
+      0.8874
+    ],
+    "coverage_group_pos": [
+      0.7895,
+      0.6808,
+      0.8746
+    ],
+    "coverage_group_zero": [
+      0.8966,
+      0.7265,
+      0.9781
+    ],
+    "coverage_path": [
+      0.7595,
+      0.6502,
+      0.8486
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 23.604,
+    "width_mean_group_pos": 32.611,
+    "upper_group_zero": [
+      0.0
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.7342,
+        0.6228,
+        0.8273
+      ],
+      "width_mean_group_pos": 27.754
+    },
+    "width_delta_group_pos_vs_10a": [
+      4.857,
+      4.1241,
+      5.6314
+    ]
+  },
+  "pct_lv/alpha0.1/S1_constant": {
+    "coverage": [
+      0.9048,
+      0.8318,
+      0.9534
+    ],
+    "coverage_group_pos": [
+      0.8947,
+      0.8031,
+      0.9534
+    ],
+    "coverage_group_zero": [
+      0.931,
+      0.7723,
+      0.9915
+    ],
+    "coverage_path": [
+      0.8734,
+      0.7795,
+      0.9376
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 19.148,
+    "width_mean_group_pos": 24.249,
+    "upper_group_zero": [
+      5.67,
+      5.87
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.8734,
+        0.7795,
+        0.9376
+      ],
+      "width_mean_group_pos": 23.002
+    },
+    "width_delta_group_pos_vs_10a": [
+      1.2469,
+      1.0402,
+      1.4681
+    ]
+  },
+  "pct_lv/alpha0.1/S2_relative": {
+    "coverage": [
+      0.9048,
+      0.8318,
+      0.9534
+    ],
+    "coverage_group_pos": [
+      0.8947,
+      0.8031,
+      0.9534
+    ],
+    "coverage_group_zero": [
+      0.931,
+      0.7723,
+      0.9915
+    ],
+    "coverage_path": [
+      0.8734,
+      0.7795,
+      0.9376
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 24.771,
+    "width_mean_group_pos": 32.018,
+    "upper_group_zero": [
+      5.67,
+      5.87
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.8608,
+        0.7645,
+        0.9284
+      ],
+      "width_mean_group_pos": 33.974
+    },
+    "width_delta_group_pos_vs_10a": [
+      -1.9567,
+      -2.7728,
+      -1.2196
+    ]
+  },
+  "pct_lv/alpha0.2/S1_constant": {
+    "coverage": [
+      0.819,
+      0.7319,
+      0.8874
+    ],
+    "coverage_group_pos": [
+      0.7895,
+      0.6808,
+      0.8746
+    ],
+    "coverage_group_zero": [
+      0.8966,
+      0.7265,
+      0.9781
+    ],
+    "coverage_path": [
+      0.7595,
+      0.6502,
+      0.8486
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 14.84,
+    "width_mean_group_pos": 20.503,
+    "upper_group_zero": [
+      0.0
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.7722,
+        0.664,
+        0.859
+      ],
+      "width_mean_group_pos": 16.228
+    },
+    "width_delta_group_pos_vs_10a": [
+      4.2749,
+      3.9031,
+      4.6344
+    ]
+  },
+  "pct_lv/alpha0.2/S2_relative": {
+    "coverage": [
+      0.8476,
+      0.7644,
+      0.9103
+    ],
+    "coverage_group_pos": [
+      0.8289,
+      0.7253,
+      0.9057
+    ],
+    "coverage_group_zero": [
+      0.8966,
+      0.7265,
+      0.9781
+    ],
+    "coverage_path": [
+      0.7975,
+      0.692,
+      0.8796
+    ],
+    "coverage_normals": [
+      1.0,
+      0.8677,
+      1.0
+    ],
+    "width_mean": 14.82,
+    "width_mean_group_pos": 20.476,
+    "upper_group_zero": [
+      0.0
+    ],
+    "infinite_intervals": 0,
+    "marginal_10a": {
+      "coverage_path": [
+        0.7342,
+        0.6228,
+        0.8273
+      ],
+      "width_mean_group_pos": 18.015
+    },
+    "width_delta_group_pos_vs_10a": [
+      2.4605,
+      2.0505,
+      2.9026
+    ]
+  },
+  "claim_mondrian_fixes_path_undercoverage": false
+}

@@ -1,0 +1,93 @@
+patient,pathology,series,n,ti,kind
+SCD0000801,Heart failure with infarct,LGE_13,6,175.0,named
+SCD0000901,Heart failure with infarct,LGE_14,11,175.0,named
+SCD0001001,Heart failure with infarct,LGE_11,12,200.0,named
+SCD0001201,Heart failure with infarct,LGE_12,9,200.0,named
+SCD0001401,Heart failure without infarct,LGE_1601,10,220.0,named
+SCD0001701,Heart failure without infarct,LGE_12,11,275.0,named
+SCD0002101,Heart failure without infarct,LGE2CH_313,1,225.0,named
+SCD0002101,Heart failure without infarct,LGE4CH_312,3,225.0,named
+SCD0002101,Heart failure without infarct,LGESAX_311,13,200.0,named
+SCD0002201,Heart failure without infarct,LGELAX_312,3,220.0,named
+SCD0002201,Heart failure without infarct,LGESAX_310,10,200.0,named
+SCD0000301,Heart failure with infarct,unnamed_12,9,250.0,unnamed
+SCD0000301,Heart failure with infarct,unnamed_6,6,265.0,unnamed
+SCD0000401,Heart failure with infarct,unnamed_14,9,200.0,unnamed
+SCD0000401,Heart failure with infarct,unnamed_16,20,250.0,unnamed
+SCD0000401,Heart failure with infarct,unnamed_9,20,250.0,unnamed
+SCD0000501,Heart failure with infarct,unnamed_12,5,193.0,unnamed
+SCD0000501,Heart failure with infarct,unnamed_18,9,300.0,unnamed
+SCD0000501,Heart failure with infarct,unnamed_21,20,250.0,unnamed
+SCD0000601,Heart failure with infarct,unnamed_12,8,250.0,unnamed
+SCD0000601,Heart failure with infarct,unnamed_6,8,266.0,unnamed
+SCD0000801,Heart failure with infarct,unnamed_11,6,175.0,unnamed
+SCD0000801,Heart failure with infarct,unnamed_15,20,250.0,unnamed
+SCD0000801,Heart failure with infarct,unnamed_16,20,250.0,unnamed
+SCD0000801,Heart failure with infarct,unnamed_17,20,250.0,unnamed
+SCD0000901,Heart failure with infarct,unnamed_6,16,204.0,unnamed
+SCD0001101,Heart failure with infarct,unnamed_12,5,175.0,unnamed
+SCD0001101,Heart failure with infarct,unnamed_13,6,200.0,unnamed
+SCD0001101,Heart failure with infarct,unnamed_17,20,250.0,unnamed
+SCD0001101,Heart failure with infarct,unnamed_19,20,250.0,unnamed
+SCD0001201,Heart failure with infarct,unnamed_601,17,298.26886,unnamed
+SCD0001301,Heart failure without infarct,unnamed_13,9,200.0,unnamed
+SCD0001301,Heart failure without infarct,unnamed_14,20,250.0,unnamed
+SCD0001401,Heart failure without infarct,unnamed_14,8,175.0,unnamed
+SCD0001401,Heart failure without infarct,unnamed_9,20,250.0,unnamed
+SCD0001501,Heart failure without infarct,unnamed_100,13,175.0,unnamed
+SCD0001501,Heart failure without infarct,unnamed_13,9,175.0,unnamed
+SCD0001601,Heart failure without infarct,unnamed_509,9,175.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_603,9,200.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_604,5,200.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_605,7,250.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_608,9,200.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_609,5,200.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_610,7,250.0,unnamed
+SCD0001901,Heart failure without infarct,unnamed_611,10,250.0,unnamed
+SCD0002101,Heart failure without infarct,unnamed_317,5,250.0,unnamed
+SCD0002301,Heart failure without infarct,unnamed_307,11,150.0,unnamed
+SCD0002301,Heart failure without infarct,unnamed_308,5,175.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_417,8,250.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_419,7,270.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_421,7,300.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_5,20,300.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_6,20,350.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_7,20,400.0,unnamed
+SCD0002401,Heart failure without infarct,unnamed_8,20,250.0,unnamed
+SCD0002501,Hypertrophy,unnamed_5,9,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_616,8,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_617,5,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_618,6,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_619,8,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_620,5,150.0,unnamed
+SCD0002501,Hypertrophy,unnamed_621,5,150.0,unnamed
+SCD0002701,Hypertrophy,unnamed_1007,5,175.0,unnamed
+SCD0002701,Hypertrophy,unnamed_1009,7,200.0,unnamed
+SCD0002801,Hypertrophy,unnamed_311,11,200.0,unnamed
+SCD0002901,Hypertrophy,unnamed_1207,9,150.0,unnamed
+SCD0002901,Hypertrophy,unnamed_1208,7,150.0,unnamed
+SCD0002901,Hypertrophy,unnamed_1212,9,150.0,unnamed
+SCD0002901,Hypertrophy,unnamed_1213,7,150.0,unnamed
+SCD0002901,Hypertrophy,unnamed_9,8,150.0,unnamed
+SCD0003001,Hypertrophy,unnamed_310,11,175.0,unnamed
+SCD0003101,Hypertrophy,unnamed_16,7,350.0,unnamed
+SCD0003101,Hypertrophy,unnamed_7,8,243.0,unnamed
+SCD0003201,Hypertrophy,unnamed_309,5,200.0,unnamed
+SCD0003201,Hypertrophy,unnamed_318,6,225.0,unnamed
+SCD0003301,Hypertrophy,unnamed_12,8,175.0,unnamed
+SCD0003301,Hypertrophy,unnamed_14,20,250.0,unnamed
+SCD0003301,Hypertrophy,unnamed_15,20,250.0,unnamed
+SCD0003501,Hypertrophy,unnamed_803,6,275.0,unnamed
+SCD0003701,Normal,unnamed_14,9,250.0,unnamed
+SCD0003701,Normal,unnamed_9,9,220.0,unnamed
+SCD0003901,Normal,unnamed_12,7,200.0,unnamed
+SCD0003901,Normal,unnamed_5,6,250.0,unnamed
+SCD0004001,Normal,unnamed_510,9,150.0,unnamed
+SCD0004101,Normal,unnamed_408,5,175.0,unnamed
+SCD0004101,Normal,unnamed_409,5,200.0,unnamed
+SCD0004201,Normal,unnamed_311,10,200.0,unnamed
+SCD0004201,Normal,unnamed_312,10,200.0,unnamed
+SCD0004301,Normal,unnamed_314,5,175.0,unnamed
+SCD0004401,Normal,unnamed_12,9,250.0,unnamed
+SCD0004401,Normal,unnamed_7,7,224.0,unnamed
+SCD0004501,Normal,unnamed_8,11,150.0,unnamed

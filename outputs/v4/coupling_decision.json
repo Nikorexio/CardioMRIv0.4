@@ -1,0 +1,23 @@
+{
+  "coupling": "standard",
+  "reference": "nocmr",
+  "rule": "confirm the best variant only if its screening delta (pathological scar, raw) >= +0.01",
+  "screening_s2026": {
+    "k1_none": [
+      -0.0226,
+      -0.0422,
+      -0.0034
+    ],
+    "k2_crossfit": [
+      -0.0069,
+      -0.0241,
+      0.0105
+    ],
+    "k3_dilate": [
+      -0.0004,
+      -0.0097,
+      0.0088
+    ]
+  },
+  "date": "2026-10-17"
+}

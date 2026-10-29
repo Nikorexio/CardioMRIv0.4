@@ -1,0 +1,21 @@
+{
+  "cases": 322,
+  "frames": 2936,
+  "seconds": 425.78636600000027,
+  "final_loss": 0.036725105879747345,
+  "pad_mode": "masked",
+  "centre_rule": "component",
+  "precrop": {
+    "probability": 0.5,
+    "size_mm": [
+      95.0,
+      260.0
+    ],
+    "full_field_sets": [
+      "EMIDEC",
+      "MyoPS",
+      "ACDC",
+      "Sunnybrook"
+    ]
+  }
+}

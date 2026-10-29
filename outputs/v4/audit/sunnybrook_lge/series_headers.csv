@@ -1,0 +1,1023 @@
+patient,pathology,series,n,desc,protocol,seqname,ti,scan,size
+SCD0000101,Heart failure with infarct,CINELAX_301,220,CINELAX,,,,GR,256x256
+SCD0000101,Heart failure with infarct,CINELAX_302,100,CINELAX,,,,GR,256x256
+SCD0000101,Heart failure with infarct,CINESAX_300,240,CINESAX,,,,GR,256x256
+SCD0000101,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000101,Heart failure with infarct,PERF_303,210,PERF,,,105.879,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_2,58,,,,0,GR,64x64
+SCD0000101,Heart failure with infarct,unnamed_304,1,,,,150,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_305,1,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_306,1,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_307,1,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_308,10,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_309,10,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_310,4,,,,75,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_312,9,,,,100,GR,256x256
+SCD0000101,Heart failure with infarct,unnamed_350,22,,,,,GR,128x128
+SCD0000101,Heart failure with infarct,unnamed_351,21,,,,,GR,128x128
+SCD0000101,Heart failure with infarct,unnamed_352,21,,,,,GR,128x128
+SCD0000101,Heart failure with infarct,unnamed_353,21,,,,,GR,128x128
+SCD0000101,Heart failure with infarct,unnamed_354,21,,,,,GR,128x128
+SCD0000101,Heart failure with infarct,unnamed_4,61,,,,0,GR,256x256
+SCD0000201,Heart failure with infarct,CINELAX_301,260,CINELAX,,,,GR,256x256
+SCD0000201,Heart failure with infarct,CINESAX_300,260,CINESAX,,,,GR,256x256
+SCD0000201,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000201,Heart failure with infarct,unnamed_2,66,,,,0,GR,64x64
+SCD0000201,Heart failure with infarct,unnamed_302,63,,,,106.175,GR,256x256
+SCD0000201,Heart failure with infarct,unnamed_303,210,,,,106.175,GR,256x256
+SCD0000201,Heart failure with infarct,unnamed_304,1,,,,150,GR,256x256
+SCD0000201,Heart failure with infarct,unnamed_305,1,,,,75,GR,256x256
+SCD0000201,Heart failure with infarct,unnamed_306,1,,,,75,GR,256x256
+SCD0000301,Heart failure with infarct,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0000301,Heart failure with infarct,CINELAX_9,40,CINELAX,,,0,GR,256x256
+SCD0000301,Heart failure with infarct,CINESAX_5,200,CINESAX,,,0,GR,256x256
+SCD0000301,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000301,Heart failure with infarct,PERF_7,279,PERF,,,199,GR,256x256
+SCD0000301,Heart failure with infarct,unnamed_10,1,,,,250,GR,256x256
+SCD0000301,Heart failure with infarct,unnamed_11,1,,,,300,GR,256x256
+SCD0000301,Heart failure with infarct,unnamed_12,9,,,,250,GR,256x256
+SCD0000301,Heart failure with infarct,unnamed_13,1,,,,250,GR,256x256
+SCD0000301,Heart failure with infarct,unnamed_14,180,,,,250,RM,256x256
+SCD0000301,Heart failure with infarct,unnamed_2,92,,,,0,GR,64x64
+SCD0000301,Heart failure with infarct,unnamed_350,16,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_351,18,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_353,16,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_354,16,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_355,16,,,,,GR,128x128
+SCD0000301,Heart failure with infarct,unnamed_4,3,,,,0,SE,512x512
+SCD0000301,Heart failure with infarct,unnamed_6,6,,,,265,GR,256x256
+SCD0000401,Heart failure with infarct,CINELAX_5,60,CINELAX,,,0,GR,256x256
+SCD0000401,Heart failure with infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0000401,Heart failure with infarct,CINESAX_4,220,CINESAX,,,0,GR,256x256
+SCD0000401,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000401,Heart failure with infarct,PERF_700,210,PERF,,,398.3523,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_10,1,,,,175,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_11,1,,,,175,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_12,1,,,,175,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_13,1,,,,200,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_14,9,,,,200,GR,256x256
+SCD0000401,Heart failure with infarct,unnamed_15,160,,,,250,RM,256x256
+SCD0000401,Heart failure with infarct,unnamed_16,20,,,,250,RM,256x256
+SCD0000401,Heart failure with infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0000401,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0000401,Heart failure with infarct,unnamed_6,104,,,,0,GR,64x64
+SCD0000401,Heart failure with infarct,unnamed_9,20,,,,250,RM,256x256
+SCD0000501,Heart failure with infarct,CINELAX_14,40,CINELAX,,,0,GR,256x256
+SCD0000501,Heart failure with infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0000501,Heart failure with infarct,CINESAX_6,220,CINESAX,,,0,GR,256x256
+SCD0000501,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_10,1,,,,0,SE,512x512
+SCD0000501,Heart failure with infarct,unnamed_11,7,,,,0,SE,512x512
+SCD0000501,Heart failure with infarct,unnamed_12,5,,,,193,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_13,336,,,,175,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_15,1,,,,250,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_16,1,,,,300,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_17,2,,,,250,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_18,9,,,,300,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_19,1,,,,300,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_2,92,,,,0,GR,64x64
+SCD0000501,Heart failure with infarct,unnamed_20,2,,,,350,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_21,20,,,,250,RM,256x256
+SCD0000501,Heart failure with infarct,unnamed_22,60,,,,250,RM,256x256
+SCD0000501,Heart failure with infarct,unnamed_23,200,,,,250,RM,256x256
+SCD0000501,Heart failure with infarct,unnamed_24,2,,,,350,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_25,2,,,,350,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_3,42,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_4,40,,,,0,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_5,41,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_550,17,,,,,GR,128x128
+SCD0000501,Heart failure with infarct,unnamed_7,24,,,,12,GR,256x256
+SCD0000501,Heart failure with infarct,unnamed_9,1,,,,0,SE,512x512
+SCD0000601,Heart failure with infarct,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0000601,Heart failure with infarct,CINELAX_9,40,CINELAX,,,0,GR,256x256
+SCD0000601,Heart failure with infarct,CINESAX_5,160,CINESAX,,,0,GR,256x256
+SCD0000601,Heart failure with infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0000601,Heart failure with infarct,unnamed_10,1,,,,250,GR,256x256
+SCD0000601,Heart failure with infarct,unnamed_11,1,,,,300,GR,256x256
+SCD0000601,Heart failure with infarct,unnamed_12,8,,,,250,GR,256x256
+SCD0000601,Heart failure with infarct,unnamed_13,160,,,,250,RM,256x256
+SCD0000601,Heart failure with infarct,unnamed_2,92,,,,0,GR,64x64
+SCD0000601,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_351,18,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0000601,Heart failure with infarct,unnamed_4,8,,,,0,SE,512x512
+SCD0000601,Heart failure with infarct,unnamed_6,8,,,,266,GR,256x256
+SCD0000601,Heart failure with infarct,unnamed_7,216,,,,238,GR,256x256
+SCD0000701,Heart failure with infarct,CINELAX_7,50,CINELAX,,,0,GR,256x256
+SCD0000701,Heart failure with infarct,CINESAX_4,240,CINESAX,,,0,GR,256x256
+SCD0000701,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000701,Heart failure with infarct,PERF_600,190,PERF,,,147.867,GR,256x256
+SCD0000701,Heart failure with infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0000701,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0000701,Heart failure with infarct,unnamed_5,104,,,,0,GR,64x64
+SCD0000801,Heart failure with infarct,CINELAX_7,60,CINELAX,,,0,GR,256x256
+SCD0000801,Heart failure with infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0000801,Heart failure with infarct,CINESAX_4,280,CINESAX,,,0,GR,256x256
+SCD0000801,Heart failure with infarct,LGE_13,6,LGE,,,175,GR,256x256
+SCD0000801,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0000801,Heart failure with infarct,PERF_600,172,PERF,,,144.899,GR,256x256
+SCD0000801,Heart failure with infarct,unnamed_10,1,,,,200,GR,256x256
+SCD0000801,Heart failure with infarct,unnamed_11,6,,,,175,GR,256x256
+SCD0000801,Heart failure with infarct,unnamed_12,2,,,,175,GR,256x256
+SCD0000801,Heart failure with infarct,unnamed_14,200,,,,250,RM,256x256
+SCD0000801,Heart failure with infarct,unnamed_15,20,,,,250,RM,256x256
+SCD0000801,Heart failure with infarct,unnamed_16,20,,,,250,RM,256x256
+SCD0000801,Heart failure with infarct,unnamed_17,20,,,,250,RM,256x256
+SCD0000801,Heart failure with infarct,unnamed_18,1,,,,250,GR,256x256
+SCD0000801,Heart failure with infarct,unnamed_2,86,,,,0,GR,64x64
+SCD0000801,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0000801,Heart failure with infarct,unnamed_5,86,,,,0,GR,64x64
+SCD0000801,Heart failure with infarct,unnamed_9,1,,,,175,GR,256x256
+SCD0000901,Heart failure with infarct,CINELAX_10,40,CINELAX,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,CINELAX_8,20,CINELAX,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,CINELAX_9,60,CINELAX,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,CINESAX_5,260,CINESAX,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,LGE_14,11,LGE,,,175,GR,256x256
+SCD0000901,Heart failure with infarct,Localizers_1,17,SCOUT,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_11,2,,,,150,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_12,1,,,,250,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_13,1,,,,200,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_15,220,,,,250,RM,256x256
+SCD0000901,Heart failure with infarct,unnamed_2,92,,,,0,GR,64x64
+SCD0000901,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_354,16,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0000901,Heart failure with infarct,unnamed_4,20,,,,0,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_6,16,,,,204,GR,256x256
+SCD0000901,Heart failure with infarct,unnamed_7,198,,,,265,GR,256x256
+SCD0001001,Heart failure with infarct,CINELAX_7,60,CINELAX,,,0,GR,256x256
+SCD0001001,Heart failure with infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0001001,Heart failure with infarct,CINESAX_4,240,CINESAX,,,0,GR,256x256
+SCD0001001,Heart failure with infarct,LGE_11,12,LGE,,,200,GR,256x256
+SCD0001001,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001001,Heart failure with infarct,PERF_600,165,PERF,,,152.743,GR,256x256
+SCD0001001,Heart failure with infarct,unnamed_10,1,,,,175,GR,256x256
+SCD0001001,Heart failure with infarct,unnamed_2,92,,,,0,GR,64x64
+SCD0001001,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_353,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001001,Heart failure with infarct,unnamed_5,92,,,,0,GR,64x64
+SCD0001001,Heart failure with infarct,unnamed_9,240,,,,250,RM,256x256
+SCD0001101,Heart failure with infarct,CINELAX_18,20,CINELAX,,,0,GR,256x256
+SCD0001101,Heart failure with infarct,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0001101,Heart failure with infarct,CINESAX_7,240,CINESAX,,,0,GR,256x256
+SCD0001101,Heart failure with infarct,Localizers_1,23,SCOUT,,,0,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_10,1,,,,175,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_11,1,,,,200,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_12,5,,,,175,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_13,6,,,,200,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_14,1,,,,250,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_15,120,,,,250,RM,256x256
+SCD0001101,Heart failure with infarct,unnamed_16,120,,,,250,RM,256x256
+SCD0001101,Heart failure with infarct,unnamed_17,20,,,,250,RM,256x256
+SCD0001101,Heart failure with infarct,unnamed_19,20,,,,250,RM,256x256
+SCD0001101,Heart failure with infarct,unnamed_2,84,,,,0,GR,64x64
+SCD0001101,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_352,18,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_353,18,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_354,18,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_356,17,,,,,GR,128x128
+SCD0001101,Heart failure with infarct,unnamed_4,40,,,,0,GR,256x256
+SCD0001101,Heart failure with infarct,unnamed_5,24,,,,94,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_6,16,,,,94,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_9,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_900,20,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_901,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_902,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_903,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_904,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_905,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_906,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_907,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_908,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_909,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_910,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_911,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_912,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_913,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_914,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_915,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_916,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_917,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_918,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_919,84,,,,0,GR,512x512
+SCD0001101,Heart failure with infarct,unnamed_920,84,,,,0,GR,512x512
+SCD0001201,Heart failure with infarct,CINELAX_7,60,CINELAX,,,0,GR,256x256
+SCD0001201,Heart failure with infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0001201,Heart failure with infarct,CINESAX_4,220,CINESAX,,,0,GR,256x256
+SCD0001201,Heart failure with infarct,LGE_12,9,LGE,,,200,GR,256x256
+SCD0001201,Heart failure with infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001201,Heart failure with infarct,PERF_602,136,PERF,,,570.52484,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_10,1,,,,200,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_11,1,,,,250,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_13,1,,,,200,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_14,1,,,,200,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0001201,Heart failure with infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_352,17,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_353,16,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_354,17,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001201,Heart failure with infarct,unnamed_5,104,,,,0,GR,64x64
+SCD0001201,Heart failure with infarct,unnamed_601,17,,,,298.26886,GR,256x256
+SCD0001201,Heart failure with infarct,unnamed_9,180,,,,250,RM,256x256
+SCD0001301,Heart failure without infarct,CINELAX_10,40,CINELAX,,,0,GR,256x256
+SCD0001301,Heart failure without infarct,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0001301,Heart failure without infarct,CINELAX_9,60,CINELAX,,,0,GR,256x256
+SCD0001301,Heart failure without infarct,CINESAX_4,240,CINESAX,,,0,GR,256x256
+SCD0001301,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001301,Heart failure without infarct,PERF_700,175,PERF,,,152.743,GR,256x256
+SCD0001301,Heart failure without infarct,unnamed_11,160,,,,250,RM,256x256
+SCD0001301,Heart failure without infarct,unnamed_12,1,,,,200,GR,256x256
+SCD0001301,Heart failure without infarct,unnamed_13,9,,,,200,GR,256x256
+SCD0001301,Heart failure without infarct,unnamed_14,20,,,,250,RM,256x256
+SCD0001301,Heart failure without infarct,unnamed_15,1,,,,200,GR,256x256
+SCD0001301,Heart failure without infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0001301,Heart failure without infarct,unnamed_350,16,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_352,17,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_353,16,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_354,17,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_355,16,,,,,GR,128x128
+SCD0001301,Heart failure without infarct,unnamed_5,30,,,,0,SE,256x256
+SCD0001301,Heart failure without infarct,unnamed_6,104,,,,0,GR,64x64
+SCD0001401,Heart failure without infarct,CINELAX_5,60,CINELAX,,,0,GR,256x256
+SCD0001401,Heart failure without infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0001401,Heart failure without infarct,CINESAX_4,220,CINESAX,,,0,GR,256x256
+SCD0001401,Heart failure without infarct,LGE_1601,10,LGE,,,220,GR,256x256
+SCD0001401,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001401,Heart failure without infarct,PERF_701,175,PERF,,,408.70523,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_10,200,,,,250,RM,256x256
+SCD0001401,Heart failure without infarct,unnamed_11,1,,,,175,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_12,2,,,,200,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_13,1,,,,175,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_14,8,,,,175,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_15,3,,,,200,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0001401,Heart failure without infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_352,18,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_353,18,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_354,18,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001401,Heart failure without infarct,unnamed_6,104,,,,0,GR,64x64
+SCD0001401,Heart failure without infarct,unnamed_700,7,,,,408.70523,GR,256x256
+SCD0001401,Heart failure without infarct,unnamed_9,20,,,,250,RM,256x256
+SCD0001501,Heart failure without infarct,CINELAX_7,60,CINELAX,,,0,GR,256x256
+SCD0001501,Heart failure without infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0001501,Heart failure without infarct,CINESAX_4,260,CINESAX,,,0,GR,256x256
+SCD0001501,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001501,Heart failure without infarct,PERF_600,200,PERF,,,148.503,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_10,1,,,,125,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_100,13,,,,175,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_11,1,,,,175,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_12,1,,,,275,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_13,9,,,,175,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_14,2,,,,225,GR,256x256
+SCD0001501,Heart failure without infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0001501,Heart failure without infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_352,17,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_353,17,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_354,16,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001501,Heart failure without infarct,unnamed_5,104,,,,0,GR,64x64
+SCD0001501,Heart failure without infarct,unnamed_9,220,,,,250,RM,256x256
+SCD0001601,Heart failure without infarct,CINELAX_503,160,CINELAX,,,,GR,256x256
+SCD0001601,Heart failure without infarct,CINELAX_504,100,CINELAX,,,,GR,256x256
+SCD0001601,Heart failure without infarct,CINESAX_500,240,CINESAX,,,,GR,256x256
+SCD0001601,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001601,Heart failure without infarct,PERF_501,210,PERF,,,108.099,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_2,50,,,,0,GR,64x64
+SCD0001601,Heart failure without infarct,unnamed_3,88,,,,7,RM,256x256
+SCD0001601,Heart failure without infarct,unnamed_4,112,,,,7,RM,256x256
+SCD0001601,Heart failure without infarct,unnamed_505,1,,,,150,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_506,1,,,,200,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_507,4,,,,150,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_508,3,,,,200,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_509,9,,,,175,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_550,22,,,,,GR,128x128
+SCD0001601,Heart failure without infarct,unnamed_551,21,,,,,GR,128x128
+SCD0001601,Heart failure without infarct,unnamed_552,21,,,,,GR,128x128
+SCD0001601,Heart failure without infarct,unnamed_553,21,,,,,GR,128x128
+SCD0001601,Heart failure without infarct,unnamed_554,21,,,,,GR,128x128
+SCD0001601,Heart failure without infarct,unnamed_6,112,,,,7,RM,256x256
+SCD0001601,Heart failure without infarct,unnamed_7,2,,,,175,GR,256x256
+SCD0001601,Heart failure without infarct,unnamed_8,3,,,,175,GR,256x256
+SCD0001701,Heart failure without infarct,CINELAX_7,60,CINELAX,,,0,GR,256x256
+SCD0001701,Heart failure without infarct,CINELAX_8,40,CINELAX,,,0,GR,256x256
+SCD0001701,Heart failure without infarct,CINESAX_4,280,CINESAX,,,0,GR,256x256
+SCD0001701,Heart failure without infarct,LGE_12,11,LGE,,,275,GR,256x256
+SCD0001701,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001701,Heart failure without infarct,PERF_600,168,PERF,,,147.867,GR,256x256
+SCD0001701,Heart failure without infarct,unnamed_10,1,,,,175,GR,256x256
+SCD0001701,Heart failure without infarct,unnamed_11,1,,,,250,GR,256x256
+SCD0001701,Heart failure without infarct,unnamed_2,104,,,,0,GR,64x64
+SCD0001701,Heart failure without infarct,unnamed_350,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_351,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_352,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_353,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_354,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_355,17,,,,,GR,128x128
+SCD0001701,Heart failure without infarct,unnamed_5,120,,,,0,GR,64x64
+SCD0001701,Heart failure without infarct,unnamed_9,220,,,,250,RM,256x256
+SCD0001801,Heart failure without infarct,CINELAX_402,140,CINELAX,,,,GR,256x256
+SCD0001801,Heart failure without infarct,CINELAX_403,120,CINELAX,,,,GR,256x256
+SCD0001801,Heart failure without infarct,CINESAX_400,220,CINESAX,,,,GR,256x256
+SCD0001801,Heart failure without infarct,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0001801,Heart failure without infarct,PERF_401,210,PERF,,,107.211,GR,256x256
+SCD0001801,Heart failure without infarct,PERF_410,9,PERF,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_2,50,,,,0,GR,64x64
+SCD0001801,Heart failure without infarct,unnamed_3,41,,,,0,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_404,1,,,,150,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_405,1,,,,100,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_406,1,,,,100,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_407,2,,,,100,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_408,1,,,,150,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_409,1,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_411,3,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_412,6,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_413,9,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_414,3,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_415,6,,,,75,GR,256x256
+SCD0001801,Heart failure without infarct,unnamed_450,22,,,,,GR,128x128
+SCD0001801,Heart failure without infarct,unnamed_451,21,,,,,GR,128x128
+SCD0001801,Heart failure without infarct,unnamed_452,21,,,,,GR,128x128
+SCD0001801,Heart failure without infarct,unnamed_453,21,,,,,GR,128x128
+SCD0001801,Heart failure without infarct,unnamed_454,21,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,AORTA_300,60,AORTA,,,,GR,256x256
+SCD0001901,Heart failure without infarct,CINELAX_301,380,CINELAX,,,,GR,256x256
+SCD0001901,Heart failure without infarct,CINELAX_304,340,CINELAX,,,,GR,256x256
+SCD0001901,Heart failure without infarct,CINESAX_303,280,CINESAX,,,,GR,256x256
+SCD0001901,Heart failure without infarct,Localizers_1,44,SCOUT,,,0,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_2,112,,,,0,GR,64x64
+SCD0001901,Heart failure without infarct,unnamed_350,44,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,unnamed_351,40,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,unnamed_352,40,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,unnamed_353,39,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,unnamed_354,40,,,,,GR,128x128
+SCD0001901,Heart failure without infarct,unnamed_4,42,,,,0,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_5,56,,,,0,GR,64x64
+SCD0001901,Heart failure without infarct,unnamed_600,1,,,,150,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_601,1,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_602,1,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_603,9,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_604,5,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_605,7,,,,250,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_606,1,,,,250,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_608,9,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_609,5,,,,200,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_610,7,,,,250,GR,256x256
+SCD0001901,Heart failure without infarct,unnamed_611,10,,,,250,GR,256x256
+SCD0002001,Heart failure without infarct,CINELAX_901,180,CINELAX,,,,GR,256x256
+SCD0002001,Heart failure without infarct,CINESAX_900,220,CINESAX,,,,GR,256x256
+SCD0002001,Heart failure without infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,RVOT_902,100,RVOT,,,,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_10,7,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_11,31,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_11201,61,,,,0,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_11202,61,,,,0,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_11205,72,,,,,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_1200,61,,,,0,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_1201,61,,,,0,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_1202,61,,,,0,GR,512x512
+SCD0002001,Heart failure without infarct,unnamed_2,50,,,,0,GR,64x64
+SCD0002001,Heart failure without infarct,unnamed_3,24,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_4,1,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_5,3,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_6,60,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_7,60,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_8,60,,,,0,GR,256x256
+SCD0002001,Heart failure without infarct,unnamed_950,22,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_951,19,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_952,19,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_953,21,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_954,21,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_955,20,,,,,GR,128x128
+SCD0002001,Heart failure without infarct,unnamed_956,21,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,CINELAX_302,100,CINELAX,,,,GR,256x256
+SCD0002101,Heart failure without infarct,CINELAX_303,120,CINELAX,,,,GR,256x256
+SCD0002101,Heart failure without infarct,CINELAX_304,80,CINELAX,,,,GR,256x256
+SCD0002101,Heart failure without infarct,CINESAX_300,280,CINESAX,,,,GR,256x256
+SCD0002101,Heart failure without infarct,LGE2CH_313,1,LGE2CH,,,225,GR,256x256
+SCD0002101,Heart failure without infarct,LGE4CH_312,3,LGE4CH,,,225,GR,256x256
+SCD0002101,Heart failure without infarct,LGESAX_311,13,LGESAX,,,200,GR,256x256
+SCD0002101,Heart failure without infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002101,Heart failure without infarct,PERF_305,270,PERF,,,102.771,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_2,96,,,,0,GR,64x64
+SCD0002101,Heart failure without infarct,unnamed_306,1,,,,100,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_307,1,,,,150,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_309,1,,,,175,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_310,1,,,,200,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_314,1,,,,200,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_315,4,,,,250,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_317,5,,,,250,GR,256x256
+SCD0002101,Heart failure without infarct,unnamed_350,22,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,unnamed_351,21,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,unnamed_352,21,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,unnamed_353,18,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,unnamed_354,21,,,,,GR,128x128
+SCD0002101,Heart failure without infarct,unnamed_355,21,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,CINELAX_301,60,CINELAX,,,,GR,256x256
+SCD0002201,Heart failure without infarct,CINELAX_302,120,CINELAX,,,,GR,256x256
+SCD0002201,Heart failure without infarct,CINELAX_304,80,CINELAX,,,,GR,256x256
+SCD0002201,Heart failure without infarct,CINESAX_300,240,CINESAX,,,,GR,256x256
+SCD0002201,Heart failure without infarct,LGELAX_312,3,LGELAX,,,220,GR,256x256
+SCD0002201,Heart failure without infarct,LGESAX_310,10,LGESAX,,,200,GR,256x256
+SCD0002201,Heart failure without infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002201,Heart failure without infarct,PERF_305,240,PERF,,,107.211,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_2,52,,,,0,GR,64x64
+SCD0002201,Heart failure without infarct,unnamed_306,1,,,,100,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_307,1,,,,150,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_308,1,,,,200,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_311,2,,,,200,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_313,1,,,,240,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_314,4,,,,240,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_315,4,,,,260,GR,256x256
+SCD0002201,Heart failure without infarct,unnamed_350,22,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,unnamed_351,21,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,unnamed_352,21,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,unnamed_353,20,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,unnamed_354,21,,,,,GR,128x128
+SCD0002201,Heart failure without infarct,unnamed_355,20,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,CINELAX_301,100,CINELAX,,,,GR,256x256
+SCD0002301,Heart failure without infarct,CINELAX_302,60,CINELAX,,,,GR,256x256
+SCD0002301,Heart failure without infarct,CINELAX_303,60,CINELAX,,,,GR,256x256
+SCD0002301,Heart failure without infarct,CINESAX_300,260,CINESAX,,,,GR,256x256
+SCD0002301,Heart failure without infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002301,Heart failure without infarct,PERF_304,270,PERF,,,105.879,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_2,96,,,,0,GR,64x64
+SCD0002301,Heart failure without infarct,unnamed_305,1,,,,100,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_306,1,,,,150,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_307,11,,,,150,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_308,5,,,,175,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_309,3,,,,200,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_310,3,,,,200,GR,256x256
+SCD0002301,Heart failure without infarct,unnamed_350,22,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_351,21,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_352,20,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_353,20,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_354,20,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_355,21,,,,,GR,128x128
+SCD0002301,Heart failure without infarct,unnamed_356,22,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,CINELAX_403,180,CINELAX,,,,GR,256x256
+SCD0002401,Heart failure without infarct,CINELAX_404,240,CINELAX,,,,GR,256x256
+SCD0002401,Heart failure without infarct,CINELAX_405,100,CINELAX,,,,GR,256x256
+SCD0002401,Heart failure without infarct,CINESAX_402,300,CINESAX,,,,GR,256x256
+SCD0002401,Heart failure without infarct,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002401,Heart failure without infarct,PERF_407,240,PERF,,,107.211,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_2,24,,,,0,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_3,50,,,,0,GR,64x64
+SCD0002401,Heart failure without infarct,unnamed_400,40,,,,,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_401,60,,,,,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_409,1,,,,100,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_410,1,,,,150,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_411,1,,,,200,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_412,1,,,,250,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_413,3,,,,200,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_414,1,,,,230,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_415,2,,,,250,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_416,1,,,,300,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_417,8,,,,250,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_418,3,,,,270,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_419,7,,,,270,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_420,2,,,,300,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_421,7,,,,300,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_422,3,,,,320,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_423,1,,,,320,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_450,22,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,unnamed_451,21,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,unnamed_452,21,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,unnamed_453,21,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,unnamed_454,21,,,,,GR,128x128
+SCD0002401,Heart failure without infarct,unnamed_5,20,,,,300,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_6,20,,,,350,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_7,20,,,,400,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_8,20,,,,250,GR,256x256
+SCD0002401,Heart failure without infarct,unnamed_9,20,,,,100,GR,256x256
+SCD0002501,Hypertrophy,CINELAX_601,80,CINELAX,,,,GR,256x256
+SCD0002501,Hypertrophy,CINELAX_606,100,CINELAX,,,,GR,256x256
+SCD0002501,Hypertrophy,CINELAX_607,200,CINELAX,,,,GR,256x256
+SCD0002501,Hypertrophy,CINESAX_600,180,CINESAX,,,,GR,256x256
+SCD0002501,Hypertrophy,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0002501,Hypertrophy,unnamed_2,50,,,,0,GR,64x64
+SCD0002501,Hypertrophy,unnamed_3,19,,,,0,GR,256x256
+SCD0002501,Hypertrophy,unnamed_4,9,,,,0,SE,512x512
+SCD0002501,Hypertrophy,unnamed_5,9,,,,150,RM,256x256
+SCD0002501,Hypertrophy,unnamed_602,4,,,,103.659,GR,256x256
+SCD0002501,Hypertrophy,unnamed_603,19,,,,102.623,GR,256x256
+SCD0002501,Hypertrophy,unnamed_604,1,,,,105.879,GR,256x256
+SCD0002501,Hypertrophy,unnamed_605,37,,,,102.623,GR,256x256
+SCD0002501,Hypertrophy,unnamed_608,1,,,,100,GR,256x256
+SCD0002501,Hypertrophy,unnamed_609,1,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_610,1,,,,75,GR,256x256
+SCD0002501,Hypertrophy,unnamed_611,1,,,,75,GR,256x256
+SCD0002501,Hypertrophy,unnamed_612,1,,,,100,GR,256x256
+SCD0002501,Hypertrophy,unnamed_613,1,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_614,1,,,,200,GR,256x256
+SCD0002501,Hypertrophy,unnamed_615,1,,,,175,GR,256x256
+SCD0002501,Hypertrophy,unnamed_616,8,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_617,5,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_618,6,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_619,8,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_620,5,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_621,5,,,,150,GR,256x256
+SCD0002501,Hypertrophy,unnamed_650,21,,,,,GR,128x128
+SCD0002501,Hypertrophy,unnamed_651,22,,,,,GR,128x128
+SCD0002501,Hypertrophy,unnamed_652,21,,,,,GR,128x128
+SCD0002501,Hypertrophy,unnamed_653,21,,,,,GR,128x128
+SCD0002501,Hypertrophy,unnamed_654,21,,,,,GR,128x128
+SCD0002601,Hypertrophy,CINEAORTA_308,100,CINEAORTA,,,,GR,256x256
+SCD0002601,Hypertrophy,CINELAX_304,100,CINELAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINELAX_305,60,CINELAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINELAX_306,180,CINELAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINELAX_307,60,CINELAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINESAX_300,20,CINESAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINESAX_301,40,CINESAX,,,,GR,256x256
+SCD0002601,Hypertrophy,CINESAX_303,160,CINESAX,,,,GR,256x256
+SCD0002601,Hypertrophy,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0002601,Hypertrophy,PERFLAX_309,210,PERFLAX,,,103.955,GR,256x256
+SCD0002601,Hypertrophy,unnamed_2,50,,,,0,GR,64x64
+SCD0002601,Hypertrophy,unnamed_310,1,,,,150,GR,256x256
+SCD0002601,Hypertrophy,unnamed_311,1,,,,100,GR,256x256
+SCD0002601,Hypertrophy,unnamed_312,1,,,,75,GR,256x256
+SCD0002601,Hypertrophy,unnamed_313,9,,,,75,GR,256x256
+SCD0002601,Hypertrophy,unnamed_314,6,,,,75,GR,256x256
+SCD0002601,Hypertrophy,unnamed_350,22,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_351,21,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_352,21,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_353,21,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_354,21,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_355,20,,,,,GR,128x128
+SCD0002601,Hypertrophy,unnamed_356,21,,,,,GR,128x128
+SCD0002701,Hypertrophy,CINELAX_1001,280,CINELAX,,,,GR,256x256
+SCD0002701,Hypertrophy,CINELAX_3,20,CINELAX,,,0,GR,256x256
+SCD0002701,Hypertrophy,CINEOBLIQUE_1002,120,CINEOBLIQUE,,,,GR,256x256
+SCD0002701,Hypertrophy,CINESAX_1000,200,CINESAX,,,,GR,256x256
+SCD0002701,Hypertrophy,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002701,Hypertrophy,PERF_1004,180,PERF,,,103.955,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1003,360,,,,,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1005,1,,,,150,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1006,4,,,,150,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1007,5,,,,175,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1008,4,,,,175,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1009,7,,,,200,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1010,4,,,,200,GR,256x256
+SCD0002701,Hypertrophy,unnamed_1050,22,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1051,21,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1052,21,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1053,20,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1054,21,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1055,21,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_1056,24,,,,,GR,128x128
+SCD0002701,Hypertrophy,unnamed_11,41,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_12,41,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_2,46,,,,0,GR,64x64
+SCD0002701,Hypertrophy,unnamed_4,22,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_5,8,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_6,7,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_7,7,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_8,41,,,,0,GR,256x256
+SCD0002701,Hypertrophy,unnamed_9,41,,,,0,GR,256x256
+SCD0002801,Hypertrophy,CINELAX_302,80,CINELAX,,,,GR,256x256
+SCD0002801,Hypertrophy,CINELAX_305,80,CINELAX,,,,GR,256x256
+SCD0002801,Hypertrophy,CINELAX_306,80,CINELAX,,,,GR,256x256
+SCD0002801,Hypertrophy,CINESAX_300,40,CINESAX,,,,GR,256x256
+SCD0002801,Hypertrophy,CINESAX_301,240,CINESAX,,,,GR,256x256
+SCD0002801,Hypertrophy,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0002801,Hypertrophy,PERF_307,210,PERF,,,105.879,GR,256x256
+SCD0002801,Hypertrophy,unnamed_2,56,,,,0,GR,64x64
+SCD0002801,Hypertrophy,unnamed_308,1,,,,100.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_309,1,,,,150.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_310,1,,,,200.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_311,11,,,,200.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_312,4,,,,230.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_313,2,,,,230.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_314,4,,,,230.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_315,3,,,,230.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_316,1,,,,750.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_317,2,,,,250.0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_350,22,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_351,21,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_352,21,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_353,21,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_354,21,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_355,23,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_356,21,,,,,GR,128x128
+SCD0002801,Hypertrophy,unnamed_4,61,,,,0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_5,61,,,,0,GR,256x256
+SCD0002801,Hypertrophy,unnamed_6,61,,,,0,GR,256x256
+SCD0002901,Hypertrophy,CINELAX_1201,240,CINELAX,,,,GR,256x256
+SCD0002901,Hypertrophy,CINELAX_1202,100,CINELAX,,,,GR,256x256
+SCD0002901,Hypertrophy,CINESAX_1200,240,CINESAX,,,,GR,256x256
+SCD0002901,Hypertrophy,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0002901,Hypertrophy,unnamed_10,92,,,,7,RM,256x256
+SCD0002901,Hypertrophy,unnamed_11,74,,,,0,GR,64x64
+SCD0002901,Hypertrophy,unnamed_1203,1,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1204,1,,,,200,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1205,1,,,,100,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1206,6,,,,100,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1207,9,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1208,7,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1209,3,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1210,4,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1211,6,,,,100,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1212,9,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1213,7,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1214,3,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1215,4,,,,150,GR,256x256
+SCD0002901,Hypertrophy,unnamed_1250,23,,,,,GR,128x128
+SCD0002901,Hypertrophy,unnamed_1251,23,,,,,GR,128x128
+SCD0002901,Hypertrophy,unnamed_1252,23,,,,,GR,128x128
+SCD0002901,Hypertrophy,unnamed_1253,21,,,,,GR,128x128
+SCD0002901,Hypertrophy,unnamed_1254,23,,,,,GR,128x128
+SCD0002901,Hypertrophy,unnamed_2,74,,,,0,GR,64x64
+SCD0002901,Hypertrophy,unnamed_3,25,,,,0,GR,256x256
+SCD0002901,Hypertrophy,unnamed_4,7,,,,0,GR,256x256
+SCD0002901,Hypertrophy,unnamed_5,9,,,,0,GR,256x256
+SCD0002901,Hypertrophy,unnamed_6,7,,,,0,GR,256x256
+SCD0002901,Hypertrophy,unnamed_7,11,,,,0,SE,512x512
+SCD0002901,Hypertrophy,unnamed_8,4,,,,0,SE,512x512
+SCD0002901,Hypertrophy,unnamed_9,8,,,,150,RM,256x256
+SCD0003001,Hypertrophy,CINELAX_301,240,CINELAX,,,,GR,256x256
+SCD0003001,Hypertrophy,CINELAX_302,100,CINELAX,,,,GR,256x256
+SCD0003001,Hypertrophy,CINESAX_300,240,CINESAX,,,,GR,256x256
+SCD0003001,Hypertrophy,PERF_304,240,PERF,,,107.211,GR,256x256
+SCD0003001,Hypertrophy,unnamed_1,21,,,,0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_2,54,,,,0,GR,64x64
+SCD0003001,Hypertrophy,unnamed_303,16,,,,107.211,GR,256x256
+SCD0003001,Hypertrophy,unnamed_305,1,,,,100.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_306,1,,,,150.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_308,1,,,,200.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_309,1,,,,175.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_310,11,,,,175.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_311,4,,,,175.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_312,3,,,,175.0,GR,256x256
+SCD0003001,Hypertrophy,unnamed_350,22,,,,,GR,128x128
+SCD0003001,Hypertrophy,unnamed_351,21,,,,,GR,128x128
+SCD0003001,Hypertrophy,unnamed_352,21,,,,,GR,128x128
+SCD0003001,Hypertrophy,unnamed_353,21,,,,,GR,128x128
+SCD0003001,Hypertrophy,unnamed_354,21,,,,,GR,128x128
+SCD0003001,Hypertrophy,unnamed_355,13,,,,,GR,128x128
+SCD0003101,Hypertrophy,CINELAX_10,40,CINELAX,,,0,GR,256x256
+SCD0003101,Hypertrophy,CINELAX_9,60,CINELAX,,,0,GR,256x256
+SCD0003101,Hypertrophy,CINESAX_4,180,CINESAX,,,0,GR,256x256
+SCD0003101,Hypertrophy,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0003101,Hypertrophy,unnamed_11,1,,,,250,GR,256x256
+SCD0003101,Hypertrophy,unnamed_12,1,,,,300,GR,256x256
+SCD0003101,Hypertrophy,unnamed_13,1,,,,325,GR,256x256
+SCD0003101,Hypertrophy,unnamed_14,2,,,,300,GR,256x256
+SCD0003101,Hypertrophy,unnamed_15,1,,,,250,GR,256x256
+SCD0003101,Hypertrophy,unnamed_16,7,,,,350,GR,256x256
+SCD0003101,Hypertrophy,unnamed_17,180,,,,250,RM,256x256
+SCD0003101,Hypertrophy,unnamed_2,92,,,,0,GR,64x64
+SCD0003101,Hypertrophy,unnamed_350,17,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_351,17,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_352,17,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_353,16,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_354,16,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_355,17,,,,,GR,128x128
+SCD0003101,Hypertrophy,unnamed_5,9,,,,0,SE,512x512
+SCD0003101,Hypertrophy,unnamed_6,8,,,,0,SE,512x512
+SCD0003101,Hypertrophy,unnamed_7,8,,,,243,GR,256x256
+SCD0003101,Hypertrophy,unnamed_8,261,,,,183,GR,256x256
+SCD0003201,Hypertrophy,CINELAX_301,40,CINELAX,,,,GR,256x256
+SCD0003201,Hypertrophy,CINELAX_302,100,CINELAX,,,,GR,256x256
+SCD0003201,Hypertrophy,CINELAX_303,80,CINELAX,,,,GR,256x256
+SCD0003201,Hypertrophy,CINELAX_304,80,CINELAX,,,,GR,256x256
+SCD0003201,Hypertrophy,CINESAX_300,280,CINESAX,,,,GR,256x256
+SCD0003201,Hypertrophy,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0003201,Hypertrophy,PERF_305,210,PERF,,,106.915,GR,256x256
+SCD0003201,Hypertrophy,unnamed_2,52,,,,0,GR,64x64
+SCD0003201,Hypertrophy,unnamed_306,1,,,,100,GR,256x256
+SCD0003201,Hypertrophy,unnamed_307,3,,,,100,GR,256x256
+SCD0003201,Hypertrophy,unnamed_308,3,,,,150,GR,256x256
+SCD0003201,Hypertrophy,unnamed_309,5,,,,200,GR,256x256
+SCD0003201,Hypertrophy,unnamed_310,4,,,,200,GR,256x256
+SCD0003201,Hypertrophy,unnamed_311,2,,,,225,GR,256x256
+SCD0003201,Hypertrophy,unnamed_312,1,,,,250,GR,256x256
+SCD0003201,Hypertrophy,unnamed_313,2,,,,250,GR,256x256
+SCD0003201,Hypertrophy,unnamed_314,2,,,,225,GR,256x256
+SCD0003201,Hypertrophy,unnamed_315,1,,,,225,GR,256x256
+SCD0003201,Hypertrophy,unnamed_316,2,,,,250,GR,256x256
+SCD0003201,Hypertrophy,unnamed_317,2,,,,200,GR,256x256
+SCD0003201,Hypertrophy,unnamed_318,6,,,,225,GR,256x256
+SCD0003201,Hypertrophy,unnamed_350,23,,,,,GR,128x128
+SCD0003201,Hypertrophy,unnamed_351,22,,,,,GR,128x128
+SCD0003201,Hypertrophy,unnamed_352,22,,,,,GR,128x128
+SCD0003201,Hypertrophy,unnamed_353,22,,,,,GR,128x128
+SCD0003201,Hypertrophy,unnamed_354,22,,,,,GR,128x128
+SCD0003201,Hypertrophy,unnamed_355,22,,,,,GR,128x128
+SCD0003301,Hypertrophy,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0003301,Hypertrophy,CINELAX_9,40,CINELAX,,,0,GR,256x256
+SCD0003301,Hypertrophy,CINESAX_5,180,CINESAX,,,0,GR,256x256
+SCD0003301,Hypertrophy,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0003301,Hypertrophy,PERF_700,180,PERF,,,149.775,GR,256x256
+SCD0003301,Hypertrophy,unnamed_10,1,,,,175,GR,256x256
+SCD0003301,Hypertrophy,unnamed_11,1,,,,200,GR,256x256
+SCD0003301,Hypertrophy,unnamed_12,8,,,,175,GR,256x256
+SCD0003301,Hypertrophy,unnamed_13,1,,,,175,GR,256x256
+SCD0003301,Hypertrophy,unnamed_14,20,,,,250,RM,256x256
+SCD0003301,Hypertrophy,unnamed_15,20,,,,250,RM,256x256
+SCD0003301,Hypertrophy,unnamed_2,82,,,,0,GR,64x64
+SCD0003301,Hypertrophy,unnamed_350,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_351,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_352,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_353,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_354,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_355,17,,,,,GR,128x128
+SCD0003301,Hypertrophy,unnamed_4,22,,,,0,RM,256x256
+SCD0003301,Hypertrophy,unnamed_6,82,,,,0,GR,64x64
+SCD0003401,Hypertrophy,CINELAX_402,60,CINELAX,,,,GR,256x256
+SCD0003401,Hypertrophy,CINELAX_403,20,CINELAX,,,,GR,256x256
+SCD0003401,Hypertrophy,CINELAX_502,60,CINELAX,,,,GR,256x256
+SCD0003401,Hypertrophy,CINELAX_503,60,CINELAX,,,,GR,256x256
+SCD0003401,Hypertrophy,CINESAX_400,218,CINESAX,,,,GR,256x256
+SCD0003401,Hypertrophy,PERF_504,240,PERF,,,106.175,GR,256x256
+SCD0003401,Hypertrophy,unnamed_1,3,,,,0,GR,256x256
+SCD0003401,Hypertrophy,unnamed_2,21,,,,0,GR,256x256
+SCD0003401,Hypertrophy,unnamed_3,52,,,,0,GR,64x64
+SCD0003401,Hypertrophy,unnamed_401,20,,,,,GR,256x256
+SCD0003401,Hypertrophy,unnamed_450,22,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_451,21,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_452,20,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_453,20,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_454,21,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_455,21,,,,,GR,128x128
+SCD0003401,Hypertrophy,unnamed_505,1,,,,100,GR,256x256
+SCD0003401,Hypertrophy,unnamed_506,1,,,,125,GR,256x256
+SCD0003401,Hypertrophy,unnamed_508,4,,,,100,GR,256x256
+SCD0003401,Hypertrophy,unnamed_509,4,,,,125,GR,256x256
+SCD0003401,Hypertrophy,unnamed_510,1,,,,150,GR,256x256
+SCD0003401,Hypertrophy,unnamed_512,1,,,,150,GR,256x256
+SCD0003401,Hypertrophy,unnamed_513,1,,,,150,GR,256x256
+SCD0003401,Hypertrophy,unnamed_514,1,,,,175,GR,256x256
+SCD0003401,Hypertrophy,unnamed_515,1,,,,150,GR,256x256
+SCD0003401,Hypertrophy,unnamed_516,3,,,,150,GR,256x256
+SCD0003401,Hypertrophy,unnamed_518,1,,,,160,GR,256x256
+SCD0003401,Hypertrophy,unnamed_519,2,,,,175,GR,256x256
+SCD0003401,Hypertrophy,unnamed_520,1,,,,200,GR,256x256
+SCD0003401,Hypertrophy,unnamed_6,61,,,,0,GR,256x256
+SCD0003401,Hypertrophy,unnamed_7,61,,,,0,GR,256x256
+SCD0003501,Hypertrophy,CINELAX_401,120,CINELAX,,,,GR,256x256
+SCD0003501,Hypertrophy,CINELAX_403,100,CINELAX,,,,GR,256x256
+SCD0003501,Hypertrophy,CINESAX_400,240,CINESAX,,,,GR,256x256
+SCD0003501,Hypertrophy,Localizers_5,63,SCOUT,,,0,GR,256x256
+SCD0003501,Hypertrophy,unnamed_3,70,,,,0,GR,64x64
+SCD0003501,Hypertrophy,unnamed_402,240,,,,,GR,256x256
+SCD0003501,Hypertrophy,unnamed_450,22,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_451,21,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_452,21,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_453,21,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_454,21,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_455,21,,,,,GR,128x128
+SCD0003501,Hypertrophy,unnamed_6,21,,,,0,GR,256x256
+SCD0003501,Hypertrophy,unnamed_7,62,,,,0,GR,64x64
+SCD0003501,Hypertrophy,unnamed_800,1,,,,150,GR,256x256
+SCD0003501,Hypertrophy,unnamed_801,1,,,,250,GR,256x256
+SCD0003501,Hypertrophy,unnamed_802,4,,,,250,GR,256x256
+SCD0003501,Hypertrophy,unnamed_803,6,,,,275,GR,256x256
+SCD0003501,Hypertrophy,unnamed_804,4,,,,300,GR,256x256
+SCD0003601,Hypertrophy,AORTA_403,40,AORTA,,,,GR,256x256
+SCD0003601,Hypertrophy,CINELAX_402,200,CINELAX,,,,GR,256x256
+SCD0003601,Hypertrophy,CINESAX_404,320,CINESAX,,,,GR,256x256
+SCD0003601,Hypertrophy,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0003601,Hypertrophy,unnamed_2,50,,,,0,GR,64x64
+SCD0003601,Hypertrophy,unnamed_3,50,,,,0,GR,64x64
+SCD0003601,Hypertrophy,unnamed_401,400,,,,,GR,256x256
+SCD0003701,Normal,CINELAX_5,60,CINELAX,,,0,GR,256x256
+SCD0003701,Normal,CINESAX_11,180,CINESAX,,,0,GR,256x256
+SCD0003701,Normal,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0003701,Normal,unnamed_10,270,,,,192,GR,256x256
+SCD0003701,Normal,unnamed_12,1,,,,250,GR,256x256
+SCD0003701,Normal,unnamed_13,1,,,,300,GR,256x256
+SCD0003701,Normal,unnamed_14,9,,,,250,GR,256x256
+SCD0003701,Normal,unnamed_15,180,,,,250,RM,256x256
+SCD0003701,Normal,unnamed_2,92,,,,0,GR,64x64
+SCD0003701,Normal,unnamed_350,17,,,,,GR,128x128
+SCD0003701,Normal,unnamed_351,17,,,,,GR,128x128
+SCD0003701,Normal,unnamed_352,17,,,,,GR,128x128
+SCD0003701,Normal,unnamed_353,17,,,,,GR,128x128
+SCD0003701,Normal,unnamed_354,16,,,,,GR,128x128
+SCD0003701,Normal,unnamed_355,16,,,,,GR,128x128
+SCD0003701,Normal,unnamed_4,24,,,,13,GR,256x256
+SCD0003701,Normal,unnamed_6,8,,,,0,SE,512x512
+SCD0003701,Normal,unnamed_7,1,,,,600,GR,256x256
+SCD0003701,Normal,unnamed_8,1,,,,400,GR,256x256
+SCD0003701,Normal,unnamed_9,9,,,,220,GR,256x256
+SCD0003801,Normal,CINELAX_302,280,CINELAX,,,,GR,256x256
+SCD0003801,Normal,CINESAX_301,400,CINESAX,,,,GR,256x256
+SCD0003801,Normal,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0003801,Normal,unnamed_2,52,,,,0,GR,64x64
+SCD0003801,Normal,unnamed_300,380,,,,,GR,256x256
+SCD0003801,Normal,unnamed_303,1,,,,150,GR,256x256
+SCD0003801,Normal,unnamed_304,1,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_305,1,,,,100,GR,256x256
+SCD0003801,Normal,unnamed_306,1,,,,200,GR,256x256
+SCD0003801,Normal,unnamed_307,1,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_308,8,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_309,8,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_310,1,,,,70,GR,256x256
+SCD0003801,Normal,unnamed_311,4,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_312,7,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_313,11,,,,75,GR,256x256
+SCD0003801,Normal,unnamed_350,22,,,,,GR,128x128
+SCD0003801,Normal,unnamed_351,21,,,,,GR,128x128
+SCD0003801,Normal,unnamed_352,21,,,,,GR,128x128
+SCD0003801,Normal,unnamed_353,21,,,,,GR,128x128
+SCD0003801,Normal,unnamed_354,21,,,,,GR,128x128
+SCD0003801,Normal,unnamed_4,61,,,,0,GR,256x256
+SCD0003801,Normal,unnamed_5,61,,,,0,GR,256x256
+SCD0003801,Normal,unnamed_6,61,,,,0,GR,256x256
+SCD0003901,Normal,CINELAX_7,20,CINELAX,,,0,GR,256x256
+SCD0003901,Normal,CINELAX_8,60,CINELAX,,,0,GR,256x256
+SCD0003901,Normal,CINELAX_9,40,CINELAX,,,0,GR,256x256
+SCD0003901,Normal,CINESAX_13,140,CINESAX,,,250,RM,256x256
+SCD0003901,Normal,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0003901,Normal,PERF_6,210,PERF,,,250,GR,256x256
+SCD0003901,Normal,unnamed_10,1,,,,200,GR,256x256
+SCD0003901,Normal,unnamed_11,1,,,,250,GR,256x256
+SCD0003901,Normal,unnamed_12,7,,,,200,GR,256x256
+SCD0003901,Normal,unnamed_2,92,,,,0,GR,64x64
+SCD0003901,Normal,unnamed_350,18,,,,,GR,128x128
+SCD0003901,Normal,unnamed_351,17,,,,,GR,128x128
+SCD0003901,Normal,unnamed_352,18,,,,,GR,128x128
+SCD0003901,Normal,unnamed_353,17,,,,,GR,128x128
+SCD0003901,Normal,unnamed_354,16,,,,,GR,128x128
+SCD0003901,Normal,unnamed_355,16,,,,,GR,128x128
+SCD0003901,Normal,unnamed_4,160,,,,0,GR,256x256
+SCD0003901,Normal,unnamed_5,6,,,,250,GR,256x256
+SCD0004001,Normal,CINELAX_301,200,CINELAX,,,,GR,256x256
+SCD0004001,Normal,CINELAX_302,180,CINELAX,,,,GR,256x256
+SCD0004001,Normal,CINESAX_303,200,CINESAX,,,,GR,256x256
+SCD0004001,Normal,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0004001,Normal,PERF_304,210,PERF,,,108.395,GR,256x256
+SCD0004001,Normal,unnamed_2,50,,,,0,GR,64x64
+SCD0004001,Normal,unnamed_350,22,,,,,GR,128x128
+SCD0004001,Normal,unnamed_351,21,,,,,GR,128x128
+SCD0004001,Normal,unnamed_352,21,,,,,GR,128x128
+SCD0004001,Normal,unnamed_353,21,,,,,GR,128x128
+SCD0004001,Normal,unnamed_354,21,,,,,GR,128x128
+SCD0004001,Normal,unnamed_355,23,,,,,GR,128x128
+SCD0004001,Normal,unnamed_4,180,,,,0,GR,256x256
+SCD0004001,Normal,unnamed_500,1,,,,150,GR,256x256
+SCD0004001,Normal,unnamed_501,1,,,,200,GR,256x256
+SCD0004001,Normal,unnamed_502,1,,,,250,GR,256x256
+SCD0004001,Normal,unnamed_503,1,,,,300,GR,256x256
+SCD0004001,Normal,unnamed_504,1,,,,150,GR,256x256
+SCD0004001,Normal,unnamed_505,1,,,,200,GR,256x256
+SCD0004001,Normal,unnamed_506,1,,,,300,GR,256x256
+SCD0004001,Normal,unnamed_507,1,,,,150,GR,256x256
+SCD0004001,Normal,unnamed_508,1,,,,175,GR,256x256
+SCD0004001,Normal,unnamed_509,1,,,,100,GR,256x256
+SCD0004001,Normal,unnamed_510,9,,,,150,GR,256x256
+SCD0004001,Normal,unnamed_511,3,,,,150,GR,256x256
+SCD0004101,Normal,CINELAX_402,80,CINELAX,,,,GR,256x256
+SCD0004101,Normal,CINESAX_401,240,CINESAX,,,,GR,256x256
+SCD0004101,Normal,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0004101,Normal,PERF_405,270,PERF,,,108.247,GR,256x256
+SCD0004101,Normal,RVOT_403,60,RVOT,,,,GR,256x256
+SCD0004101,Normal,unnamed_2,50,,,,0,GR,64x64
+SCD0004101,Normal,unnamed_3,26,,,,0,GR,256x256
+SCD0004101,Normal,unnamed_404,200,,,,,GR,256x256
+SCD0004101,Normal,unnamed_406,1,,,,150,GR,256x256
+SCD0004101,Normal,unnamed_407,1,,,,175,GR,256x256
+SCD0004101,Normal,unnamed_408,5,,,,175,GR,256x256
+SCD0004101,Normal,unnamed_409,5,,,,200,GR,256x256
+SCD0004101,Normal,unnamed_410,2,,,,220,GR,256x256
+SCD0004101,Normal,unnamed_411,2,,,,230,GR,256x256
+SCD0004101,Normal,unnamed_450,21,,,,,GR,128x128
+SCD0004101,Normal,unnamed_451,21,,,,,GR,128x128
+SCD0004101,Normal,unnamed_452,21,,,,,GR,128x128
+SCD0004101,Normal,unnamed_453,19,,,,,GR,128x128
+SCD0004101,Normal,unnamed_454,21,,,,,GR,128x128
+SCD0004101,Normal,unnamed_455,19,,,,,GR,128x128
+SCD0004101,Normal,unnamed_456,21,,,,,GR,128x128
+SCD0004101,Normal,unnamed_5,2,,,,0,SE,512x512
+SCD0004101,Normal,unnamed_6,1,,,,0,SE,512x512
+SCD0004201,Normal,CINELAX_303,240,CINELAX,,,,GR,256x256
+SCD0004201,Normal,CINELAX_305,100,CINELAX,,,,GR,256x256
+SCD0004201,Normal,CINESAX_302,200,CINESAX,,,,GR,256x256
+SCD0004201,Normal,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0004201,Normal,PERF_306,270,PERF,,,107.211,GR,256x256
+SCD0004201,Normal,unnamed_2,96,,,,0,GR,64x64
+SCD0004201,Normal,unnamed_300,57,,,,,GR,256x256
+SCD0004201,Normal,unnamed_301,31,,,,,GR,256x256
+SCD0004201,Normal,unnamed_307,1,,,,100,GR,256x256
+SCD0004201,Normal,unnamed_308,1,,,,150,GR,256x256
+SCD0004201,Normal,unnamed_309,1,,,,175,GR,256x256
+SCD0004201,Normal,unnamed_310,1,,,,200,GR,256x256
+SCD0004201,Normal,unnamed_311,10,,,,200,GR,256x256
+SCD0004201,Normal,unnamed_312,10,,,,200,GR,256x256
+SCD0004201,Normal,unnamed_313,3,,,,225,GR,256x256
+SCD0004201,Normal,unnamed_314,3,,,,225,GR,256x256
+SCD0004301,Normal,CINELAX_301,120,CINELAX,,,,GR,256x256
+SCD0004301,Normal,CINELAX_302,200,CINELAX,,,,GR,256x256
+SCD0004301,Normal,CINELAX_303,120,CINELAX,,,,GR,256x256
+SCD0004301,Normal,CINESAX_300,240,CINESAX,,,,GR,256x256
+SCD0004301,Normal,Localizers_1,21,SCOUT,,,0,GR,256x256
+SCD0004301,Normal,PERF_304,240,PERF,,,105.879,GR,256x256
+SCD0004301,Normal,unnamed_10,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_11,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_12,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_2,56,,,,0,GR,64x64
+SCD0004301,Normal,unnamed_305,1,,,,100,GR,256x256
+SCD0004301,Normal,unnamed_306,1,,,,150,GR,256x256
+SCD0004301,Normal,unnamed_307,1,,,,200,GR,256x256
+SCD0004301,Normal,unnamed_308,1,,,,175,GR,256x256
+SCD0004301,Normal,unnamed_309,3,,,,150,GR,256x256
+SCD0004301,Normal,unnamed_311,4,,,,175,GR,256x256
+SCD0004301,Normal,unnamed_312,1,,,,200,GR,256x256
+SCD0004301,Normal,unnamed_313,2,,,,175,GR,256x256
+SCD0004301,Normal,unnamed_314,5,,,,175,GR,256x256
+SCD0004301,Normal,unnamed_350,22,,,,,GR,128x128
+SCD0004301,Normal,unnamed_351,21,,,,,GR,128x128
+SCD0004301,Normal,unnamed_352,21,,,,,GR,128x128
+SCD0004301,Normal,unnamed_353,21,,,,,GR,128x128
+SCD0004301,Normal,unnamed_354,21,,,,,GR,128x128
+SCD0004301,Normal,unnamed_355,22,,,,,GR,128x128
+SCD0004301,Normal,unnamed_4,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_5,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_6,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_7,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_8,60,,,,0,GR,256x256
+SCD0004301,Normal,unnamed_9,60,,,,0,GR,256x256
+SCD0004401,Normal,CINELAX_6,60,CINELAX,,,0,GR,256x256
+SCD0004401,Normal,CINESAX_9,180,CINESAX,,,0,GR,256x256
+SCD0004401,Normal,Localizers_1,15,SCOUT,,,0,GR,256x256
+SCD0004401,Normal,unnamed_10,1,,,,250,GR,256x256
+SCD0004401,Normal,unnamed_11,1,,,,300,GR,256x256
+SCD0004401,Normal,unnamed_12,9,,,,250,GR,256x256
+SCD0004401,Normal,unnamed_13,180,,,,250,RM,256x256
+SCD0004401,Normal,unnamed_2,92,,,,0,GR,64x64
+SCD0004401,Normal,unnamed_350,17,,,,,GR,128x128
+SCD0004401,Normal,unnamed_351,17,,,,,GR,128x128
+SCD0004401,Normal,unnamed_352,17,,,,,GR,128x128
+SCD0004401,Normal,unnamed_353,16,,,,,GR,128x128
+SCD0004401,Normal,unnamed_354,17,,,,,GR,128x128
+SCD0004401,Normal,unnamed_355,17,,,,,GR,128x128
+SCD0004401,Normal,unnamed_4,9,,,,0,SE,512x512
+SCD0004401,Normal,unnamed_5,24,,,,13,GR,256x256
+SCD0004401,Normal,unnamed_7,7,,,,224,GR,256x256
+SCD0004401,Normal,unnamed_8,272,,,,198,GR,256x256
+SCD0004501,Normal,CINELAX_1103,200,CINELAX,,,,GR,256x256
+SCD0004501,Normal,CINELAX_1104,20,CINELAX,,,,GR,256x256
+SCD0004501,Normal,CINELAX_1105,140,CINELAX,,,,GR,256x256
+SCD0004501,Normal,CINELAX_1106,20,CINELAX,,,,GR,256x256
+SCD0004501,Normal,CINELAX_1108,140,CINELAX,,,,GR,256x256
+SCD0004501,Normal,CINESAX_1100,240,CINESAX,,,,GR,256x256
+SCD0004501,Normal,Localizers_1,9,SCOUT,,,0,RM,256x256
+SCD0004501,Normal,unnamed_10,50,,,,0,GR,64x64
+SCD0004501,Normal,unnamed_1101,40,,,,,GR,256x256
+SCD0004501,Normal,unnamed_1102,20,,,,,GR,256x256
+SCD0004501,Normal,unnamed_1109,150,,,,109.135,GR,256x256
+SCD0004501,Normal,unnamed_1110,1,,,,150,GR,256x256
+SCD0004501,Normal,unnamed_1111,1,,,,200,GR,256x256
+SCD0004501,Normal,unnamed_1112,1,,,,250,GR,256x256
+SCD0004501,Normal,unnamed_1150,22,,,,,GR,128x128
+SCD0004501,Normal,unnamed_1151,21,,,,,GR,128x128
+SCD0004501,Normal,unnamed_1152,21,,,,,GR,128x128
+SCD0004501,Normal,unnamed_1153,21,,,,,GR,128x128
+SCD0004501,Normal,unnamed_1154,21,,,,,GR,128x128
+SCD0004501,Normal,unnamed_12,72,,,,7,RM,256x256
+SCD0004501,Normal,unnamed_2,13,,,,0,GR,256x256
+SCD0004501,Normal,unnamed_3,11,,,,0,GR,256x256
+SCD0004501,Normal,unnamed_4,10,,,,0,GR,256x256
+SCD0004501,Normal,unnamed_5,2,,,,0,SE,512x512
+SCD0004501,Normal,unnamed_6,5,,,,0,SE,512x512
+SCD0004501,Normal,unnamed_7,8,,,,0,SE,512x512
+SCD0004501,Normal,unnamed_8,11,,,,150,RM,256x256
+SCD0004501,Normal,unnamed_9,72,,,,7,RM,256x256

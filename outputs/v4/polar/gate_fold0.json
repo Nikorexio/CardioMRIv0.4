@@ -1,0 +1,265 @@
+{
+  "fold": 0,
+  "patients": 84,
+  "pathological": 64,
+  "configurations": 483,
+  "off": {
+    "dice_path": 0.5631527900695801,
+    "threshold": 0.6750000715255737,
+    "false_normals": 0.7
+  },
+  "selected": {
+    "config": {
+      "family": "3c",
+      "sigma_t": 4.0,
+      "sigma_d": 0.0,
+      "wz": 1.0,
+      "gamma": 0.5,
+      "lam": 1.0
+    },
+    "threshold": 0.6250000596046448,
+    "dice_path": 0.5652101635932922
+  },
+  "best_enabled": {
+    "config": {
+      "family": "3c",
+      "sigma_t": 4.0,
+      "sigma_d": 0.0,
+      "wz": 1.0,
+      "gamma": 0.5,
+      "lam": 1.0
+    },
+    "threshold": 0.6250000596046448,
+    "dice_path": 0.5652101635932922,
+    "gain_vs_off": 0.002057373523712158,
+    "boundary": [
+      "wz"
+    ]
+  },
+  "families": {
+    "3a": {
+      "best": {
+        "family": "3a",
+        "sigma": 1.0,
+        "wz": 0.5,
+        "gamma": 0.25
+      },
+      "threshold": 0.6750000715255737,
+      "dice_path": 0.563776433467865,
+      "gain_vs_off": 0.0006236433982849121,
+      "false_normals": 0.65,
+      "boundary": []
+    },
+    "3b": {
+      "best": {
+        "family": "3b",
+        "sigma_t": 4.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.25
+      },
+      "threshold": 0.6500000357627869,
+      "dice_path": 0.563336968421936,
+      "gain_vs_off": 0.00018417835235595703,
+      "false_normals": 0.65,
+      "boundary": [
+        "wz"
+      ]
+    },
+    "3c": {
+      "best": {
+        "family": "3c",
+        "sigma_t": 4.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "threshold": 0.6250000596046448,
+      "dice_path": 0.5652101635932922,
+      "gain_vs_off": 0.002057373523712158,
+      "false_normals": 0.65,
+      "boundary": [
+        "wz"
+      ]
+    },
+    "mono": {
+      "best": {
+        "family": "mono",
+        "lam": 0.5
+      },
+      "threshold": 0.6500000357627869,
+      "dice_path": 0.5640196204185486,
+      "gain_vs_off": 0.0008668303489685059,
+      "false_normals": 0.7,
+      "boundary": []
+    },
+    "3a_wz0": {
+      "best": {
+        "family": "3a",
+        "sigma": 1.0,
+        "wz": 0.0,
+        "gamma": 0.25
+      },
+      "threshold": 0.6750000715255737,
+      "dice_path": 0.5625455379486084,
+      "gain_vs_off": -0.0006072521209716797
+    }
+  },
+  "split_half": [
+    {
+      "selected": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 0.5,
+        "gamma": 0.25,
+        "lam": 0.5
+      },
+      "threshold": 0.7250000834465027,
+      "gain_on_other_half": -0.0042403340339660645,
+      "inner_gain_on_selection_half": 0.003438591957092285
+    },
+    {
+      "selected": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.25,
+        "lam": 0.5
+      },
+      "threshold": 0.6000000834465027,
+      "gain_on_other_half": 0.0042542219161987305,
+      "inner_gain_on_selection_half": 0.0013028979301452637
+    }
+  ],
+  "split_half_mean_gain": 6.943941116333008e-06,
+  "top10": [
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 0.5,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5653003454208374,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 4.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5652101635932922,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 0.25,
+        "gamma": 1.0,
+        "lam": 1.0
+      },
+      "dice_path": 0.5651537179946899,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 4.0,
+        "sigma_d": 0.0,
+        "wz": 0.5,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5650032162666321,
+      "threshold": 0.6500000357627869
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649805068969727,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 2.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.25,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649750828742981,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 8.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649654865264893,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 4.0,
+        "sigma_d": 1.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649576783180237,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 4.0,
+        "sigma_d": 0.0,
+        "wz": 1.0,
+        "gamma": 0.25,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649486184120178,
+      "threshold": 0.6250000596046448
+    },
+    {
+      "config": {
+        "family": "3c",
+        "sigma_t": 8.0,
+        "sigma_d": 1.0,
+        "wz": 1.0,
+        "gamma": 0.5,
+        "lam": 1.0
+      },
+      "dice_path": 0.5649120211601257,
+      "threshold": 0.6250000596046448
+    }
+  ],
+  "gate": {
+    "gain_ge_0.01": false,
+    "split_gain_gt_0": true,
+    "pass": false
+  }
+}

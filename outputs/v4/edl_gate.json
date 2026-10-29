@@ -1,0 +1,27 @@
+{
+ "cv_nocmr_s2026": {
+  "val_auroc_u": 0.4499,
+  "val_aurc_u": 0.1577,
+  "val_aurc_random": 0.1162,
+  "val_auroc_1-maxp": 0.6227,
+  "mean_u_correct": 0.1762,
+  "mean_u_error": 0.2185,
+  "val_dice_scar_path": 0.6237,
+  "scar_threshold": 0.7250000238418579
+ },
+ "cv_edl_s2026": {
+  "val_auroc_u": 0.6685,
+  "val_aurc_u": 0.0833,
+  "val_aurc_random": 0.1376,
+  "val_auroc_1-maxp": 0.7221,
+  "mean_u_correct": 0.0892,
+  "mean_u_error": 0.1199,
+  "val_dice_scar_path": 0.6089,
+  "scar_threshold": 0.4749999940395355
+ },
+ "gate": {
+  "auroc_u_gt_0.6": true,
+  "dice_not_worse_0.02": true,
+  "pass": true
+ }
+}

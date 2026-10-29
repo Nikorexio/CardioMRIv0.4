@@ -1,0 +1,21 @@
+{
+  "config": "configs/joint_physical.yaml",
+  "train_seed": 2026,
+  "split_seed": 2026,
+  "outer": "outputs\\v4\\cv_nocmr_s2026",
+  "pool": [
+    "EMIDEC",
+    "MyoPS"
+  ],
+  "n_inner": 4,
+  "inner_split_seed": "split_seed*100 + fold + 31",
+  "inner_train_seed": "train_seed*1000 + 10*fold + j",
+  "pad_mode": "masked",
+  "centre_rule": "component",
+  "roi_rule": "freq",
+  "coupling": "standard",
+  "epochs": [
+    120,
+    200
+  ]
+}

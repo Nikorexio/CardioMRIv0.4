@@ -1,0 +1,52 @@
+{
+  "0/nested84": {
+    "pixels": 1912945,
+    "patients": 84,
+    "levels": 79
+  },
+  "0/val11": {
+    "pixels": 245788,
+    "patients": 11,
+    "levels": 68
+  },
+  "1/nested84": {
+    "pixels": 1930281,
+    "patients": 84,
+    "levels": 81
+  },
+  "1/val11": {
+    "pixels": 262327,
+    "patients": 11,
+    "levels": 57
+  },
+  "2/nested84": {
+    "pixels": 1921130,
+    "patients": 84,
+    "levels": 91
+  },
+  "2/val11": {
+    "pixels": 262852,
+    "patients": 11,
+    "levels": 60
+  },
+  "3/nested84": {
+    "pixels": 1895900,
+    "patients": 84,
+    "levels": 83
+  },
+  "3/val11": {
+    "pixels": 224829,
+    "patients": 11,
+    "levels": 59
+  },
+  "4/nested84": {
+    "pixels": 1875919,
+    "patients": 84,
+    "levels": 80
+  },
+  "4/val11": {
+    "pixels": 213773,
+    "patients": 11,
+    "levels": 51
+  }
+}
