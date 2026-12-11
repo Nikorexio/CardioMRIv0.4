@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CardioMRI историческая roadmap</title>
+<meta name="claude:search" content="Историческая карта развития каскадной системы сегментации постинфарктного рубца на LGE-МРТ от версии к версии. Шкала времени проектов, цепочка метрик лучших конфигураций на одних и тех же пациентах, галерея срезов с масками, вероятностью и неопределённостью, интервалы объёма рубца. Похоже на научный отчёт-таблицу или changelog исследования.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research history for colleagues, clinical and exact
+   IDEA a scientific plate: one time-scaled band of generations, then figures with leader-line notes
+   PICTURE the timeline band at true time scale, lanes per project, milestones labelled with their metric
+   COLOUR white, ink #10131a, carmine #c1121f (newest), prussian #0b4f8a (v0.4), grey for the past
+   TYPE Literata display + Literata text
+   LAYOUT title + key figures over the full-width band; then metric chain, cases, intervals, notes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8eaee);--mute:light-dark(#5b6270,#9aa2b0);--rule:light-dark(#dfe2e8,#2a2f39);--pan:light-dark(#f5f6f8,#161a21);--car:light-dark(#c1121f,#ff5a63);--pru:light-dark(#0b4f8a,#5fa8ec);--old:light-dark(#8a909c,#7d8594);--olde:light-dark(#b9bec7,#565d6a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Literata,Georgia,serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.2vw,48px);line-height:1.05;letter-spacing:-.02em;font-weight:600;margin:0 0 14px;text-wrap:balance;max-width:24ch}
+h2{font-size:clamp(22px,2.4vw,28px);line-height:1.15;letter-spacing:-.01em;font-weight:600;margin:0 0 10px;text-wrap:balance}
+p{margin:0 0 12px;max-width:70ch}
+.lede{font-size:17.5px;color:var(--mute);max-width:72ch}
+.kf{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:14px 28px;margin:22px 0 6px;border-top:1px solid var(--ink);padding-top:14px}
+.kf b{display:block;font-size:clamp(22px,2.4vw,32px);font-weight:600;line-height:1.1;white-space:nowrap}
+.kf span{font-size:14px;color:var(--mute)}
+.kf i{font-style:normal;color:var(--car)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;margin-top:14px}
+.nav a{color:var(--pru)}
+.fig{position:relative}
+.tl{min-height:220px;margin-top:22px}
+.tl>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font-family:Literata,Georgia,serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.cap{font-size:14px;color:var(--mute);margin-top:8px;max-width:none}
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px 26px;margin-top:18px}
+.mc{border-top:1px solid var(--rule);padding-top:10px}
+.mc h3{font-size:15px;font-weight:600;margin:0 0 2px}
+.mc small{font-size:13px;color:var(--mute)}
+.mr{display:grid;grid-template-columns:7.2em minmax(0,1fr) 4.2em;align-items:center;gap:8px;font-size:14px;margin-top:6px}
+.mr .tr{height:12px;background:var(--pan);position:relative}
+.mr .bar{position:absolute;inset:0 auto 0 0}
+.mr .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{font-weight:600;border-bottom:1.5px solid var(--ink)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,330px);gap:20px 28px;border-top:1px solid var(--rule);padding:20px 0}
+.case img{width:100%;height:auto;display:block;background:#fff}
+.case h3{font-size:19px;margin:0 0 6px}
+.iv{position:relative;height:120px;margin-top:10px}
+.iv>svg{position:absolute;inset:0;width:100%;height:100%}
+.all{min-height:440px}
+.all>svg{position:absolute;inset:0;width:100%;height:100%}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--mute);margin-top:8px}
+.key i{display:inline-block;width:18px;height:6px;vertical-align:middle;margin-right:6px}
+.gens{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 28px}
+.gens div{border-top:3px solid var(--c);padding-top:10px}
+.gens h3{margin:0 0 6px;font-size:18px}
+.gens ul{margin:0;padding-left:18px;font-size:15px}
+.gens li{margin-bottom:4px}
+.alt{background:var(--pan)}
+code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:700px){.case{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.mr{grid-template-columns:5.6em minmax(0,1fr) 3.6em}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Сегментация вышла на плато в v0.4; дальше росли калибровка, неопределённость и честность интервала объёма</h1>
+<p class="lede">Четыре поколения каскада «детектор ROI → миокард → рубец → фильтр L2», сентябрь–ноябрь 2026. Метрики внизу посчитаны одним оценщиком на одних и тех же 105 пациентах EMIDEC + MyoPS, каждый — моделью, которая его не видела.</p>
+<div class="kf">
+<div><b>0.651 → 0.866</b><span>Dice миокарда EMIDEC test, CPU-архив → <code>v1_ens</code></span></div>
+<div><b>0.655 → 0.701</b><span>Dice рубца по всем + L2, OOF, v0.3.2 → FRONTIER</span></div>
+<div><b>0.081 → <i>0.034</i></b><span>ECE вероятности рубца, OOF</span></div>
+<div><b>0.47 → <i>0.69</i></b><span>AUROC неопределённости для ошибок (0.5 — шум)</span></div>
+<div><b>35.5 → <i>30.9 мл</i></b><span>интервал объёма при покрытии ≥ 0.91, FRONTIER → v2</span></div>
+</div>
+<div class="fig tl" id="tl"><svg id="tlsvg" role="img" aria-label="Шкала времени проектов"></svg></div>
+<p class="cap">Время в истинном масштабе. Точка — шаг, сдвинувший метрику или направление; подписи — главное число шага.</p>
+<nav class="nav"><a href="#chain">Цепочка метрик</a><a href="#test">Контрольные выборки</a><a href="#cases">Пациенты</a><a href="#volume">Интервалы объёма</a><a href="#gens">Поколения</a><a href="#method">Как посчитано</a></nav>
+</div></section>
+
+<section class="band alt" id="chain"><div class="wrap">
+<h2>Точность почти не меняется после v0.4, калибровка и неопределённость — меняются сильно</h2>
+<p>Лучшая конфигурация каждого поколения, 105 OOF-пациентов (79 с рубцом, 26 норм). Неопределённость v0.4 — компаньон <code>edl_ens3</code> (исправленный лосс Дирихле), как в рекомендованной конфигурации v0.4. FRONTIER v2 сеть не менял: его вклад — интервал объёма ниже.</p>
+<div class="chain" id="chainbox"></div>
+</div></section>
+
+<section class="band" id="test"><div class="wrap">
+<h2>На контрольных выборках выигрыш виден в переносе и в сравнении с nnU-Net</h2>
+<div class="scroll"><table>
+<thead><tr><th>Выборка, метрика</th><th>v0.3.1 CPU</th><th>v0.3.2 <code>v1_ens</code></th><th>v0.4 <code>v4_ens15</code></th><th>FRONTIER m1f-D</th></tr></thead>
+<tbody>
+<tr><td>EMIDEC test (20): Dice миокарда</td><td class="n">0.651</td><td class="n">0.866</td><td class="n">0.868</td><td class="n">—</td></tr>
+<tr><td>EMIDEC test: HD95 миокарда, мм</td><td class="n">9.11</td><td class="n">2.68</td><td class="n">—</td><td class="n">—</td></tr>
+<tr><td>EMIDEC test: Dice рубца по всем + L2</td><td class="n">—</td><td class="n">0.752</td><td class="n">0.754</td><td class="n">—</td></tr>
+<tr><td>Karim 2016 (15), zero-shot: Dice миокарда</td><td class="n">—</td><td class="n">0.577</td><td class="n">0.639</td><td class="n">—</td></tr>
+<tr><td>Ф7, test EMIDEC + CMR-MULTI (30): сводный Dice</td><td class="n">—</td><td class="n">—</td><td class="n">0.647</td><td class="n">0.678</td></tr>
+<tr><td>Ф7: ECE вероятности рубца, EMIDEC</td><td class="n">—</td><td class="n">—</td><td class="n">0.085</td><td class="n">0.043</td></tr>
+<tr><td>Ф7: разность с nnU-Net (сводный Dice)</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">+0.163</td></tr>
+</tbody></table></div>
+<p class="cap">Test каждой версии открывался по своему протоколу (EMIDEC test — дважды в v0.4); прочерк — метрика в этой версии на этой выборке не считалась. v0.4 с детектором v2 без ансамбля давал на Karim 0.663; первая гипотеза Ф7 (ECE лучше на всей выборке) не подтвердилась: на CMR-MULTI 0.116 против 0.093.</p>
+</div></section>
+
+<section class="band alt" id="cases"><div class="wrap">
+<h2>Одни и те же срезы глазами трёх поколений</h2>
+<p>Строки — v0.3.2, v0.4, FRONTIER; столбцы — эксперт, маска после фильтра, P(рубец), неопределённость. Пациенты выбраны правилом до отрисовки (подпись у каждого). Справа — интервал объёма рубца FRONTIER и v2 против объёма эксперта.</p>
+<div id="casebox"></div>
+</div></section>
+
+<section class="band" id="volume"><div class="wrap">
+<h2>Интервал v2 уже на 3.9 мл при том же покрытии; промахи у обоих — крупные рубцы</h2>
+<div class="fig all"><svg id="allsvg" role="img" aria-label="Интервалы объёма рубца по 79 пациентам"></svg></div>
+<div class="key"><span><i style="background:var(--olde)"></i>FRONTIER [Bel; Pl] + калибровка по центру (0.924; 35.5 мл)</span><span><i style="background:var(--car)"></i>v2 C3-w (0.911; 30.9 мл)</span><span><i style="background:var(--ink);width:8px;height:8px;border-radius:50%"></i>объём эксперта</span></div>
+<p class="cap">79 OOF-пациентов с рубцом, по возрастанию объёма эксперта; логарифмическая шкала. Разность ширины −3.9 [−7.0; −1.0] мл. Около 18 мл ширины — разброс порога разметки эксперта (СО 1.2 внутри центра), его не убирает никакая сеть.</p>
+</div></section>
+
+<section class="band alt" id="gens"><div class="wrap">
+<h2>Что принесло каждое поколение</h2>
+<div class="gens">
+<div style="--c:var(--old)"><h3>v0.3.2 · 20.09–14.10</h3><ul><li>GPU-перенос без изменения математики: 6–58× быстрее.</li><li><code>gpu_full</code>, физическая сетка, совместное обучение: миокард 0.651 → 0.852.</li><li>Правило ROI <code>freq</code>: промахи 28/420 → 0.</li><li>Фильтр L2 по 5 признакам компонент; ансамбль → <code>v1_ens</code> 0.866 / 0.752.</li><li>Паритет с nnU-Net, лучше U-Net-контролей.</li></ul></div>
+<div style="--c:var(--pru)"><h3>v0.4 · 16.10–16.11</h3><ul><li>Детектор v2: 0 грубых промахов на 6 наборах; Karim 0.577 → 0.663.</li><li>Ансамбль 3 seed — единственный значимый выигрыш (+0.030).</li><li>Исправленный лосс Дирихле: u ранжирует ошибки (AUROC 0.69); CRC-гарантия.</li><li>Объём, доля ЛЖ, точки ПЖ, AHA κ5 0.745.</li><li>Главная ошибка — правило разметки серой зоны.</li></ul></div>
+<div style="--c:var(--car)"><h3>FRONTIER · 30.10–16.11</h3><ul><li>Общий оценщик для всех систем.</li><li>Ветвь Демпстера–Шафера: ECE 0.084 → 0.034, Bel / Pl, зона «на проверку».</li><li>Интервал объёма с покрытием 0.924.</li><li>Адаптация доменов 0 из 8: центры различаются разметкой.</li><li>Test: лучше nnU-Net на 0.163; карта резервов (стенка +0.124, протяжённость +0.080).</li></ul></div>
+<div style="--c:var(--ink)"><h3>FRONTIER v2 · 16.11–20.11</h3><ul><li>C3-w: интервал 30.9 мл при покрытии 0.911.</li><li>Ширина конвенции из геометрии множества уровня: 18.8 против 17.8 мл.</li><li>Теория покрытия объёма, «пол конвенции».</li><li>Прогноз объёма на 180 сутки: фильтр «смесь форм + масса ЛЖ».</li></ul></div>
+</div>
+</div></section>
+
+<section class="band" id="method"><div class="wrap">
+<h2>Как посчитано</h2>
+<p>Все карты — общий оценщик FRONTIER (<code>frontier/evaluate.py</code>): ансамбль членов фолда k предсказывает отложенных пациентов фолда k, пороги — среднее порогов validation. v0.3.2 (<code>outputs/cv_freq</code>, одна модель на фолд, предобработка <code>zeros</code>) прогнан тем же оценщиком 11.12.2026 и воспроизводит свой отчёт: миокард EMIDEC 0.853, MyoPS 0.834. Сравнение v0.3.2 с остальными несимметрично в одном: у него одна модель на фолд, у v0.4 и FRONTIER — три. Число «0.866» в шапке — test, остальные числа шапки — OOF.</p>
+<p>Хронологии по проектам — <code>HISTORY_*.md</code> рядом с этой страницей; скрипты — <code>scripts/</code> в ветке.</p>
+</div></section>
+
+<script>
+{
+const D = /*DATA*/null;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const GC = ["var(--old)", "var(--pru)", "var(--car)"];
+
+const lanes = [
+  {n:"v0.3.1", c:"var(--olde)", a:"2026-09-03", b:"2026-09-04"},
+  {n:"v0.3.2", c:"var(--old)", a:"2026-09-20", b:"2026-10-14"},
+  {n:"v0.4", c:"var(--pru)", a:"2026-10-16", b:"2026-11-16"},
+  {n:"FRONTIER", c:"var(--car)", a:"2026-10-30", b:"2026-11-16"},
+  {n:"FRONTIER v2", c:"var(--ink)", a:"2026-11-16", b:"2026-11-20"}];
+const ms = [
+  [0,"2026-09-03","CPU-архив: миокард 0.651"],
+  [1,"2026-09-21","gpu_full + общая сетка: 0.852"],
+  [1,"2026-09-23","ROI freq: промахи 28 → 0"],
+  [1,"2026-09-28","v1_ens: 0.866 / рубец 0.752"],
+  [1,"2026-10-12","nnU-Net: паритет"],
+  [2,"2026-10-16","детектор v2: Karim 0.663"],
+  [2,"2026-10-17","ens15: 0.868 / 0.754"],
+  [2,"2026-10-18","edl: AUROC u 0.69"],
+  [2,"2026-10-26","серая зона: правило разметки"],
+  [3,"2026-10-30","ДШ: ECE 0.034"],
+  [3,"2026-10-31","адаптация доменов 0/8"],
+  [3,"2026-11-02","интервал 0.924 · test +0.163 к nnU-Net"],
+  [3,"2026-11-07","18 мл — порог эксперта"],
+  [3,"2026-11-15","М5: польза 2-го скана"],
+  [4,"2026-11-17","C3-w: 30.9 мл"],
+  [4,"2026-11-19","фильтр прогноза + масса ЛЖ"]];
+const day = s => Date.UTC(+s.slice(0,4), +s.slice(5,7)-1, +s.slice(8,10));
+
+const tl = document.getElementById("tlsvg");
+const meas = document.createElement("canvas").getContext("2d");
+let lastW = -1;
+const drawTl = () => {
+  const W = tl.clientWidth;
+  if (W === lastW || !W) return;
+  lastW = W;
+  const narrow = W < 620, fs = narrow ? 12 : 13, rowH = fs + 7;
+  meas.font = `${fs}px Literata, Georgia, serif`;
+  const L = narrow ? 10 : 104, R = 14, T = 28;
+  const t0 = day("2026-08-30"), t1 = day("2026-11-23");
+  const x = d => L + (day(d) - t0) / (t1 - t0) * (W - L - R);
+  // pack each lane's labels into rows below its bar, first free row wins
+  const packed = lanes.map(() => []);
+  ms.forEach(([li, d, t], k) => {
+    const px = x(d), w = meas.measureText(t).width;
+    const end = px + 4 + w > W - R;
+    const span = end ? [px - 4 - w, px] : [px - 2, px + 4 + w];
+    const rows = packed[li];
+    let r = 0;
+    while (rows.some(o => o.r === r && o.span[0] < span[1] + 10 && span[0] < o.span[1] + 10)) r++;
+    rows.push({r, span, px, t, end, d});
+  });
+  const laneTop = [];
+  let y = T;
+  lanes.forEach((l, i) => {
+    laneTop.push(y);
+    const nr = Math.max(0, ...packed[i].map(o => o.r + 1));
+    y += (narrow ? 34 : 18) + nr * rowH + 14;
+  });
+  const H = y + 4;
+  tl.parentElement.style.height = H + "px";
+  let s = "";
+  for (const m of ["2026-09-01","2026-10-01","2026-11-01"]) {
+    s += `<line x1="${x(m)}" x2="${x(m)}" y1="${T-8}" y2="${H}" stroke="var(--rule)"/>`;
+    s += `<text x="${x(m)+4}" y="${T-12}" font-size="13" fill="var(--mute)">${({"09":"сентябрь","10":"октябрь","11":"ноябрь"})[m.slice(5,7)]}</text>`;
+  }
+  lanes.forEach((l, i) => {
+    const by = laneTop[i] + (narrow ? 22 : 8);
+    if (narrow) s += `<text x="${Math.min(x(l.a), W - R - meas.measureText(l.n).width - 4)}" y="${by-9}" font-size="13" font-weight="600" fill="var(--ink)">${l.n}</text>`;
+    else s += `<text x="0" y="${by+5}" font-size="14" font-weight="600" fill="var(--ink)">${l.n}</text>`;
+    s += `<rect x="${x(l.a)}" y="${by-4}" width="${Math.max(6, x(l.b)-x(l.a))}" height="8" fill="${l.c}" rx="2"/>`;
+    packed[i].forEach(o => {
+      const ty = by + 8 + (o.r + 1) * rowH - 5;
+      s += `<line x1="${o.px}" x2="${o.px}" y1="${by+5}" y2="${ty+2}" stroke="${l.c}" stroke-width="1"/>`;
+    });
+    packed[i].forEach(o => {
+      const ty = by + 8 + (o.r + 1) * rowH - 5;
+      s += `<circle cx="${o.px}" cy="${by}" r="4.5" fill="var(--bg)" stroke="${l.c}" stroke-width="2.2"><title>${o.d}</title></circle>`;
+      s += `<text x="${o.end ? o.px - 4 : o.px + 4}" y="${ty}" font-size="${fs}" fill="var(--ink)" text-anchor="${o.end ? "end" : "start"}">${esc(o.t)}</text>`;
+    });
+  });
+  tl.innerHTML = s;
+};
+const roTl = new ResizeObserver(drawTl); roTl.observe(tl);
+if (document.fonts) document.fonts.ready.then(() => { lastW = -1; drawTl(); });
+
+document.getElementById("chainbox").innerHTML = D.metrics.map(m => {
+  const max = Math.max(...m.v) * 1.08 || 1;
+  return `<div class="mc"><h3>${esc(m.m)}</h3><small>${esc(m.note)}</small>` + m.v.map((v, i) =>
+    `<div class="mr"><span>${esc(D.gens[i].name)}</span><span class="tr"><span class="bar" style="width:${v/max*100}%;background:${GC[i]}"></span></span><span class="n">${v.toFixed(m.d)}</span></div>`).join("") + `</div>`;
+}).join("");
+
+const ivSvg = (svg, r) => {
+  const W = svg.clientWidth, H = svg.clientHeight, L = 12, Rr = 12;
+  const vals = [r.gt, r.hat, ...(r.a || []), ...r.b].filter(v => v != null);
+  const hi = Math.max(10, ...vals) * 1.1;
+  const x = v => L + v / hi * (W - L - Rr);
+  let s = "";
+  const row = (y, iv, c, lab) => iv ? `<text x="${L+4}" y="${y-10}" font-size="13" fill="var(--mute)">${lab}: ${iv[0].toFixed(1)}–${iv[1].toFixed(1)} мл</text><rect x="${x(iv[0])}" y="${y-3}" width="${Math.max(2,x(iv[1])-x(iv[0]))}" height="7" fill="${c}"/>` : `<text x="${L}" y="${y}" font-size="13" fill="var(--mute)">${lab}: нет (норма)</text>`;
+  s += row(30, r.a, "var(--olde)", "FRONTIER");
+  s += row(74, r.b, "var(--car)", "v2 C3-w");
+  s += `<line x1="${x(r.gt)}" x2="${x(r.gt)}" y1="18" y2="86" stroke="var(--ink)" stroke-width="1.5"/>`;
+  s += `<text x="${x(r.gt)}" y="${H-6}" font-size="13" fill="var(--ink)" text-anchor="${x(r.gt) > W*.6 ? "end" : "start"}">эксперт ${r.gt.toFixed(1)} мл · оценка ${r.hat.toFixed(1)}</text>`;
+  svg.innerHTML = s;
+};
+document.getElementById("casebox").innerHTML = D.cases.map((c, i) =>
+  `<div class="case"><img src="data:image/webp;base64,${c.img}" alt="Срезы ${esc(c.c)} в трёх поколениях" loading="lazy"><div><h3>${esc(c.t)} · ${esc(c.c)}</h3><p>${esc(c.why)}.</p><div class="iv"><svg id="iv${i}"></svg></div></div></div>`).join("");
+D.cases.forEach((c, i) => {
+  const s = document.getElementById("iv" + i);
+  if (!c.iv) return;
+  const ro = new ResizeObserver(() => ivSvg(s, c.iv)); ro.observe(s);
+});
+
+const all = document.getElementById("allsvg");
+const drawAll = () => {
+  const W = all.clientWidth, H = all.clientHeight, L = 44, R = 12, T = 12, B = 34, n = D.ivs.length;
+  const lo = 0.5, hi = 400, ly = v => H - B - (Math.log(Math.max(v, lo)) - Math.log(lo)) / (Math.log(hi) - Math.log(lo)) * (H - T - B);
+  const step = (W - L - R) / n, x = i => L + step * (i + .5), bw = Math.max(1.5, Math.min(5, step * .32));
+  let s = "";
+  for (const t of [1, 3, 10, 30, 100, 300]) s += `<line x1="${L}" x2="${W-R}" y1="${ly(t)}" y2="${ly(t)}" stroke="var(--rule)"/><text x="${L-6}" y="${ly(t)+4}" font-size="13" fill="var(--mute)" text-anchor="end">${t}</text>`;
+  s += `<text x="${L}" y="${H-8}" font-size="13" fill="var(--mute)">пациенты по возрастанию объёма эксперта, мл →</text>`;
+  D.ivs.forEach((r, i) => {
+    const xi = x(i);
+    s += `<rect x="${xi-bw-0.5}" y="${ly(r.a[1])}" width="${bw}" height="${Math.max(1, ly(r.a[0])-ly(r.a[1]))}" fill="var(--olde)"/>`;
+    s += `<rect x="${xi+0.5}" y="${ly(r.b[1])}" width="${bw}" height="${Math.max(1, ly(r.b[0])-ly(r.b[1]))}" fill="var(--car)"/>`;
+    const miss = r.gt < r.b[0] || r.gt > r.b[1];
+    s += `<circle cx="${xi}" cy="${ly(r.gt)}" r="${miss?3.6:2.4}" fill="${miss?"var(--bg)":"var(--ink)"}" stroke="var(--ink)" stroke-width="1.4"><title>${esc(r.c)}: ${r.gt} мл</title></circle>`;
+  });
+  all.innerHTML = s;
+};
+const roAll = new ResizeObserver(drawAll); roAll.observe(all);
+}
+</script>
+</body>
+</html>
