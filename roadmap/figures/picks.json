@@ -1,0 +1,10 @@
+{
+ "picks": {
+  "A": "Case_P050",
+  "B": "MyoPS_123",
+  "C": "Case_N006",
+  "D": "Case_P055",
+  "E": "Case_P066"
+ },
+ "dice_column": "dice_l2"
+}
